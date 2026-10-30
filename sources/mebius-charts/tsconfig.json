@@ -1,0 +1,85 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "paths": {
+      "@/components/ui/chart-button": [
+        "./code/_shared/charts-button/chart-button.tsx"
+      ],
+      "@/components/ui/chart-card": [
+        "./code/_shared/charts-chart-card/chart-card.tsx"
+      ],
+      "@/components/ui/chart-change-badge": [
+        "./code/_shared/charts-change-badge/chart-change-badge.tsx"
+      ],
+      "@/components/ui/chart-icon-tile": [
+        "./code/_shared/charts-icon-tile/chart-icon-tile.tsx"
+      ],
+      "@/components/ui/chart-icons": [
+        "./code/_shared/charts-icons/chart-icons.tsx"
+      ],
+      "@/components/ui/chart-legend-dot": [
+        "./code/_shared/charts-legend-dot/chart-legend-dot.tsx"
+      ],
+      "@/components/ui/chart-legend-line": [
+        "./code/_shared/charts-legend-line/chart-legend-line.tsx"
+      ],
+      "@/components/ui/chart-legend-swatch": [
+        "./code/_shared/charts-legend-swatch/chart-legend-swatch.tsx"
+      ],
+      "@/components/ui/chart-marker": [
+        "./code/_shared/charts-marker/chart-marker.tsx"
+      ],
+      "@/components/ui/chart-menu": [
+        "./code/_shared/charts-menu/chart-menu.tsx"
+      ],
+      "@/components/ui/chart-segmented-control": [
+        "./code/_shared/charts-segmented-control/chart-segmented-control.tsx"
+      ],
+      "@/components/ui/chart-swatch": [
+        "./code/_shared/charts-swatch/chart-swatch.tsx"
+      ],
+      "@/components/ui/chart-tabs": [
+        "./code/_shared/charts-tabs/chart-tabs.tsx"
+      ],
+      "@/components/ui/chart-tick-label": [
+        "./code/_shared/charts-tick-label/chart-tick-label.tsx"
+      ],
+      "@/components/ui/chart-tooltip-lines": [
+        "./code/_shared/charts-tooltip-lines/chart-tooltip-lines.tsx"
+      ],
+      "@/components/ui/chart-tooltip-series": [
+        "./code/_shared/charts-tooltip-series/chart-tooltip-series.tsx"
+      ],
+      "@/components/ui/chart-trend": [
+        "./code/_shared/charts-trend/chart-trend.tsx"
+      ],
+      "@/components/ui/chart-trends-tooltip": [
+        "./code/_shared/charts-trends-tooltip/chart-trends-tooltip.tsx"
+      ],
+      "@/hooks/use-chart-motion": [
+        "./code/_shared/charts-use-chart-motion/use-chart-motion.ts"
+      ],
+      "@/hooks/use-chart-size": [
+        "./code/_shared/charts-use-chart-size/use-chart-size.ts"
+      ],
+      "@/hooks/use-controllable-state": [
+        "./code/_shared/charts-use-controllable-state/use-controllable-state.ts"
+      ],
+      "@/lib/chart-arcs": [
+        "./code/_shared/charts-arcs/chart-arcs.ts"
+      ],
+      "@/lib/chart-format": [
+        "./code/_shared/charts-format/chart-format.ts"
+      ],
+      "@/lib/chart-series": [
+        "./code/_shared/charts-series/chart-series.ts"
+      ],
+      "@/lib/utils": [
+        "./code/_shared/utils/utils.ts"
+      ]
+    }
+  },
+  "include": [
+    "code"
+  ]
+}

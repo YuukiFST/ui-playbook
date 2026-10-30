@@ -1,41 +1,69 @@
 # AGENTS.md
 
-Este repositório contém os 62 chart cards do mebius.design. O objetivo é um agente instalar qualquer chart em um sistema React existente usando o código exato do registry.
+Este repositório é um design system montado a partir de componentes de várias origens.
+Cada origem fica em `sources/<id>/` com o código exatamente como foi baixado; `catalog.json` indexa todos os componentes; `gallery/` renderiza cada um.
+Você vai receber uma de duas tarefas: portar um componente para outro sistema, ou adicionar uma fonte nova aqui.
 
-## Leia primeiro
+## Mapa
 
-- `charts.json` — catálogo. `name` é o item, `exportName` é o componente e `file` é o arquivo.
-- `code/<name>/<file>` — fonte do chart.
-- `code/_shared/` — dependências compartilhadas.
-- `code/_shared/charts-theme/charts-theme.css` — tema pronto para Tailwind v4.
-- `README.md` — mapa de destino dos arquivos compartilhados.
+- `catalog.json` — gerado por `npm run catalog`, nunca editado à mão. Um item por componente:
+  - `id` (`<fonte>/<nome>`), `title`, `kind`, `exportName`, `propsType`.
+  - `entry` — o arquivo do componente.
+  - `files` — todo módulo local que a entrada importa, direta ou indiretamente. `importPath` é o especificador usado no import (`@/lib/utils`), que define o destino no sistema alvo; `null` significa import relativo, que vai ao lado de quem importa.
+  - `packages` — pacotes npm que o fechamento importa.
+  - `styles` — CSS que a fonte exige (tokens e utilities).
+- `sources/<id>/source.json` — origem, licença, stack, alias de import e de onde vêm os itens.
+- `sources/<id>/SOURCE.md` — regras específicas da fonte. Leia antes de portar um item dela.
+- `sources/<id>/tsconfig.json` — gerado; mapeia o alias da fonte para o typecheck.
+- `scripts/source-graph.ts` — lê as fontes, resolve aliases e monta o catálogo. A galeria e o typecheck usam o mesmo módulo.
+- `gallery/` — Vite + React 19 + Tailwind v4. Rota de um item: `#/item/<id>`.
 
-## Stack exigida
+## Portar um componente
 
-- React 19
-- TypeScript
-- Tailwind CSS v4
-- `animejs@^4.5.0`
-- `radix-ui`
-- alias `@/` e o utilitário `cn` (`clsx` + `tailwind-merge`)
+Entrada: um `id` do catálogo e o sistema de destino (o diretório onde você está rodando).
 
-## Protocolo de instalação
+1. **Leia o item.** Ache o `id` em `catalog.json`. Leia o `entry` inteiro, o `source.json` e o `SOURCE.md` da fonte.
+2. **Reconheça o destino.** No `package.json` e na configuração do sistema alvo, anote:
+   - versão do React;
+   - versão do Tailwind e onde fica o CSS global;
+   - alias de import (`tsconfig.json` `paths`, `components.json`);
+   - onde ficam os componentes;
+   - se já existe algum arquivo de `files` (por exemplo `cn` em `lib/utils`, ou um `chart-card` de um port anterior).
+3. **Confira a compatibilidade** com `stack` do `source.json`. Se o destino não roda essa stack, pare e reporte ao usuário a diferença e as opções antes de escrever código. Exemplos: Vue, Tailwind v3, React abaixo de 19.
+   Adaptar significa reescrever, e o código deixa de ser o original.
+4. **Copie os arquivos.**
+   - Entrada: para a pasta de componentes do destino.
+   - Cada item de `files`: para o caminho do seu `importPath`, trocando o prefixo do alias da fonte (`@/`) pela raiz do alias do destino.
+   - Se o alias do destino for outro (`~/`, `src/`), mude só o prefixo dos imports.
+   - Se o arquivo já existe no destino: idêntico, mantenha; equivalente (o mesmo `cn`), reuse o do destino; diferente, não sobrescreva e reporte.
+5. **Aplique os estilos.** Importe ou cole cada arquivo de `styles` no CSS global do destino, mantendo os seletores de escopo. As regras de escopo de cada fonte estão no `SOURCE.md` dela.
+6. **Instale os `packages`** que faltam no destino, nas versões compatíveis com `stack`.
+7. **Ligue os dados reais.** Passe os dados pelas props tipadas (`propsType`). Não edite a lógica do componente; os dados de exemplo continuam como padrão.
+8. **Verifique.**
+   - Rode typecheck e build do destino.
+   - Abra a página no navegador e compare com o mesmo item na galeria daqui (`npm run dev`, depois `#/item/<id>`).
+9. **Reporte** os arquivos criados, os reaproveitados, os pacotes instalados e qualquer desvio do código original, com o motivo.
 
-1. Escolha o item em `charts.json` e leia o `file` inteiro antes de editar.
-2. Liste os imports `@/...` do chart e copie os arquivos correspondentes de `code/_shared/`:
-   - `@/components/ui/chart-*` → `components/ui/`
-   - `@/hooks/use-*` → `hooks/`
-   - `@/lib/chart-*` → `lib/`
-   - `@/lib/utils` → `lib/utils.ts` (cópia pronta em `code/_shared/utils/utils.ts`)
-3. Copie o chart para onde o sistema organiza componentes, por exemplo `components/charts/`. Mantenha o conteúdo; ajuste apenas o caminho dos imports se o alias não for `@/`.
-4. Aplique `charts-theme.css` no CSS global. Mantenha o seletor `[data-charts]`: o `ChartCard` usa esse atributo para escopar os tokens.
-5. Instale as dependências que faltarem.
-6. Renderize `<ExportName />`. Todos os componentes aceitam props tipadas com defaults; leia o tipo `...Props` no arquivo e passe os dados do sistema. Se preferir, troque os valores `sample*`.
-7. Rode typecheck e build, abra a página e corrija imports e caminhos.
+## Adicionar uma fonte
+
+1. Escolha um `id` em kebab-case (`<origem>-<conjunto>`, por exemplo `mebius-charts`). Crie `sources/<id>/`.
+2. **Leia a licença da origem.** Registre em `source.json` a URL e um resumo do que ela permite. Se ela proíbe o uso que o usuário quer, pare e avise.
+3. **Baixe o código sem modificar.**
+   - Componentes ficam em `sources/<id>/code/`.
+   - Módulos importados por alias ficam em `alias.sharedDir`, e cada um precisa de um nome de arquivo único ali: o alias é resolvido pelo nome do arquivo.
+   - Se o download for automatizável, deixe o script em `sources/<id>/fetch.mjs`.
+   - Grave `SHA256SUMS.txt` dos arquivos baixados.
+4. **Liste os itens** num JSON em `sources/<id>/`: um array com `name`, `title` e `exportName` por item, mais os campos que o template `items.entry` usa.
+5. **Escreva `source.json`** no formato de [`sources/mebius-charts/source.json`](sources/mebius-charts/source.json). O formato é validado por `parseManifest` em `scripts/source-graph.ts`.
+6. **Escreva `SOURCE.md`** com o que um agente precisa saber para portar dessa fonte: escopo dos tokens, fontes tipográficas, classes que vêm do CSS.
+7. **Ligue os estilos na galeria:** um `@import` por arquivo de `styles` em `gallery/src/styles.css`. Antes, confira se os nomes de token (`@theme`, `--*`) colidem com os de outra fonte; se colidirem, reporte ao usuário.
+8. Rode `npm run catalog` e depois `npm run check`. Abra a galeria e veja cada item novo renderizar.
+
+A galeria renderiza componentes React em `.tsx` sob `sources/*/code/`. Uma fonte em outra tecnologia (Vue, CSS puro, web components) precisa de suporte novo na galeria: pergunte ao usuário antes.
 
 ## Regras
 
-- Os charts são a fonte exata do registry. Não reescreva a lógica nem "melhore" o código; mudanças só de integração (imports, caminho do arquivo, dados).
-- As classes `typo-*`, `*-surface-*` e `font-rounded` vêm do tema. Sem o CSS, o chart renderiza sem estilo.
-- O tema usa SF Pro Rounded. Sem a fonte instalada, o fallback é `ui-rounded`/system; para trocar, altere `--font-charts-rounded`.
-- O código usa recursos do Tailwind v4 (`@utility`, `bg-linear-to-b`). Se o sistema não usa Tailwind v4, avise antes de adaptar.
+- O código em `sources/*/code/` é a fonte exata da origem. Nada de reescrever lógica ou "melhorar" esse código aqui. Ele só muda quando a origem é baixada de novo.
+- `catalog.json` e `sources/*/tsconfig.json` mudam só por `npm run catalog`. O CI roda `npm run check`, que falha se estiverem desatualizados.
+- Este repositório é privado por exigência de licença. Não publique arquivos de `sources/` em lugar público (gist, issue, repo aberto).
+- Antes de terminar qualquer mudança aqui, rode `npm run check`.
