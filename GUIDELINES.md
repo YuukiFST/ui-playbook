@@ -125,6 +125,16 @@ Sources: John Phamous ([tabs above the fold](https://x.com/JohnPhamous/status/20
 - **Hold the modifier to reveal shortcuts:** holding ⌘ shows a shortcut tag on each sidebar item (⌘1–⌘9 jumps to it); the titles fade out under the tags while the tags fade in with a slight blur ([Gabriel](https://x.com/gabriell_lab/status/2118694481230692522)).
   In a browser, check the combination is not one the browser keeps for itself before binding it.
 
+## AI chat
+
+Sources: [Manan Tank, anchored streaming](https://x.com/MananTank_/status/2122007666835009733), [arj, chat for finance](https://x.com/arjmahesh/status/2111841375343743142).
+
+- **The question anchors, the answer streams below it:** on send, the user's message scrolls to the top of the view once, and the response streams in below it with no auto-scroll, so the text being read never moves and the reader never has to scroll up to stop it.
+  The response area gets at least the viewport's height, so the message reaches the top even after a short answer; this is **Scroll only when needed** applied to streaming.
+- **Answer first, no filler:** the first line answers the question; no opener ("Great question!"), no restating the prompt, no closing summary of what was just said.
+- **Scannable:** short bullets, and each citation a compact marker beside the claim it supports.
+  Numbers follow the **Tables** rules, in the domain's own units and terms (bps, pp and FY25 in finance), and companies show their logo and ticker.
+
 ## Tables
 
 Sources: [John Phamous, numeric columns](https://x.com/JohnPhamous/status/2109694364024979820), [add-ons table](https://x.com/JohnPhamous/status/2120581084731806104), and the "Data and evidence" section of [vercel.com/design.md](https://vercel.com/design.md).
@@ -206,6 +216,8 @@ That file is Vercel's brand guide for report pages; only the rules that hold out
 
 - **Typography before surfaces:** hierarchy comes from size, weight and space; a border, card or color comes in only when spacing cannot express the grouping.
   No cards inside cards, and no border used to repair weak hierarchy.
+- **Align the text, not the tint:** a chip or row with a tinted background (selected, hovered, a tag in a list) lets the tint hang outside the column, with a negative inline margin equal to its padding, so its text starts on the same edge as the plain text above and below ([Juliette](https://x.com/shedsgns/status/2114582799072317610)).
+  That margin aligns an edge and owns no gap, so **Every gap has one owner** still holds.
 - **Color with meaning:** color only for state, action or data, always paired with a non-color cue; a favorable value does not turn green just for being favorable.
 - **Metadata yields to the title:** at rest, a row's tags stack and overlap so the title gets the width; on hover they spread into full tags ([Gabriel](https://x.com/gabriell_lab/status/2117611847805272267)).
   Keyboard focus spreads them too, and touch, with no hover, shows the full tags where they fit.

@@ -17,7 +17,7 @@ Você vai receber uma de duas tarefas: portar um componente para outro sistema, 
 - `sources/<id>/tsconfig.json` — gerado; mapeia o alias da fonte para o typecheck.
 - `scripts/source-graph.ts` — lê as fontes, resolve aliases e monta o catálogo. A galeria e o typecheck usam o mesmo módulo.
 - `gallery/` — Vite + React 19 + Tailwind v4. Rota de um item: `#/item/<id>`.
-- `GUIDELINES.md` — collected design rules with their sources. When porting a component one of them covers (command palette, loading state, tooltip, autofocus, form, navigation, table, chart, email, motion), apply it and cite it in the report.
+- `GUIDELINES.md` — collected design rules with their sources. When porting a component one of them covers (command palette, loading state, tooltip, autofocus, form, navigation, AI chat, table, chart, email, motion), apply it and cite it in the report.
 
 ## Portar um componente
 
