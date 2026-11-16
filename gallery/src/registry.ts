@@ -26,11 +26,12 @@ export async function loadSourceText(repoPath: string): Promise<string> {
   return load()
 }
 
-/** The `type <Name>Props = ...` block, up to the first `}` at column 0. */
+/** The `type <Name>Props = ...` or `interface <Name>Props {...}` block, up to the first `}` at column 0. */
 export function extractTypeBlock(sourceText: string, typeName: string): string | null {
   const lines = sourceText.split("\n")
-  const start = lines.findIndex((line) => new RegExp(`^(export )?type ${typeName}\\b`).test(line))
+  const start = lines.findIndex((line) => new RegExp(`^(export )?(type|interface) ${typeName}\\b`).test(line))
   if (start === -1) return null
+  if (lines[start].trimEnd().endsWith("}")) return lines[start]
   const end = lines.findIndex((line, index) => index >= start && /^}/.test(line))
   return lines.slice(start, end === -1 ? start + 1 : end + 1).join("\n")
 }

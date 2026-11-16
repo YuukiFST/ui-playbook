@@ -1,6 +1,28 @@
 {
   "sources": [
     {
+      "id": "loading-dev",
+      "title": "loading.dev · spinners",
+      "origin": "https://github.com/jakubkrehel/loading/tree/v0.3.8",
+      "license": {
+        "url": "https://github.com/jakubkrehel/loading/blob/v0.3.8/LICENSE.md",
+        "summary": "MIT: any use, including copying, modifying and redistributing, as long as the copyright notice and license text (code/LICENSE.md) go with the code."
+      },
+      "fetchedAt": "2026-11-09",
+      "kind": "spinner",
+      "stack": [
+        "react@19",
+        "typescript"
+      ],
+      "alias": {
+        "prefix": "@/",
+        "sharedDir": "code"
+      },
+      "dir": "sources/loading-dev",
+      "styles": [],
+      "itemCount": 36
+    },
+    {
       "id": "mebius-charts",
       "title": "mebius.design · free charts",
       "origin": "https://www.mebius.design/freebies/charts",
@@ -29,6 +51,1146 @@
     }
   ],
   "items": [
+    {
+      "id": "loading-dev/arc",
+      "source": "loading-dev",
+      "name": "arc",
+      "title": "Arc",
+      "kind": "spinner",
+      "exportName": "Arc",
+      "propsType": "ArcProps",
+      "entry": "sources/loading-dev/code/arc.tsx",
+      "files": [
+        {
+          "path": "sources/loading-dev/code/cap.ts",
+          "importPath": null
+        },
+        {
+          "path": "sources/loading-dev/code/easing.ts",
+          "importPath": null
+        },
+        {
+          "path": "sources/loading-dev/code/frame.tsx",
+          "importPath": null
+        },
+        {
+          "path": "sources/loading-dev/code/motion.ts",
+          "importPath": null
+        },
+        {
+          "path": "sources/loading-dev/code/types.ts",
+          "importPath": null
+        }
+      ],
+      "packages": [
+        "react"
+      ],
+      "styles": [],
+      "lines": 36
+    },
+    {
+      "id": "loading-dev/atom",
+      "source": "loading-dev",
+      "name": "atom",
+      "title": "Atom",
+      "kind": "spinner",
+      "exportName": "Atom",
+      "propsType": "AtomProps",
+      "entry": "sources/loading-dev/code/atom.tsx",
+      "files": [
+        {
+          "path": "sources/loading-dev/code/easing.ts",
+          "importPath": null
+        },
+        {
+          "path": "sources/loading-dev/code/frame.tsx",
+          "importPath": null
+        },
+        {
+          "path": "sources/loading-dev/code/motion.ts",
+          "importPath": null
+        },
+        {
+          "path": "sources/loading-dev/code/types.ts",
+          "importPath": null
+        }
+      ],
+      "packages": [
+        "react"
+      ],
+      "styles": [],
+      "lines": 82
+    },
+    {
+      "id": "loading-dev/blocks",
+      "source": "loading-dev",
+      "name": "blocks",
+      "title": "Blocks",
+      "kind": "spinner",
+      "exportName": "Blocks",
+      "propsType": "BlocksProps",
+      "entry": "sources/loading-dev/code/blocks.tsx",
+      "files": [
+        {
+          "path": "sources/loading-dev/code/frame.tsx",
+          "importPath": null
+        },
+        {
+          "path": "sources/loading-dev/code/motion.ts",
+          "importPath": null
+        },
+        {
+          "path": "sources/loading-dev/code/types.ts",
+          "importPath": null
+        }
+      ],
+      "packages": [
+        "react"
+      ],
+      "styles": [],
+      "lines": 91
+    },
+    {
+      "id": "loading-dev/bouncing-dots",
+      "source": "loading-dev",
+      "name": "bouncing-dots",
+      "title": "Bouncing Dots",
+      "kind": "spinner",
+      "exportName": "BouncingDots",
+      "propsType": null,
+      "entry": "sources/loading-dev/code/bouncing-dots.tsx",
+      "files": [
+        {
+          "path": "sources/loading-dev/code/frame.tsx",
+          "importPath": null
+        },
+        {
+          "path": "sources/loading-dev/code/motion.ts",
+          "importPath": null
+        },
+        {
+          "path": "sources/loading-dev/code/types.ts",
+          "importPath": null
+        }
+      ],
+      "packages": [
+        "react"
+      ],
+      "styles": [],
+      "lines": 46
+    },
+    {
+      "id": "loading-dev/cascade",
+      "source": "loading-dev",
+      "name": "cascade",
+      "title": "Cascade",
+      "kind": "spinner",
+      "exportName": "Cascade",
+      "propsType": "CascadeProps",
+      "entry": "sources/loading-dev/code/cascade.tsx",
+      "files": [
+        {
+          "path": "sources/loading-dev/code/cap.ts",
+          "importPath": null
+        },
+        {
+          "path": "sources/loading-dev/code/frame.tsx",
+          "importPath": null
+        },
+        {
+          "path": "sources/loading-dev/code/motion.ts",
+          "importPath": null
+        },
+        {
+          "path": "sources/loading-dev/code/types.ts",
+          "importPath": null
+        }
+      ],
+      "packages": [
+        "react"
+      ],
+      "styles": [],
+      "lines": 57
+    },
+    {
+      "id": "loading-dev/chevrons",
+      "source": "loading-dev",
+      "name": "chevrons",
+      "title": "Chevrons",
+      "kind": "spinner",
+      "exportName": "Chevrons",
+      "propsType": null,
+      "entry": "sources/loading-dev/code/chevrons.tsx",
+      "files": [
+        {
+          "path": "sources/loading-dev/code/fade.ts",
+          "importPath": null
+        },
+        {
+          "path": "sources/loading-dev/code/frame.tsx",
+          "importPath": null
+        },
+        {
+          "path": "sources/loading-dev/code/motion.ts",
+          "importPath": null
+        },
+        {
+          "path": "sources/loading-dev/code/types.ts",
+          "importPath": null
+        }
+      ],
+      "packages": [
+        "react"
+      ],
+      "styles": [],
+      "lines": 37
+    },
+    {
+      "id": "loading-dev/circular-dots",
+      "source": "loading-dev",
+      "name": "circular-dots",
+      "title": "Circular Dots",
+      "kind": "spinner",
+      "exportName": "CircularDots",
+      "propsType": null,
+      "entry": "sources/loading-dev/code/circular-dots.tsx",
+      "files": [
+        {
+          "path": "sources/loading-dev/code/fade.ts",
+          "importPath": null
+        },
+        {
+          "path": "sources/loading-dev/code/frame.tsx",
+          "importPath": null
+        },
+        {
+          "path": "sources/loading-dev/code/motion.ts",
+          "importPath": null
+        },
+        {
+          "path": "sources/loading-dev/code/types.ts",
+          "importPath": null
+        }
+      ],
+      "packages": [
+        "react"
+      ],
+      "styles": [],
+      "lines": 44
+    },
+    {
+      "id": "loading-dev/classic",
+      "source": "loading-dev",
+      "name": "classic",
+      "title": "Classic",
+      "kind": "spinner",
+      "exportName": "Classic",
+      "propsType": null,
+      "entry": "sources/loading-dev/code/classic.tsx",
+      "files": [
+        {
+          "path": "sources/loading-dev/code/fade.ts",
+          "importPath": null
+        },
+        {
+          "path": "sources/loading-dev/code/frame.tsx",
+          "importPath": null
+        },
+        {
+          "path": "sources/loading-dev/code/motion.ts",
+          "importPath": null
+        },
+        {
+          "path": "sources/loading-dev/code/types.ts",
+          "importPath": null
+        }
+      ],
+      "packages": [
+        "react"
+      ],
+      "styles": [],
+      "lines": 45
+    },
+    {
+      "id": "loading-dev/classic-v2",
+      "source": "loading-dev",
+      "name": "classic-v2",
+      "title": "Classic V2",
+      "kind": "spinner",
+      "exportName": "ClassicV2",
+      "propsType": null,
+      "entry": "sources/loading-dev/code/classic-v2.tsx",
+      "files": [
+        {
+          "path": "sources/loading-dev/code/fade.ts",
+          "importPath": null
+        },
+        {
+          "path": "sources/loading-dev/code/frame.tsx",
+          "importPath": null
+        },
+        {
+          "path": "sources/loading-dev/code/motion.ts",
+          "importPath": null
+        },
+        {
+          "path": "sources/loading-dev/code/types.ts",
+          "importPath": null
+        }
+      ],
+      "packages": [
+        "react"
+      ],
+      "styles": [],
+      "lines": 44
+    },
+    {
+      "id": "loading-dev/clock",
+      "source": "loading-dev",
+      "name": "clock",
+      "title": "Clock",
+      "kind": "spinner",
+      "exportName": "Clock",
+      "propsType": "ClockProps",
+      "entry": "sources/loading-dev/code/clock.tsx",
+      "files": [
+        {
+          "path": "sources/loading-dev/code/easing.ts",
+          "importPath": null
+        },
+        {
+          "path": "sources/loading-dev/code/frame.tsx",
+          "importPath": null
+        },
+        {
+          "path": "sources/loading-dev/code/motion.ts",
+          "importPath": null
+        },
+        {
+          "path": "sources/loading-dev/code/types.ts",
+          "importPath": null
+        }
+      ],
+      "packages": [
+        "react"
+      ],
+      "styles": [],
+      "lines": 31
+    },
+    {
+      "id": "loading-dev/comet",
+      "source": "loading-dev",
+      "name": "comet",
+      "title": "Comet",
+      "kind": "spinner",
+      "exportName": "Comet",
+      "propsType": "CometProps",
+      "entry": "sources/loading-dev/code/comet.tsx",
+      "files": [
+        {
+          "path": "sources/loading-dev/code/easing.ts",
+          "importPath": null
+        },
+        {
+          "path": "sources/loading-dev/code/frame.tsx",
+          "importPath": null
+        },
+        {
+          "path": "sources/loading-dev/code/motion.ts",
+          "importPath": null
+        },
+        {
+          "path": "sources/loading-dev/code/types.ts",
+          "importPath": null
+        }
+      ],
+      "packages": [
+        "react"
+      ],
+      "styles": [],
+      "lines": 55
+    },
+    {
+      "id": "loading-dev/compass",
+      "source": "loading-dev",
+      "name": "compass",
+      "title": "Compass",
+      "kind": "spinner",
+      "exportName": "Compass",
+      "propsType": null,
+      "entry": "sources/loading-dev/code/compass.tsx",
+      "files": [
+        {
+          "path": "sources/loading-dev/code/frame.tsx",
+          "importPath": null
+        },
+        {
+          "path": "sources/loading-dev/code/motion.ts",
+          "importPath": null
+        },
+        {
+          "path": "sources/loading-dev/code/types.ts",
+          "importPath": null
+        }
+      ],
+      "packages": [
+        "react"
+      ],
+      "styles": [],
+      "lines": 38
+    },
+    {
+      "id": "loading-dev/dual",
+      "source": "loading-dev",
+      "name": "dual",
+      "title": "Dual",
+      "kind": "spinner",
+      "exportName": "Dual",
+      "propsType": "DualProps",
+      "entry": "sources/loading-dev/code/dual.tsx",
+      "files": [
+        {
+          "path": "sources/loading-dev/code/cap.ts",
+          "importPath": null
+        },
+        {
+          "path": "sources/loading-dev/code/easing.ts",
+          "importPath": null
+        },
+        {
+          "path": "sources/loading-dev/code/frame.tsx",
+          "importPath": null
+        },
+        {
+          "path": "sources/loading-dev/code/motion.ts",
+          "importPath": null
+        },
+        {
+          "path": "sources/loading-dev/code/types.ts",
+          "importPath": null
+        }
+      ],
+      "packages": [
+        "react"
+      ],
+      "styles": [],
+      "lines": 53
+    },
+    {
+      "id": "loading-dev/eclipse",
+      "source": "loading-dev",
+      "name": "eclipse",
+      "title": "Eclipse",
+      "kind": "spinner",
+      "exportName": "Eclipse",
+      "propsType": null,
+      "entry": "sources/loading-dev/code/eclipse.tsx",
+      "files": [
+        {
+          "path": "sources/loading-dev/code/frame.tsx",
+          "importPath": null
+        },
+        {
+          "path": "sources/loading-dev/code/motion.ts",
+          "importPath": null
+        },
+        {
+          "path": "sources/loading-dev/code/types.ts",
+          "importPath": null
+        }
+      ],
+      "packages": [
+        "react"
+      ],
+      "styles": [],
+      "lines": 70
+    },
+    {
+      "id": "loading-dev/fill",
+      "source": "loading-dev",
+      "name": "fill",
+      "title": "Fill",
+      "kind": "spinner",
+      "exportName": "Fill",
+      "propsType": null,
+      "entry": "sources/loading-dev/code/fill.tsx",
+      "files": [
+        {
+          "path": "sources/loading-dev/code/frame.tsx",
+          "importPath": null
+        },
+        {
+          "path": "sources/loading-dev/code/motion.ts",
+          "importPath": null
+        },
+        {
+          "path": "sources/loading-dev/code/types.ts",
+          "importPath": null
+        }
+      ],
+      "packages": [
+        "react"
+      ],
+      "styles": [],
+      "lines": 59
+    },
+    {
+      "id": "loading-dev/flip",
+      "source": "loading-dev",
+      "name": "flip",
+      "title": "Flip",
+      "kind": "spinner",
+      "exportName": "Flip",
+      "propsType": null,
+      "entry": "sources/loading-dev/code/flip.tsx",
+      "files": [
+        {
+          "path": "sources/loading-dev/code/frame.tsx",
+          "importPath": null
+        },
+        {
+          "path": "sources/loading-dev/code/motion.ts",
+          "importPath": null
+        },
+        {
+          "path": "sources/loading-dev/code/types.ts",
+          "importPath": null
+        }
+      ],
+      "packages": [
+        "react"
+      ],
+      "styles": [],
+      "lines": 42
+    },
+    {
+      "id": "loading-dev/gather",
+      "source": "loading-dev",
+      "name": "gather",
+      "title": "Gather",
+      "kind": "spinner",
+      "exportName": "Gather",
+      "propsType": null,
+      "entry": "sources/loading-dev/code/gather.tsx",
+      "files": [
+        {
+          "path": "sources/loading-dev/code/frame.tsx",
+          "importPath": null
+        },
+        {
+          "path": "sources/loading-dev/code/motion.ts",
+          "importPath": null
+        },
+        {
+          "path": "sources/loading-dev/code/types.ts",
+          "importPath": null
+        }
+      ],
+      "packages": [
+        "react"
+      ],
+      "styles": [],
+      "lines": 80
+    },
+    {
+      "id": "loading-dev/leap",
+      "source": "loading-dev",
+      "name": "leap",
+      "title": "Leap",
+      "kind": "spinner",
+      "exportName": "Leap",
+      "propsType": null,
+      "entry": "sources/loading-dev/code/leap.tsx",
+      "files": [
+        {
+          "path": "sources/loading-dev/code/frame.tsx",
+          "importPath": null
+        },
+        {
+          "path": "sources/loading-dev/code/motion.ts",
+          "importPath": null
+        },
+        {
+          "path": "sources/loading-dev/code/types.ts",
+          "importPath": null
+        }
+      ],
+      "packages": [
+        "react"
+      ],
+      "styles": [],
+      "lines": 68
+    },
+    {
+      "id": "loading-dev/linear-dots",
+      "source": "loading-dev",
+      "name": "linear-dots",
+      "title": "Linear Dots",
+      "kind": "spinner",
+      "exportName": "LinearDots",
+      "propsType": null,
+      "entry": "sources/loading-dev/code/linear-dots.tsx",
+      "files": [
+        {
+          "path": "sources/loading-dev/code/frame.tsx",
+          "importPath": null
+        },
+        {
+          "path": "sources/loading-dev/code/motion.ts",
+          "importPath": null
+        },
+        {
+          "path": "sources/loading-dev/code/types.ts",
+          "importPath": null
+        }
+      ],
+      "packages": [
+        "react"
+      ],
+      "styles": [],
+      "lines": 55
+    },
+    {
+      "id": "loading-dev/loading",
+      "source": "loading-dev",
+      "name": "loading",
+      "title": "Loading",
+      "kind": "spinner",
+      "exportName": "Loading",
+      "propsType": null,
+      "entry": "sources/loading-dev/code/loading.tsx",
+      "files": [
+        {
+          "path": "sources/loading-dev/code/fade.ts",
+          "importPath": null
+        },
+        {
+          "path": "sources/loading-dev/code/frame.tsx",
+          "importPath": null
+        },
+        {
+          "path": "sources/loading-dev/code/motion.ts",
+          "importPath": null
+        },
+        {
+          "path": "sources/loading-dev/code/types.ts",
+          "importPath": null
+        }
+      ],
+      "packages": [
+        "react"
+      ],
+      "styles": [],
+      "lines": 45
+    },
+    {
+      "id": "loading-dev/loop",
+      "source": "loading-dev",
+      "name": "loop",
+      "title": "Loop",
+      "kind": "spinner",
+      "exportName": "Loop",
+      "propsType": "LoopProps",
+      "entry": "sources/loading-dev/code/loop.tsx",
+      "files": [
+        {
+          "path": "sources/loading-dev/code/cap.ts",
+          "importPath": null
+        },
+        {
+          "path": "sources/loading-dev/code/easing.ts",
+          "importPath": null
+        },
+        {
+          "path": "sources/loading-dev/code/frame.tsx",
+          "importPath": null
+        },
+        {
+          "path": "sources/loading-dev/code/motion.ts",
+          "importPath": null
+        },
+        {
+          "path": "sources/loading-dev/code/types.ts",
+          "importPath": null
+        }
+      ],
+      "packages": [
+        "react"
+      ],
+      "styles": [],
+      "lines": 48
+    },
+    {
+      "id": "loading-dev/morph",
+      "source": "loading-dev",
+      "name": "morph",
+      "title": "Morph",
+      "kind": "spinner",
+      "exportName": "Morph",
+      "propsType": null,
+      "entry": "sources/loading-dev/code/morph.tsx",
+      "files": [
+        {
+          "path": "sources/loading-dev/code/frame.tsx",
+          "importPath": null
+        },
+        {
+          "path": "sources/loading-dev/code/motion.ts",
+          "importPath": null
+        },
+        {
+          "path": "sources/loading-dev/code/types.ts",
+          "importPath": null
+        }
+      ],
+      "packages": [
+        "react"
+      ],
+      "styles": [],
+      "lines": 41
+    },
+    {
+      "id": "loading-dev/orbit",
+      "source": "loading-dev",
+      "name": "orbit",
+      "title": "Orbit",
+      "kind": "spinner",
+      "exportName": "Orbit",
+      "propsType": "OrbitProps",
+      "entry": "sources/loading-dev/code/orbit.tsx",
+      "files": [
+        {
+          "path": "sources/loading-dev/code/easing.ts",
+          "importPath": null
+        },
+        {
+          "path": "sources/loading-dev/code/frame.tsx",
+          "importPath": null
+        },
+        {
+          "path": "sources/loading-dev/code/motion.ts",
+          "importPath": null
+        },
+        {
+          "path": "sources/loading-dev/code/types.ts",
+          "importPath": null
+        }
+      ],
+      "packages": [
+        "react"
+      ],
+      "styles": [],
+      "lines": 48
+    },
+    {
+      "id": "loading-dev/phases",
+      "source": "loading-dev",
+      "name": "phases",
+      "title": "Phases",
+      "kind": "spinner",
+      "exportName": "Phases",
+      "propsType": null,
+      "entry": "sources/loading-dev/code/phases.tsx",
+      "files": [
+        {
+          "path": "sources/loading-dev/code/frame.tsx",
+          "importPath": null
+        },
+        {
+          "path": "sources/loading-dev/code/motion.ts",
+          "importPath": null
+        },
+        {
+          "path": "sources/loading-dev/code/types.ts",
+          "importPath": null
+        }
+      ],
+      "packages": [
+        "react"
+      ],
+      "styles": [],
+      "lines": 68
+    },
+    {
+      "id": "loading-dev/pulse",
+      "source": "loading-dev",
+      "name": "pulse",
+      "title": "Pulse",
+      "kind": "spinner",
+      "exportName": "Pulse",
+      "propsType": null,
+      "entry": "sources/loading-dev/code/pulse.tsx",
+      "files": [
+        {
+          "path": "sources/loading-dev/code/frame.tsx",
+          "importPath": null
+        },
+        {
+          "path": "sources/loading-dev/code/motion.ts",
+          "importPath": null
+        },
+        {
+          "path": "sources/loading-dev/code/types.ts",
+          "importPath": null
+        }
+      ],
+      "packages": [
+        "react"
+      ],
+      "styles": [],
+      "lines": 51
+    },
+    {
+      "id": "loading-dev/radar",
+      "source": "loading-dev",
+      "name": "radar",
+      "title": "Radar",
+      "kind": "spinner",
+      "exportName": "Radar",
+      "propsType": "RadarProps",
+      "entry": "sources/loading-dev/code/radar.tsx",
+      "files": [
+        {
+          "path": "sources/loading-dev/code/easing.ts",
+          "importPath": null
+        },
+        {
+          "path": "sources/loading-dev/code/frame.tsx",
+          "importPath": null
+        },
+        {
+          "path": "sources/loading-dev/code/motion.ts",
+          "importPath": null
+        },
+        {
+          "path": "sources/loading-dev/code/types.ts",
+          "importPath": null
+        }
+      ],
+      "packages": [
+        "react"
+      ],
+      "styles": [],
+      "lines": 48
+    },
+    {
+      "id": "loading-dev/ring",
+      "source": "loading-dev",
+      "name": "ring",
+      "title": "Ring",
+      "kind": "spinner",
+      "exportName": "Ring",
+      "propsType": "RingProps",
+      "entry": "sources/loading-dev/code/ring.tsx",
+      "files": [
+        {
+          "path": "sources/loading-dev/code/cap.ts",
+          "importPath": null
+        },
+        {
+          "path": "sources/loading-dev/code/easing.ts",
+          "importPath": null
+        },
+        {
+          "path": "sources/loading-dev/code/frame.tsx",
+          "importPath": null
+        },
+        {
+          "path": "sources/loading-dev/code/motion.ts",
+          "importPath": null
+        },
+        {
+          "path": "sources/loading-dev/code/types.ts",
+          "importPath": null
+        }
+      ],
+      "packages": [
+        "react"
+      ],
+      "styles": [],
+      "lines": 44
+    },
+    {
+      "id": "loading-dev/ripple",
+      "source": "loading-dev",
+      "name": "ripple",
+      "title": "Ripple",
+      "kind": "spinner",
+      "exportName": "Ripple",
+      "propsType": "RippleProps",
+      "entry": "sources/loading-dev/code/ripple.tsx",
+      "files": [
+        {
+          "path": "sources/loading-dev/code/frame.tsx",
+          "importPath": null
+        },
+        {
+          "path": "sources/loading-dev/code/motion.ts",
+          "importPath": null
+        },
+        {
+          "path": "sources/loading-dev/code/types.ts",
+          "importPath": null
+        }
+      ],
+      "packages": [
+        "react"
+      ],
+      "styles": [],
+      "lines": 72
+    },
+    {
+      "id": "loading-dev/scan",
+      "source": "loading-dev",
+      "name": "scan",
+      "title": "Scan",
+      "kind": "spinner",
+      "exportName": "Scan",
+      "propsType": null,
+      "entry": "sources/loading-dev/code/scan.tsx",
+      "files": [
+        {
+          "path": "sources/loading-dev/code/frame.tsx",
+          "importPath": null
+        },
+        {
+          "path": "sources/loading-dev/code/motion.ts",
+          "importPath": null
+        },
+        {
+          "path": "sources/loading-dev/code/types.ts",
+          "importPath": null
+        }
+      ],
+      "packages": [
+        "react"
+      ],
+      "styles": [],
+      "lines": 62
+    },
+    {
+      "id": "loading-dev/slide",
+      "source": "loading-dev",
+      "name": "slide",
+      "title": "Slide",
+      "kind": "spinner",
+      "exportName": "Slide",
+      "propsType": null,
+      "entry": "sources/loading-dev/code/slide.tsx",
+      "files": [
+        {
+          "path": "sources/loading-dev/code/frame.tsx",
+          "importPath": null
+        },
+        {
+          "path": "sources/loading-dev/code/motion.ts",
+          "importPath": null
+        },
+        {
+          "path": "sources/loading-dev/code/types.ts",
+          "importPath": null
+        }
+      ],
+      "packages": [
+        "react"
+      ],
+      "styles": [],
+      "lines": 81
+    },
+    {
+      "id": "loading-dev/snake",
+      "source": "loading-dev",
+      "name": "snake",
+      "title": "Snake",
+      "kind": "spinner",
+      "exportName": "Snake",
+      "propsType": "SnakeProps",
+      "entry": "sources/loading-dev/code/snake.tsx",
+      "files": [
+        {
+          "path": "sources/loading-dev/code/cap.ts",
+          "importPath": null
+        },
+        {
+          "path": "sources/loading-dev/code/easing.ts",
+          "importPath": null
+        },
+        {
+          "path": "sources/loading-dev/code/frame.tsx",
+          "importPath": null
+        },
+        {
+          "path": "sources/loading-dev/code/motion.ts",
+          "importPath": null
+        },
+        {
+          "path": "sources/loading-dev/code/types.ts",
+          "importPath": null
+        }
+      ],
+      "packages": [
+        "react"
+      ],
+      "styles": [],
+      "lines": 63
+    },
+    {
+      "id": "loading-dev/split",
+      "source": "loading-dev",
+      "name": "split",
+      "title": "Split",
+      "kind": "spinner",
+      "exportName": "Split",
+      "propsType": null,
+      "entry": "sources/loading-dev/code/split.tsx",
+      "files": [
+        {
+          "path": "sources/loading-dev/code/frame.tsx",
+          "importPath": null
+        },
+        {
+          "path": "sources/loading-dev/code/motion.ts",
+          "importPath": null
+        },
+        {
+          "path": "sources/loading-dev/code/types.ts",
+          "importPath": null
+        }
+      ],
+      "packages": [
+        "react"
+      ],
+      "styles": [],
+      "lines": 61
+    },
+    {
+      "id": "loading-dev/steps",
+      "source": "loading-dev",
+      "name": "steps",
+      "title": "Steps",
+      "kind": "spinner",
+      "exportName": "Steps",
+      "propsType": "StepsProps",
+      "entry": "sources/loading-dev/code/steps.tsx",
+      "files": [
+        {
+          "path": "sources/loading-dev/code/frame.tsx",
+          "importPath": null
+        },
+        {
+          "path": "sources/loading-dev/code/motion.ts",
+          "importPath": null
+        },
+        {
+          "path": "sources/loading-dev/code/types.ts",
+          "importPath": null
+        }
+      ],
+      "packages": [
+        "react"
+      ],
+      "styles": [],
+      "lines": 74
+    },
+    {
+      "id": "loading-dev/swirl",
+      "source": "loading-dev",
+      "name": "swirl",
+      "title": "Swirl",
+      "kind": "spinner",
+      "exportName": "Swirl",
+      "propsType": null,
+      "entry": "sources/loading-dev/code/swirl.tsx",
+      "files": [
+        {
+          "path": "sources/loading-dev/code/fade.ts",
+          "importPath": null
+        },
+        {
+          "path": "sources/loading-dev/code/frame.tsx",
+          "importPath": null
+        },
+        {
+          "path": "sources/loading-dev/code/motion.ts",
+          "importPath": null
+        },
+        {
+          "path": "sources/loading-dev/code/types.ts",
+          "importPath": null
+        }
+      ],
+      "packages": [
+        "react"
+      ],
+      "styles": [],
+      "lines": 43
+    },
+    {
+      "id": "loading-dev/trace",
+      "source": "loading-dev",
+      "name": "trace",
+      "title": "Trace",
+      "kind": "spinner",
+      "exportName": "Trace",
+      "propsType": "TraceProps",
+      "entry": "sources/loading-dev/code/trace.tsx",
+      "files": [
+        {
+          "path": "sources/loading-dev/code/cap.ts",
+          "importPath": null
+        },
+        {
+          "path": "sources/loading-dev/code/easing.ts",
+          "importPath": null
+        },
+        {
+          "path": "sources/loading-dev/code/frame.tsx",
+          "importPath": null
+        },
+        {
+          "path": "sources/loading-dev/code/motion.ts",
+          "importPath": null
+        },
+        {
+          "path": "sources/loading-dev/code/types.ts",
+          "importPath": null
+        }
+      ],
+      "packages": [
+        "react"
+      ],
+      "styles": [],
+      "lines": 58
+    },
+    {
+      "id": "loading-dev/wave",
+      "source": "loading-dev",
+      "name": "wave",
+      "title": "Wave",
+      "kind": "spinner",
+      "exportName": "Wave",
+      "propsType": "WaveProps",
+      "entry": "sources/loading-dev/code/wave.tsx",
+      "files": [
+        {
+          "path": "sources/loading-dev/code/frame.tsx",
+          "importPath": null
+        },
+        {
+          "path": "sources/loading-dev/code/motion.ts",
+          "importPath": null
+        },
+        {
+          "path": "sources/loading-dev/code/types.ts",
+          "importPath": null
+        }
+      ],
+      "packages": [
+        "react"
+      ],
+      "styles": [],
+      "lines": 68
+    },
     {
       "id": "mebius-charts/charts-total-value",
       "source": "mebius-charts",

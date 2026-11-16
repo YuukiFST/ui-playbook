@@ -31,6 +31,7 @@ O passo a passo está em "Adicionar uma fonte" no [AGENTS.md](AGENTS.md).
 | Fonte | Itens | Licença |
 | --- | --- | --- |
 | [`mebius-charts`](sources/mebius-charts/SOURCE.md) | 62 chart cards (React 19, Tailwind v4, anime.js) | Uso em projetos próprios e de clientes; sem redistribuição |
+| [`loading-dev`](sources/loading-dev/SOURCE.md) | 36 spinners (React 19, SVG + CSS próprio) | MIT |
 
 O código de cada fonte segue a licença dela.
 A do mebius proíbe publicar os arquivos, por isso **este repositório precisa continuar privado**.

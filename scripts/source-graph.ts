@@ -215,7 +215,7 @@ export function buildCatalog(repoRoot: string, graphs: SourceGraph[]): Catalog {
         title: requireString(record, "title", where),
         kind: manifest.kind,
         exportName,
-        propsType: new RegExp(`\\btype ${propsType}\\b`).test(entrySource) ? propsType : null,
+        propsType: new RegExp(`\\b(type|interface) ${propsType}\\b`).test(entrySource) ? propsType : null,
         entry: repoPath(entry),
         files: [...closure.files]
           .map(([path, importPath]) => ({ path: repoPath(path), importPath }))
