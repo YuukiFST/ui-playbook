@@ -32,6 +32,7 @@ Quando duas referências discordam, vale a de cima:
 | Layout shift | `skills/emilkowalski/fix-layout-shift/` |
 | UI de linha de comando | `skills/vercel-cli-ux/SKILL.md` |
 | UI de agente (status, aprovação, contexto, tokens) | `philpitus/components.md` (demos ao vivo) |
+| Detalhes de produto real (tabela, email, formulário, loading, cópia, contexto para agentes) | `x/INDEX.md`: posts de John Phamous e nonzeroexitcode. O texto é curto; a lição está na imagem em `x/<autor>/media/`, então abra a imagem |
 | Postura do design engineer | `vercel/design-engineer.md`, `vercel/teaching-agents-product-design.md` |
 
 Os skills foram escritos para serem carregados por agentes: leia o `SKILL.md` primeiro e os arquivos que ele aponta só quando a tarefa pedir.
@@ -52,6 +53,7 @@ Baixado em 2026-12-04.
 | `vercel/design.md` | [vercel.com/design.md](https://vercel.com/design.md) | 2026-12-04 | Documentação da Vercel, só consulta |
 | `vercel/design-engineer.md` | [vercel.com/design/engineer](https://vercel.com/design/engineer), texto extraído do HTML | 2026-12-04 | Documentação da Vercel, só consulta |
 | `vercel/teaching-agents-product-design.md` | [Teaching agents product design at Vercel](https://vercel.com/blog/teaching-agents-product-design-at-vercel) | 2026-12-04 | Blog da Vercel, só consulta |
+| `x/` | Posts listados em `x/posts.txt`, baixados por `node references/x/fetch.mjs` pela API do [fxtwitter](https://github.com/FxEmbed/FxEmbed) (o X exige login) | 2026-12-04 | Dos autores, só consulta |
 | `philpitus/components.md` | [philpitus.com/components](https://philpitus.com/components), só o índice das demos | 2026-12-04 | Sem licença: só referência visual |
 
 Lacunas conhecidas:
@@ -59,6 +61,7 @@ Lacunas conhecidas:
 - `geist/icons` e `geist/terminal` não têm versão Markdown (o servidor responde "Not found" em `.md`). Consulte no site.
 - Os componentes do Geist são publicados como `@vercel/geistcn`, que não está no npm público (404 em 2026-12-04). As páginas trazem a API e exemplos de uso, não a implementação: a base deste repo é reconstruída a partir delas.
 - Do repo `gustavo-fior/craft` só vieram o skill e os artigos; o site Next.js com as demos ficou de fora.
+- Dos vídeos do X só vieram a miniatura e a URL do mp4 (`fetch.mjs --videos` baixa os mp4). Um agente não assiste vídeo; o conteúdo deles ainda não está transcrito.
 
 ## Atualizar
 
@@ -70,5 +73,7 @@ A lista de páginas do Geist sai do sitemap:
 ```sh
 curl -sL https://vercel.com/sitemap.xml | grep -o 'https://vercel.com/geist/[^<]*' | grep -v /assets/
 ```
+
+Posts do X: acrescente a URL em `x/posts.txt` e rode `node references/x/fetch.mjs`.
 
 Não edite os arquivos copiados à mão; uma regra nossa vai em [`GUIDELINES.md`](../GUIDELINES.md).
