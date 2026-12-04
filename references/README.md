@@ -61,7 +61,13 @@ Lacunas conhecidas:
 - `geist/icons` e `geist/terminal` não têm versão Markdown (o servidor responde "Not found" em `.md`). Consulte no site.
 - Os componentes do Geist são publicados como `@vercel/geistcn`, que não está no npm público (404 em 2026-12-04). As páginas trazem a API e exemplos de uso, não a implementação: a base deste repo é reconstruída a partir delas.
 - Do repo `gustavo-fior/craft` só vieram o skill e os artigos; o site Next.js com as demos ficou de fora.
-- Dos vídeos do X só vieram a miniatura e a URL do mp4 (`fetch.mjs --videos` baixa os mp4). Um agente não assiste vídeo; o conteúdo deles ainda não está transcrito.
+- Vídeos do X: cada um tem a miniatura, a URL do mp4 e uma folha com 9 quadros em ordem (`<id>-<n>-frames.jpg`, gerada por `fetch.mjs --frames` com ffmpeg), que é como um agente "assiste" o vídeo.
+- As lições dos posts já estão destiladas em [`GUIDELINES.md`](../GUIDELINES.md), com o link de cada post. Três não viraram regra por serem sobre ferramentas de agentes, não interface: `2049537964980728255`, `2049537981346885955` e `2056423342488596576`.
+
+## Pendente
+
+- **Dicas de Gabriel ([`gabriell_lab`](https://x.com/search?q=from%3Agabriell_lab%20tip)) e Michael Filipiuk ([`MichaelFilipiuk`](https://x.com/search?q=from%3AMichaelFilipiuk%20tip)):** os dois postam muitas dicas, mas a busca do X exige login.
+  O usuário vai mandar as URLs dos posts; quando chegarem, acrescente em `x/posts.txt`, rode `node references/x/fetch.mjs --frames` e destile as regras novas em `GUIDELINES.md`, pulando as que já estão lá (o arquivo já cita vários posts do Gabriel).
 
 ## Atualizar
 
@@ -74,6 +80,6 @@ A lista de páginas do Geist sai do sitemap:
 curl -sL https://vercel.com/sitemap.xml | grep -o 'https://vercel.com/geist/[^<]*' | grep -v /assets/
 ```
 
-Posts do X: acrescente a URL em `x/posts.txt` e rode `node references/x/fetch.mjs`.
+Posts do X: acrescente a URL em `x/posts.txt` e rode `node references/x/fetch.mjs --frames` (precisa de ffmpeg no PATH ou em `FFMPEG`).
 
 Não edite os arquivos copiados à mão; uma regra nossa vai em [`GUIDELINES.md`](../GUIDELINES.md).

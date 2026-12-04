@@ -1,19 +1,39 @@
 // Baixa os posts listados em posts.txt pela API pública do fxtwitter (o X exige login).
-// Uso: node references/x/fetch.mjs [--videos]
+// Uso: node references/x/fetch.mjs [--videos] [--frames]
 // Gera <autor>/<id>.md por post, as imagens em <autor>/media/ e o índice INDEX.md.
 // Vídeos: por padrão só a miniatura e a URL do mp4; --videos baixa o mp4 também.
-import { mkdir, readFile, writeFile } from 'node:fs/promises';
+// --frames gera <id>-<n>-frames.jpg, uma folha 3x3 com 9 quadros espaçados do vídeo, para quem não assiste vídeo
+// (precisa de ffmpeg no PATH, ou do caminho dele em FFMPEG).
+import { execFile } from 'node:child_process';
+import { mkdir, mkdtemp, readFile, rm, writeFile } from 'node:fs/promises';
+import { tmpdir } from 'node:os';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { promisify } from 'node:util';
 
 const root = dirname(fileURLToPath(import.meta.url));
 const withVideos = process.argv.includes('--videos');
+const withFrames = process.argv.includes('--frames');
+const ffmpeg = process.env.FFMPEG ?? 'ffmpeg';
+const run = promisify(execFile);
 const statusUrl = /^https:\/\/x\.com\/([^/]+)\/status\/(\d+)/;
 
 async function download(url, path) {
   const res = await fetch(url);
   if (!res.ok) throw new Error(`${res.status} ao baixar ${url}`);
   await writeFile(path, Buffer.from(await res.arrayBuffer()));
+}
+
+async function frameSheet(videoUrl, durationSeconds, outPath) {
+  const scratch = await mkdtemp(join(tmpdir(), 'x-video-'));
+  try {
+    const video = join(scratch, 'video.mp4');
+    await download(videoUrl, video);
+    const rate = 9 / Math.max(durationSeconds ?? 9, 1);
+    await run(ffmpeg, ['-y', '-loglevel', 'error', '-i', video, '-vf', `fps=${rate},scale=640:-2,tile=3x3`, '-frames:v', '1', '-q:v', '5', outPath]);
+  } finally {
+    await rm(scratch, { recursive: true, force: true });
+  }
 }
 
 function quoteBlock(text) {
@@ -45,6 +65,10 @@ async function savePost(author, id) {
     const local = withVideos ? ` · [mp4 local](media/${base}.mp4)` : '';
     mediaLines.push(`![miniatura do vídeo ${index + 1}](media/${base}-thumb.jpg)`);
     mediaLines.push(`Vídeo ${index + 1}: ${media.duration ?? '?'} s · [mp4](${media.url})${local}`);
+    if (withFrames) {
+      await frameSheet(media.url, media.duration, join(dir, 'media', `${base}-frames.jpg`));
+      mediaLines.push(`![9 quadros do vídeo ${index + 1}, em ordem, da esquerda para a direita e de cima para baixo](media/${base}-frames.jpg)`);
+    }
   }
 
   const lines = [
