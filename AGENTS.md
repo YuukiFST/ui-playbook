@@ -1,8 +1,21 @@
 # AGENTS.md
 
-Este repositório é um design system montado a partir de componentes de várias origens.
+Este repositório é um design system para agentes construírem interfaces.
 Cada origem fica em `sources/<id>/` com o código exatamente como foi baixado; `catalog.json` indexa todos os componentes; `gallery/` renderiza cada um.
 Você vai receber uma de duas tarefas: portar um componente para outro sistema, ou adicionar uma fonte nova aqui.
+
+## Base e overrides
+
+- **O Geist (Vercel) é a base.** Tema (cores, tipografia, materiais, grid) e a forma de cada componente seguem a documentação em `references/vercel/geist/`.
+- **O que o usuário envia vira o padrão daquele componente.** Um tooltip enviado substitui o tooltip do Geist na forma, no efeito, na animação e no layout.
+  Cor, tipografia e demais tokens continuam vindo do tema da base, a menos que o usuário troque o tema.
+- `mebius-charts` e `loading-dev` são overrides: os charts e os spinners deles substituem os do Geist.
+- A implementação da base ainda não existe neste repo: os componentes do Geist (`@vercel/geistcn`) não são públicos, então a base é reconstruída a partir das páginas em `references/vercel/geist/`.
+
+## Referências
+
+Antes de construir, portar ou revisar qualquer componente, consulte [`references/README.md`](references/README.md).
+Ele diz qual referência ler para cada tarefa (Geist, Web Interface Guidelines, skills de motion, layout, cor, tipografia, acessibilidade e anti-"AI slop") e a ordem de autoridade quando elas discordam.
 
 ## Mapa
 
@@ -64,6 +77,7 @@ A galeria renderiza componentes React em `.tsx` sob `sources/*/code/`. Uma fonte
 
 ## Regras
 
+- Os arquivos em `references/` são cópias da origem: mudam só por um novo download, seguindo "Atualizar" em `references/README.md`.
 - O código em `sources/*/code/` é a fonte exata da origem. Nada de reescrever lógica ou "melhorar" esse código aqui. Ele só muda quando a origem é baixada de novo.
 - `catalog.json` e `sources/*/tsconfig.json` mudam só por `npm run catalog`. O CI roda `npm run check`, que falha se estiverem desatualizados.
 - Este repositório é privado por exigência de licença. Não publique arquivos de `sources/` em lugar público (gist, issue, repo aberto).

@@ -1,7 +1,8 @@
 # Design System
 
-Junta num só lugar os componentes visuais que encontro pela internet, com o código original intacto.
+Um design system para agentes construírem interfaces: o Geist da Vercel como base, e os componentes que eu encontro pela internet substituindo os dele, com o código original intacto.
 Aqui eu vejo todos rodando e peço a um agente que leve qualquer um deles para os meus sistemas.
+As referências que os agentes consultam (Geist, guidelines, skills de design) ficam em [`references/`](references/README.md).
 
 ## Ver os componentes
 
