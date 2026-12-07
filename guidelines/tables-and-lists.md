@@ -42,5 +42,4 @@ Source: [John Phamous](https://x.com/JohnPhamous/status/2069106900437012534).
 
 ## Go deeper
 
-- Dense tables with inline bars and tabs with counts: [dashboards](../references/dashboards/README.md).
 - Geist pages (anatomy, variants, states): [table](../references/vercel/geist/table.md), [filter-params](../references/vercel/geist/filter-params.md), [relative-time-card](../references/vercel/geist/relative-time-card.md), [entity](../references/vercel/geist/entity.md), [empty-state](../references/vercel/geist/empty-state.md), [file-tree](../references/vercel/geist/file-tree.md).

@@ -71,11 +71,11 @@ Vale a de cima:
 
 ## Registrar algo novo
 
-Tudo que o usuário envia sobre design (link, post, imagem, código, correção de uma tela) fica salvo aqui.
+Tudo que o usuário envia sobre design (link, post, imagem, correção de uma tela) fica registrado aqui.
 
 1. **Salve o original** em `references/`:
    - post do X: acrescente a URL em `references/x/posts.txt` e rode `node references/x/fetch.mjs --frames` (precisa de ffmpeg no PATH ou em `FFMPEG`);
-   - imagem de dashboard: `references/dashboards/`, com uma linha no README de lá;
+   - imagem avulsa: fica de fora; registre só a regra que ela ensina (imagens salvas são as dos posts);
    - skill, artigo ou site: pasta própria.
 2. **Registre a origem** em [`references/README.md`](references/README.md): o que é, de onde veio, data e licença.
 3. **Destile a regra** no tópico certo, em inglês: `- **Regra curta:** o que fazer e por quê ([autor](https://…)).`
@@ -87,6 +87,6 @@ Tudo que o usuário envia sobre design (link, post, imagem, código, correção 
 
 ## Regras
 
-- O material copiado em `references/` fica como veio da origem e só muda por um novo download. Nossos são os `README.md` de `references/` e `references/dashboards/`, os scripts e os `.txt` de `x/`.
+- O material copiado em `references/` fica como veio da origem e só muda por um novo download. Nossos são o `references/README.md`, os scripts e os `.txt` de `x/`.
 - Este repositório é privado: o histórico do git ainda tem os charts do mebius, cuja licença proíbe publicar, e `references/` tem cópias de terceiros só para consulta.
 - Telas e dados de clientes ficam fora daqui; registre só a regra aprendida.

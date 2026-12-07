@@ -21,8 +21,6 @@ Tudo foi enviado pelo usuário. Sem outra data na coluna "Versão", foi baixado 
 | `vercel/design-engineer.md` | [vercel.com/design/engineer](https://vercel.com/design/engineer), texto extraído do HTML | 2026-12-04 | Documentação da Vercel, só consulta |
 | `vercel/teaching-agents-product-design.md` | [Teaching agents product design at Vercel](https://vercel.com/blog/teaching-agents-product-design-at-vercel) | 2026-12-04 | Blog da Vercel, só consulta |
 | `x/` | Posts listados em `x/posts.txt`, baixados por `node references/x/fetch.mjs` pela API do [fxtwitter](https://github.com/FxEmbed/FxEmbed) (o X exige login) | 2026-12-04 e 2026-12-07 | Dos autores, só consulta |
-| `dashboards/*.{jpg,png}` | 8 dashboards enviados como imagem; autores não informados | 2026-12-03 | Dos autores, só consulta |
-| `dashboards/ingotui/` | Capturas dos 15 templates de [ingotui.com/templates](https://ingotui.com/templates) | 2026-12-03 | Do site, só consulta |
 | `philpitus/components.md` | [philpitus.com/components](https://philpitus.com/components), só o índice das demos | 2026-12-04 | Sem licença: só referência visual |
 
 Lacunas conhecidas:

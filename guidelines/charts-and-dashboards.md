@@ -2,7 +2,7 @@
 
 ## Dashboards
 
-Source: the screens in [dashboards](../references/dashboards/README.md), which the owner picked as the look to aim for.
+Source: 23 dashboards the owner picked on 2026-12-03 as the look to aim for, among them the [IngotUI templates](https://ingotui.com/templates); the images are not kept here.
 
 - **The header carries the state:** the title or its subtitle says where things stand ("9 members · 2 pending invites"), with the period picker and one dark primary button on the right.
 - **KPIs in one strip:** a single container split by hairlines; each number is 24 to 28px, regular or medium weight, in the text color.
@@ -39,6 +39,5 @@ Source: [John Phamous, state-machine diagram](https://x.com/JohnPhamous/status/2
 
 ## Go deeper
 
-- 23 dashboard screenshots, each with what to look at: [dashboards](../references/dashboards/README.md).
 - Craft articles: [curve-smoothing](../references/skills/craft/articles/data/curve-smoothing.mdx), [living-charts](../references/skills/craft/articles/data/living-charts.mdx).
 - Geist pages (anatomy, variants, states): [gauge](../references/vercel/geist/gauge.md), [pie-gauge](../references/vercel/geist/pie-gauge.md).
