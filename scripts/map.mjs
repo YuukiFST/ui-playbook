@@ -1,13 +1,14 @@
 // npm run map: writes references/x/INDEX.md (posts) and references/skills/INDEX.md (skills and articles), with the topics that use each one.
-// npm run check: fails on a stale index, a broken local link, or material no agent can reach.
+// npm run check: fails on a stale index, a broken local link, material no agent can reach, or a rule the ledger cannot track.
 import { existsSync, globSync, readFileSync, writeFileSync } from 'node:fs';
 import { basename, dirname, join, relative, resolve, sep } from 'node:path';
+import { root, readTopics } from './rules.mjs';
 
-const root = resolve(import.meta.dirname, '..');
 const slashes = (path) => path.split(sep).join('/');
 const read = (path) => readFileSync(join(root, path), 'utf8');
 const list = (pattern) => globSync(pattern, { cwd: root }).map(slashes).sort();
-const problems = [];
+const topics = readTopics();
+const problems = topics.flatMap((topic) => topic.problems);
 
 function localLinks(doc) {
   return [...read(doc).matchAll(/\]\(([^)\s]+)\)/g)]
@@ -30,7 +31,8 @@ for (const doc of [...workflows, ...guidelines]) {
 
 const linkTo = (doc) => `[${basename(doc, '.md')}](../../${doc})`;
 const usedBy = (path) => ['AGENTS.md', ...workflows, ...guidelines].filter((doc) => linksByDoc.get(doc).includes(path));
-for (const path of list('references/vercel/*.md')) if (usedBy(path).length === 0) problems.push(`${path}: no topic points to it`);
+const looseTexts = list('references/*/*.md').filter((path) => !/^references\/(x|skills)\//.test(path));
+for (const path of looseTexts) if (usedBy(path).length === 0) problems.push(`${path}: no topic points to it`);
 
 function summary(path) {
   const text = read(path).split('\r').join('');
@@ -99,5 +101,5 @@ for (const [path, content] of [['references/x/INDEX.md', postIndex], ['reference
 
 for (const path of withoutTopic) console.warn(`warning: ${path} has no topic yet`);
 for (const problem of problems) console.error(problem);
-console.log(`${guidelines.length} topics, ${skills.length} skills and articles, ${rows.length} saved posts, ${lost.size} without a copy, ${problems.length} problems`);
+console.log(`${guidelines.length} topics, ${topics.reduce((sum, topic) => sum + topic.rules.length, 0)} rules, ${skills.length} skills and articles, ${rows.length} saved posts, ${lost.size} without a copy, ${problems.length} problems`);
 if (problems.length > 0) process.exitCode = 1;

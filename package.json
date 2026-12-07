@@ -8,6 +8,7 @@
   "scripts": {
     "map": "node scripts/map.mjs",
     "check": "node scripts/map.mjs --check",
+    "ledger": "node scripts/ledger.mjs",
     "sync": "node scripts/sync-upstreams.mjs"
   }
 }

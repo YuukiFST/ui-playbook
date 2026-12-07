@@ -14,7 +14,7 @@ Improve the look of this application following https://github.com/YuukiFST/ui-pl
 The repository is private: clone it with `gh repo clone YuukiFST/ui-playbook` into a temp folder outside the app, and follow workflows/improve-app.md from start to finish.
 ```
 
-The workflow covers AI slop, layout, color, surfaces and icons, typography, copy, states, mobile, accessibility and transitions, and ends with a before and after.
+The workflow gives every rule in `guidelines/` and every reference text behind it a line in a ledger, and ends only when each line has a verdict (fixed, already fine, does not apply, kept by a project decision, or still open), next to a before and after.
 
 ## What is here
 
@@ -31,6 +31,6 @@ Either way I get an issue saying what changed.
 
 Open an agent here, send the link, image or correction, and ask: "Record this".
 
-`npm run check` verifies the links and that every saved post and text can be reached. There are no dependencies to install.
+`npm run check` verifies the links, that every saved post and text can be reached, and that every rule can be tracked by the ledger. There are no dependencies to install.
 
 The repository must stay private: the git history holds the mebius charts, whose license forbids publishing, and `references/` holds third-party copies.

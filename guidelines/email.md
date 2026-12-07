@@ -4,14 +4,13 @@
 
 Sources: [John Phamous, failed-payment email](https://x.com/JohnPhamous/status/2118044364329140653) and [Vercel's transactional email guidelines](https://x.com/JohnPhamous/status/2090125401586794796) (only the opening shown in the post is public).
 
-Decide whether to send first: the activity feed and audit logs are the full record, and email is a selective intervention.
-Default to not sending; send only when all of these hold:
-
-- An authoritative event, requested action or current state exists.
-- The recipient is directly affected, accountable, or must act.
-- Email is needed to deliver an authentication or recovery step, or the information stays useful outside the product session.
-- Email is proportionate to the urgency and consequence.
-- Email adds value beyond the activity feed, audit logs or an in-product notification.
+- **Decide whether to send first:** the activity feed and audit logs are the full record, and email is a selective intervention.
+  Default to not sending; send only when all of these hold:
+  - An authoritative event, requested action or current state exists.
+  - The recipient is directly affected, accountable, or must act.
+  - Email is needed to deliver an authentication or recovery step, or the information stays useful outside the product session.
+  - Email is proportionate to the urgency and consequence.
+  - Email adds value beyond the activity feed, audit logs or an in-product notification.
 
 The guidelines also cover timing, copywriting and deliverability, never assume what the author did not say (they ask clarifying questions), and are enforced in code review.
 For the content:

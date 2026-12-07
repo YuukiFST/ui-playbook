@@ -5,11 +5,10 @@ Source: MengTo's [no-ai-design-slop](../references/skills/mengto/no-ai-design-sl
 
 ## Removal test
 
-Run it on every gradient, glow, glass layer, pill, eyebrow, icon tile, nested card, decorative number and entrance animation:
-
-1. Name the element and the job it does (information, state, action, hierarchy or brand).
-2. Picture the screen without it. If nothing is lost, delete it.
-3. If something real is lost, make the smallest fix with the existing system; a new effect is not a replacement.
+- **Every decoration passes the removal test:** run it on every gradient, glow, glass layer, pill, eyebrow, icon tile, nested card, decorative number and entrance animation.
+  1. Name the element and the job it does (information, state, action, hierarchy or brand).
+  2. Picture the screen without it. If nothing is lost, delete it.
+  3. If something real is lost, make the smallest fix with the existing system; a new effect is not a replacement.
 
 ## Make it specific
 
