@@ -27,6 +27,7 @@ Source: the "Data and evidence" section of [vercel.com/design.md](https://vercel
 - **Direct labels over legends:** each series is labeled where it ends; a legend is the fallback.
 - **A caption that says what to notice,** plus a table or text alternative for the data.
 - **A chart only when it is faster:** tables for exact lookup, one sentence for one conclusion, a chart for a relationship the eye reads faster than text.
+- **Missing is not zero:** where nothing was measured, draw no line and show no number, and leave a gap instead of joining the points; the axes stay ([Kevin Dukkon](../references/kevdu/empty-states.md)).
 - **Series differ by shape and color:** each series in a scatter plot gets its own marker shape as well as its color, in the plot and the legend ([John Phamous](https://x.com/JohnPhamous/status/2104620912192659570)).
 
 ## Diagrams

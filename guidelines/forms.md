@@ -2,7 +2,7 @@
 
 ## Forms
 
-Sources: John Phamous ([address](https://x.com/JohnPhamous/status/2112593448109035761), [textarea](https://x.com/JohnPhamous/status/2086863914021834987)).
+Sources: John Phamous ([address](https://x.com/JohnPhamous/status/2112593448109035761), [textarea](https://x.com/JohnPhamous/status/2086863914021834987)) and Gabriel ([textarea](https://x.com/gabriell_lab/status/2061425854844924325)).
 
 - **Paste the whole address:** pasting a full address into the first line splits it and fills the other fields (number, city, state, postal code); the user checks instead of retyping.
 - **Textarea grows with its content:** the field gets taller as text is added (`field-sizing: content`, with a max height), instead of trapping the text in its own scroll box.

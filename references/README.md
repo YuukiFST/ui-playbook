@@ -20,6 +20,7 @@ Everything was sent by the user.
 | `vercel/design-engineer.md` | [vercel.com/design/engineer](https://vercel.com/design/engineer), text extracted from the HTML | 2026-12-04 | Vercel documentation, consultation only |
 | `vercel/teaching-agents-product-design.md` | [Teaching agents product design at Vercel](https://vercel.com/blog/teaching-agents-product-design-at-vercel) | 2026-12-04 | Vercel blog, consultation only |
 | `x/` | Posts listed in `x/posts.txt`, downloaded by `node references/x/fetch.mjs` through the [fxtwitter](https://github.com/FxEmbed/FxEmbed) API (X requires login) | 2026-12-04 and 2026-12-07 | The authors', consultation only |
+| `kevdu/` | Kevin Dukkon's [tooltip-delay](https://www.kevdu.co/reads/tooltip-delay), [sizing-dropdown-menus](https://www.kevdu.co/reads/sizing-dropdown-menus) and [empty-states](https://www.kevdu.co/reads/empty-states), text extracted from the HTML | 2026-12-07 | No license: consultation only |
 | `philpitus/components.md` | [philpitus.com/components](https://philpitus.com/components), only the index of demos | 2026-12-04 | No license: visual reference only |
 
 Known gaps:
@@ -33,7 +34,7 @@ Known gaps:
 
 - **Tips by Gabriel ([`gabriell_lab`](https://x.com/search?q=from%3Agabriell_lab%20tip)) and Michael Filipiuk ([`MichaelFilipiuk`](https://x.com/search?q=from%3AMichaelFilipiuk%20tip)):** both post many tips, but X search requires login.
   The user will send the post URLs; when they arrive, follow "Record something new" in [`AGENTS.md`](../AGENTS.md).
-  19 of Gabriel's posts are already in `x/gabriell_lab/`; none of Michael's.
+  20 of Gabriel's posts are already in `x/gabriell_lab/`, and 1 of Michael's in `x/MichaelFilipiuk/`.
 
 ## Update
 

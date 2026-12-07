@@ -33,6 +33,18 @@ Source: the "Frame the reader's job" section of [vercel.com/design.md](https://v
 - **A neutral default subset:** a long filterable table opens on the rows the reader's task needs (all failures, all exceptions), not on "All", and never on hand-picked favorable rows.
 - **Say what is shown:** the active filter and the current and total counts stay visible, with a one-step way to show every row.
 
+## Empty states
+
+Source: [Kevin Dukkon](../references/kevdu/empty-states.md), which has ready copy for each type.
+
+- **Say why it is empty and what fills it:** a title of up to five words names what is missing ("No invoices yet"), and one sentence says what makes it appear, without repeating the title; never "No data found", a joke or blame.
+- **One action, or none:** a verb and a noun ("Create project", not "Get started"), with docs as a text link below.
+  A cleared inbox needs no button; someone without permission sees who has it and a way to ask, not a disabled button.
+- **No results shows the search and the way back:** repeat the query in quotes and offer a wider search; if a filter hides items, name it and count them ("3 tasks are hidden by Status: Open").
+- **Only after the answer arrives:** a skeleton while loading, and a failed request gets its own message with "Try again"; "No projects yet" never flashes before the projects.
+- **Keep the frame:** an empty table keeps its header and an empty folder its path, so nothing jumps when the first row arrives.
+- **One component, three sizes:** page (small visual, title, line, action), card (the same, tighter) and inline (one line of text, no icon), in one visual style across the product; a large illustration only on a full page at first use.
+
 ## Notification feed
 
 Source: [John Phamous](https://x.com/JohnPhamous/status/2069106900437012534).

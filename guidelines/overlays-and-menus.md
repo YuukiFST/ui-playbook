@@ -17,6 +17,11 @@ Source: [John Phamous](https://x.com/JohnPhamous/status/2120943475160158533).
 
 - **One surface:** moving from one trigger to its neighbor, the same tooltip changes content and position instead of one unmounting and another mounting; the eye follows one box instead of watching two flash.
   After the first tooltip opens, its peers appear with no delay and no enter animation.
+  The shared box belongs to one group, such as a toolbar's formatting buttons; a control outside the group (the delete button beside it) opens its own ([n___vc](https://x.com/n___vc/status/2086827876616204443)).
+- **The first waits 400 ms, the next ones open at once:** the delay keeps tooltips from flashing under a pointer just passing by, while the button itself reacts right away; a neighbor reached within 300 ms of the last one closing also skips the wait ([Kevin Dukkon](../references/kevdu/tooltip-delay.md), also for the next two rules).
+  Keyboard focus never waits, and neither do places where pointing is the task: chart points, a slider's value, a video scrubber.
+- **Closes fast, but can be reached:** it closes about 100 ms after the pointer leaves, stays open while the pointer is on it, and closes on Escape or a click.
+- **One short line that adds to the label:** the name with its shortcut beside it, 8px from the trigger; a heading or a link makes it a popover, and nothing important lives only in a tooltip, since touch has no hover.
 - **Enter from the side it actually opened on:** when the browser flips a tooltip at the viewport edge, an anchored container query (`@container anchored(fallback: flip-block)`) detects the chosen fallback, so the enter animation comes from the right direction ([Gabriel](https://x.com/gabriell_lab/status/2084276632353690061), [MDN `@container`](https://developer.mozilla.org/en-US/docs/Web/CSS/@container)).
 - **Highlight the difference:** when a tooltip compares similar values (versions, paths, long names), highlight the part that changes, so the reader reads only the delta.
 
@@ -33,8 +38,19 @@ Sources: John Phamous ([toolbar modals](https://x.com/JohnPhamous/status/2079253
 
 - **Opening a modal moves nothing behind it:** the scroll lock's `overflow: hidden` removes the scrollbar and shifts the page about 15px; reserve its space with `html { scrollbar-gutter: stable }`, or use a library whose scroll lock does it (Base UI's `useScrollLock` sets `scrollbar-gutter: stable` while locked) ([Gabriel](https://x.com/gabriell_lab/status/2087520044196507963), [MDN](https://developer.mozilla.org/en-US/docs/Web/CSS/scrollbar-gutter)).
 - **A scrolling menu cuts its last item:** its max height leaves the bottom item partly visible, which signals there is more below ([John Phamous](https://x.com/JohnPhamous/status/2102084206902022324)).
+- **Arrow keys keep the menu's padding:** `scroll-padding-block` equal to the list's padding (4px in the post) stops the highlighted item from sticking to the edge when the keyboard scrolls to it ([n___vc](https://x.com/n___vc/status/2120560915552842188)).
+- **The widest item sets the menu's width:** `width: max-content` with 16px after the longest label, at least 132px and at most 240px; a longer label truncates and shows in full on hover and focus ([Kevin Dukkon](../references/kevdu/sizing-dropdown-menus.md), also for the next rule).
+  A select's list is also at least as wide as its field.
+- **Menu rows:** 32px tall (44px on touch) and clickable edge to edge; every item has a 16px icon or none does; labels start with a verb; unavailable items stay in place, grayed out; the destructive one goes last, in red, and asks for confirmation.
+  One or two actions are buttons, not a menu.
+
+## Toasts
+
+- **A repeated action reuses its toast:** saving three times shows one "Draft saved" that bounces slightly each time, not a stack of three; different messages still get their own ([n___vc](https://x.com/n___vc/status/2080314219388346587)).
+  To replay the bounce, alternate between two identical keyframes, since setting the same animation name again does not restart it; each repeat also restarts the toast's timer, and under `prefers-reduced-motion: reduce` it does not bounce.
 
 ## Go deeper
 
+- Timing table and code for tooltips: [tooltip-delay](../references/kevdu/tooltip-delay.md). Menu CSS and keyboard table: [sizing-dropdown-menus](../references/kevdu/sizing-dropdown-menus.md).
 - Toasts with Sonner: [ask-sonner](../references/skills/emilkowalski/ask-sonner/SKILL.md).
 - Live demos of tooltips, toasts and hold-to-confirm: [philpitus](../references/philpitus/components.md).
