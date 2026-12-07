@@ -45,7 +45,6 @@ Skills de terceiros que conduzem uma tarefa inteira; siga o `SKILL.md`.
 | --- | --- |
 | Web app com cara de nativo no celular | [mobile-native](references/skills/emilkowalski/mobile-native/SKILL.md) |
 | Animação em React Native ou Expo | [animate-expo](references/skills/emilkowalski/animate-expo/SKILL.md) |
-| Código Swift | [write-swift](references/skills/emilkowalski/write-swift/SKILL.md) |
 | Construir a partir de Figma ou imagem | [build-design](references/skills/jakubkrehel/build-design/SKILL.md) |
 | Entender como um site ou efeito foi feito | [explain-interface](references/skills/jakubkrehel/explain-interface/SKILL.md) |
 | Comparar versões de uma ideia nova | [prototype](references/skills/emilkowalski/prototype/SKILL.md) |
@@ -53,7 +52,6 @@ Skills de terceiros que conduzem uma tarefa inteira; siga o `SKILL.md`.
 | Escolher uma biblioteca de UI | [pick-ui-library](references/skills/emilkowalski/pick-ui-library/SKILL.md) |
 | Transformar correções de design em regras | [learn-taste](references/skills/emilkowalski/learn-taste/SKILL.md) |
 | Melhorar um projeto sem supervisão | [afk](references/skills/jakubkrehel/afk/SKILL.md) |
-| Criar skills a partir de sessões passadas | [upskill](references/skills/jakubkrehel/upskill/SKILL.md) |
 | Descobrir qual skill do Emil usar | [ask-emil](references/skills/emilkowalski/ask-emil/SKILL.md) |
 
 Sobre gosto e postura: [design-engineer](references/vercel/design-engineer.md), [taste-is-trained](references/skills/craft/articles/craft/taste-is-trained.mdx), [how-to-get-references](references/skills/craft/articles/craft/how-to-get-references.mdx), [novelty-budget](references/skills/craft/articles/craft/novelty-budget.mdx), [timelessness](references/skills/craft/articles/craft/timelessness.mdx).

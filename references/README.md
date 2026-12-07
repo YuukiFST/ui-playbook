@@ -11,8 +11,8 @@ Tudo foi enviado pelo usuário. Sem outra data na coluna "Versão", foi baixado 
 | Pasta | Origem | Versão | Licença |
 | --- | --- | --- | --- |
 | `skills/mengto/` | [MengTo/Skills](https://github.com/MengTo/Skills/tree/main/agent-skills/ui), `no-ai-design-slop` e `audit-ai-design-slop` | `30809c8` | MIT |
-| `skills/jakubkrehel/` | [jakubkrehel/skills](https://github.com/jakubkrehel/skills), pasta `skills/` | `672ae44` | MIT |
-| `skills/emilkowalski/` | [emilkowalski/skills](https://github.com/emilkowalski/skills), pasta `skills/` e os dois cheatsheets | `f2a50de` | MIT |
+| `skills/jakubkrehel/` | [jakubkrehel/skills](https://github.com/jakubkrehel/skills), pasta `skills/` sem `upskill` (removida a pedido) | `672ae44` | MIT |
+| `skills/emilkowalski/` | [emilkowalski/skills](https://github.com/emilkowalski/skills), pasta `skills/` sem `write-swift` (removida a pedido) e os dois cheatsheets | `f2a50de` | MIT |
 | `skills/craft/` | [gustavo-fior/craft](https://github.com/gustavo-fior/craft), `skills/craft-design-engineering/` e `content/` (em `articles/`) | `586e23b` | Sem licença: todos os direitos reservados, só consulta |
 | `skills/vercel-cli-ux/` | [vercel/vercel `packages/cli/.agents/skills/cli-ux/SKILL.md`](https://github.com/vercel/vercel/blob/main/packages/cli/.agents/skills/cli-ux/SKILL.md) | `155eacf` | Apache-2.0 (repo vercel/vercel) |
 | `vercel/web-interface-guidelines/` | [vercel-labs/web-interface-guidelines](https://github.com/vercel-labs/web-interface-guidelines), o mesmo conteúdo de [vercel.com/design/guidelines](https://vercel.com/design/guidelines) | `434b7f9` | MIT |
