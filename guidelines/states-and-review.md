@@ -13,5 +13,5 @@ Source: [John Phamous, request outcomes](https://x.com/JohnPhamous/status/209085
 ## Go deeper
 
 - Review a screen: [better-interface](../references/skills/jakubkrehel/better-interface/SKILL.md). Review a diff or PR: [interface-review](../references/skills/jakubkrehel/interface-review/SKILL.md). Overall craft bar: [emil-design-eng](../references/skills/emilkowalski/emil-design-eng/SKILL.md), [craft-design-engineering](../references/skills/craft/craft-design-engineering/SKILL.md), [ui-cheatsheet](../references/skills/emilkowalski/ui-cheatsheet.md).
-- Generic AI look: [no-ai-design-slop](../references/skills/mengto/no-ai-design-slop/SKILL.md) while building, [audit-ai-design-slop](../references/skills/mengto/audit-ai-design-slop/SKILL.md) when auditing.
+- Generic AI look: [ai-slop](ai-slop.md).
 - Worst-case data: [break-ui](../references/skills/emilkowalski/break-ui/SKILL.md), [break](../references/skills/jakubkrehel/break/SKILL.md). Every state on one page: [state-machine](../references/skills/jakubkrehel/state-machine/SKILL.md).

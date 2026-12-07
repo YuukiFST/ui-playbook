@@ -2,7 +2,7 @@
 
 Os originais de onde as regras de [`guidelines/`](../guidelines/) saíram, e a origem de cada um.
 Para saber o que ler em uma tarefa, comece pelo [`AGENTS.md`](../AGENTS.md).
-O índice dos posts do X, com a regra que cada um gerou, é [`x/INDEX.md`](x/INDEX.md).
+O índice dos posts do X, com a regra que cada um gerou, é [`x/INDEX.md`](x/INDEX.md); o das skills é [`skills/INDEX.md`](skills/INDEX.md).
 
 ## Origem
 
@@ -10,12 +10,12 @@ Tudo foi enviado pelo usuário. Sem outra data na coluna "Versão", foi baixado 
 
 | Pasta | Origem | Versão | Licença |
 | --- | --- | --- | --- |
-| `skills/mengto/` | [MengTo/Skills](https://github.com/MengTo/Skills/tree/main/agent-skills/ui), `no-ai-design-slop` e `audit-ai-design-slop` | `30809c8` | MIT |
-| `skills/jakubkrehel/` | [jakubkrehel/skills](https://github.com/jakubkrehel/skills), pasta `skills/` sem `upskill` (removida a pedido) | `672ae44` | MIT |
-| `skills/emilkowalski/` | [emilkowalski/skills](https://github.com/emilkowalski/skills), pasta `skills/` sem `write-swift` (removida a pedido) e os dois cheatsheets | `f2a50de` | MIT |
-| `skills/craft/` | [gustavo-fior/craft](https://github.com/gustavo-fior/craft), `skills/craft-design-engineering/` e `content/` (em `articles/`) | `586e23b` | Sem licença: todos os direitos reservados, só consulta |
-| `skills/vercel-cli-ux/` | [vercel/vercel `packages/cli/.agents/skills/cli-ux/SKILL.md`](https://github.com/vercel/vercel/blob/main/packages/cli/.agents/skills/cli-ux/SKILL.md) | `155eacf` | Apache-2.0 (repo vercel/vercel) |
-| `vercel/web-interface-guidelines/` | [vercel-labs/web-interface-guidelines](https://github.com/vercel-labs/web-interface-guidelines), o mesmo conteúdo de [vercel.com/design/guidelines](https://vercel.com/design/guidelines) | `434b7f9` | MIT |
+| `skills/mengto/` | [MengTo/Skills](https://github.com/MengTo/Skills/tree/main/agent-skills/ui), `no-ai-design-slop` e `audit-ai-design-slop` | `upstreams.json` | MIT |
+| `skills/jakubkrehel/` | [jakubkrehel/skills](https://github.com/jakubkrehel/skills), pasta `skills/` sem `upskill` (excluída a pedido) | `upstreams.json` | MIT |
+| `skills/emilkowalski/` | [emilkowalski/skills](https://github.com/emilkowalski/skills), pasta `skills/` sem `write-swift` (excluída a pedido) e os dois cheatsheets | `upstreams.json` | MIT |
+| `skills/craft/` | [gustavo-fior/craft](https://github.com/gustavo-fior/craft), `skills/craft-design-engineering/` e `content/` (em `articles/`) | `upstreams.json` | Sem licença: todos os direitos reservados, só consulta |
+| `skills/vercel-cli-ux/` | [vercel/vercel `packages/cli/.agents/skills/cli-ux/SKILL.md`](https://github.com/vercel/vercel/blob/main/packages/cli/.agents/skills/cli-ux/SKILL.md) | `upstreams.json` | Apache-2.0 (repo vercel/vercel) |
+| `vercel/web-interface-guidelines/` | [vercel-labs/web-interface-guidelines](https://github.com/vercel-labs/web-interface-guidelines), o mesmo conteúdo de [vercel.com/design/guidelines](https://vercel.com/design/guidelines) | `upstreams.json` | MIT |
 | `vercel/design.md` | [vercel.com/design.md](https://vercel.com/design.md) | 2026-12-04 | Documentação da Vercel, só consulta |
 | `vercel/design-engineer.md` | [vercel.com/design/engineer](https://vercel.com/design/engineer), texto extraído do HTML | 2026-12-04 | Documentação da Vercel, só consulta |
 | `vercel/teaching-agents-product-design.md` | [Teaching agents product design at Vercel](https://vercel.com/blog/teaching-agents-product-design-at-vercel) | 2026-12-04 | Blog da Vercel, só consulta |
@@ -37,8 +37,8 @@ Lacunas conhecidas:
 
 ## Atualizar
 
-Repos do GitHub: clone com `--depth 1`, copie as mesmas pastas da tabela e atualize a coluna "Versão" com o SHA novo.
+Repos do GitHub: o workflow `sync-skills` atualiza todo dia a partir de [`upstreams.json`](upstreams.json), que guarda o commit de cada cópia. À mão: `npm run sync`.
 
-Páginas da Vercel: todas aceitam `.md` no fim da URL ou o header `Accept: text/markdown`.
+Páginas da Vercel, atualizadas só à mão: todas aceitam `.md` no fim da URL ou o header `Accept: text/markdown`.
 
 Posts do X: `node references/x/fetch.mjs --frames` baixa só os que faltam; `--refresh` baixa todos de novo.

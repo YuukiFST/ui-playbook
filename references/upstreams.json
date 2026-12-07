@@ -1,0 +1,67 @@
+[
+  {
+    "id": "mengto",
+    "repo": "MengTo/Skills",
+    "sha": "30809c8",
+    "dest": "references/skills/mengto",
+    "copy": [
+      { "from": "LICENSE", "to": "LICENSE" },
+      { "from": "agent-skills/ui/no-ai-design-slop", "to": "no-ai-design-slop" },
+      { "from": "agent-skills/ui/audit-ai-design-slop", "to": "audit-ai-design-slop" }
+    ]
+  },
+  {
+    "id": "jakubkrehel",
+    "repo": "jakubkrehel/skills",
+    "sha": "672ae44",
+    "dest": "references/skills/jakubkrehel",
+    "copy": [
+      { "from": "LICENSE", "to": "LICENSE" },
+      { "from": "README.md", "to": "README.md" },
+      { "from": "skills", "to": ".", "exclude": ["upskill"] }
+    ]
+  },
+  {
+    "id": "emilkowalski",
+    "repo": "emilkowalski/skills",
+    "sha": "f2a50de",
+    "dest": "references/skills/emilkowalski",
+    "copy": [
+      { "from": "LICENSE", "to": "LICENSE" },
+      { "from": "README.md", "to": "README.md" },
+      { "from": "performance-cheatsheet.md", "to": "performance-cheatsheet.md" },
+      { "from": "ui-cheatsheet.md", "to": "ui-cheatsheet.md" },
+      { "from": "skills", "to": ".", "exclude": ["write-swift", "fix-layout-shift/Untitled"] }
+    ]
+  },
+  {
+    "id": "craft",
+    "repo": "gustavo-fior/craft",
+    "sha": "586e23b",
+    "dest": "references/skills/craft",
+    "copy": [
+      { "from": "README.md", "to": "README.md" },
+      { "from": "skills/craft-design-engineering", "to": "craft-design-engineering" },
+      { "from": "content", "to": "articles" }
+    ]
+  },
+  {
+    "id": "vercel-cli-ux",
+    "repo": "vercel/vercel",
+    "sha": "155eacf",
+    "dest": "references/skills/vercel-cli-ux",
+    "copy": [{ "from": "packages/cli/.agents/skills/cli-ux/SKILL.md", "to": "SKILL.md" }]
+  },
+  {
+    "id": "web-interface-guidelines",
+    "repo": "vercel-labs/web-interface-guidelines",
+    "sha": "434b7f9",
+    "dest": "references/vercel/web-interface-guidelines",
+    "copy": [
+      { "from": "AGENTS.md", "to": "AGENTS.md" },
+      { "from": "LICENSE", "to": "LICENSE" },
+      { "from": "README.md", "to": "README.md" },
+      { "from": "command.md", "to": "command.md" }
+    ]
+  }
+]
