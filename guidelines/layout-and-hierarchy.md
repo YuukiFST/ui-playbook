@@ -1,0 +1,42 @@
+# Layout and hierarchy
+
+## Hierarchy and restraint
+
+Source: [vercel.com/design.md](https://vercel.com/design.md), sections "Choose the composition", "Typography and rhythm", "Color, surfaces, and boundaries", "Motion and delight" and "Reject generated-design reflexes".
+That file is Vercel's brand guide for report pages; only the rules that hold outside the brand are here.
+
+- **Typography before surfaces:** hierarchy comes from size, weight and space; a border, card or color comes in only when spacing cannot express the grouping.
+  No cards inside cards, and no border used to repair weak hierarchy.
+- **Align the text, not the tint:** a chip or row with a tinted background (selected, hovered, a tag in a list) lets the tint hang outside the column, with a negative inline margin equal to its padding, so its text starts on the same edge as the plain text above and below ([Juliette](https://x.com/shedsgns/status/2114582799072317610)).
+  That margin aligns an edge and owns no gap, so **Every gap has one owner** still holds.
+- **Color with meaning:** color only for state, action or data, always paired with a non-color cue; a favorable value does not turn green just for being favorable.
+- **Metadata yields to the title:** at rest, a row's tags stack and overlap so the title gets the width; on hover they spread into full tags ([Gabriel](https://x.com/gabriell_lab/status/2117611847805272267)).
+  Keyboard focus spreads them too, and touch, with no hover, shows the full tags where they fit.
+- **Equal peers, equal treatment:** equivalent items share type role, size, weight and number format; none grows because its text or value is longer.
+- **Every gap has one owner:** the container (stack, grid) sets the gap and its children add no margin of their own; an odd gap is fixed in the grouping, never with a one-off margin.
+- **Readable text:** body copy at a comfortable size, around 60 to 68 characters per line; never tiny gray text to make density fit.
+- **Sentence-case headings** that state the conclusion or the question, with no all-caps eyebrows and no decorative section numbers.
+- **Stillness by default:** motion only explains a state change, keeps continuity, or confirms an action; nothing reveals on scroll or moves on hover for decoration.
+- **Reject generated-design reflexes:** decorative gradients, glows, glass and shadows; a centered hero followed by a card grid; pills for ordinary metadata; icons in colored tiles; a legend where a direct label fits.
+- **Squint test:** at a glance the dominant element is obvious; with the text blurred, the hierarchy still shows grouping, emphasis and sequence.
+
+From John Phamous's polish posts, linked per rule:
+
+- **One container per group:** remove wrapper layers (a section around cards, a box inside a card, a background behind a header) until each group has one surface, and delete a subtitle that only restates its heading ([feature flags](https://x.com/JohnPhamous/status/2082515253901045825), [marketplace](https://x.com/JohnPhamous/status/2084689582289981898)).
+  A summary row does not repeat a value already visible below it, and a separator between blocks already apart goes ([env var types](https://x.com/JohnPhamous/status/2084327193753330146)).
+- **Lead with the action:** an instruction opens with what the user must do, then why ("Update the DNS records at your provider to match the records below") ([post](https://x.com/JohnPhamous/status/2079978538602840525)).
+- **Blocks share edges:** a panel's description, alerts, table and notes start on one left edge, and a page's header, media and body share its vertical grid lines ([DNS settings](https://x.com/JohnPhamous/status/2079978538602840525), [marketplace](https://x.com/JohnPhamous/status/2084689582289981898)).
+- **Align ink, not boxes:** a column of numerals or icons under a heading shifts by the glyph's side bearing (2px in the post) so the visible edges line up, checked against a guide line ([post](https://x.com/JohnPhamous/status/2099547481952633175)); an icon inside a label ("Build in [logo]") sits on the text's line so it reads as a word ([post](https://x.com/JohnPhamous/status/2084689582289981898)).
+- **Failures outweigh successes:** in a list of mostly successes, the error icon is a filled high-contrast shape and success a light glyph, so the rare failure stands out by shape and weight, not hue alone ([post](https://x.com/JohnPhamous/status/2081790478375346239)).
+
+## Stable layout
+
+- **A scrollbar that appears moves nothing:** any panel whose content may overflow reserves the scrollbar's space (`scrollbar-gutter: stable`), so the content stays put when the scrollbar shows or hides ([John Phamous](https://x.com/JohnPhamous/status/2053886627404275789)).
+
+## Go deeper
+
+- Grouping, alignment, responsive structure: [better-layout](../references/skills/jakubkrehel/better-layout/SKILL.md).
+- Content that jumps: [fix-layout-shift](../references/skills/emilkowalski/fix-layout-shift/SKILL.md).
+- Composition of report and marketing pages: [design](../references/vercel/design.md).
+- Craft articles: [html-background](../references/skills/craft/articles/layout/html-background.mdx), [scroll-fades](../references/skills/craft/articles/layout/scroll-fades.mdx), [clip-path](../references/skills/craft/articles/layout/clip-path.mdx).
+- Geist pages (anatomy, variants, states): [grid](../references/vercel/geist/grid.md), [scroller](../references/vercel/geist/scroller.md), [separator](../references/vercel/geist/separator.md), [book](../references/vercel/geist/book.md), [browser](../references/vercel/geist/browser.md), [phone](../references/vercel/geist/phone.md), [collapse](../references/vercel/geist/collapse.md).

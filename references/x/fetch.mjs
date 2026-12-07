@@ -1,10 +1,12 @@
 // Baixa os posts listados em posts.txt pela API pública do fxtwitter (o X exige login).
-// Uso: node references/x/fetch.mjs [--videos] [--frames]
-// Gera <autor>/<id>.md por post, as imagens em <autor>/media/ e o índice INDEX.md.
+// Uso: node references/x/fetch.mjs [--videos] [--frames] [--refresh]
+// Gera <autor>/<id>.md por post e as imagens em <autor>/media/; o índice INDEX.md sai de `npm run map`.
+// Post já salvo é mantido; --refresh baixa todos de novo.
 // Vídeos: por padrão só a miniatura e a URL do mp4; --videos baixa o mp4 também.
 // --frames gera <id>-<n>-frames.jpg, uma folha 3x3 com 9 quadros espaçados do vídeo, para quem não assiste vídeo
 // (precisa de ffmpeg no PATH, ou do caminho dele em FFMPEG).
 import { execFile } from 'node:child_process';
+import { existsSync } from 'node:fs';
 import { mkdir, mkdtemp, readFile, rm, writeFile } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import { dirname, join } from 'node:path';
@@ -14,6 +16,7 @@ import { promisify } from 'node:util';
 const root = dirname(fileURLToPath(import.meta.url));
 const withVideos = process.argv.includes('--videos');
 const withFrames = process.argv.includes('--frames');
+const refresh = process.argv.includes('--refresh');
 const ffmpeg = process.env.FFMPEG ?? 'ffmpeg';
 const run = promisify(execFile);
 const statusUrl = /^https:\/\/x\.com\/([^/]+)\/status\/(\d+)/;
@@ -83,13 +86,11 @@ async function savePost(author, id) {
   }
   if (mediaLines.length > 0) lines.push('', ...mediaLines);
   await writeFile(join(dir, `${id}.md`), `${lines.join('\n')}\n`);
-
-  const kinds = (tweet.media?.all ?? []).map((media) => media.type).join(', ') || 'só texto';
-  return { author, id, date: tweet.created_timestamp, text: tweet.text.split('\n')[0], kinds };
 }
 
 const urls = (await readFile(join(root, 'posts.txt'), 'utf8')).split('\n').map((line) => line.trim()).filter(Boolean);
-const saved = [];
+let saved = 0;
+let kept = 0;
 const failed = [];
 for (const url of urls) {
   const match = url.match(statusUrl);
@@ -97,23 +98,18 @@ for (const url of urls) {
     failed.push(`${url}: não é uma URL de post`);
     continue;
   }
+  const [, author, id] = match;
+  if (!refresh && existsSync(join(root, author, `${id}.md`))) {
+    kept += 1;
+    continue;
+  }
   try {
-    saved.push(await savePost(match[1], match[2]));
+    await savePost(author, id);
+    saved += 1;
   } catch (error) {
     failed.push(`${url}: ${error.message}`);
   }
 }
 
-saved.sort((a, b) => a.author.localeCompare(b.author) || b.date - a.date);
-const index = [
-  '# Posts do X',
-  '',
-  'Gerado por `node references/x/fetch.mjs`; não edite à mão.',
-  '',
-  '| Post | Primeira linha | Mídia |',
-  '| --- | --- | --- |',
-  ...saved.map((post) => `| [${post.author}/${post.id}](${post.author}/${post.id}.md) | ${post.text.replaceAll('|', '\\|')} | ${post.kinds} |`),
-];
-if (failed.length > 0) index.push('', '## Falharam', '', ...failed.map((line) => `- ${line}`));
-await writeFile(join(root, 'INDEX.md'), `${index.join('\n')}\n`);
-console.log(JSON.stringify({ saved: saved.length, failed }));
+console.log(JSON.stringify({ saved, kept, failed }));
+if (failed.length > 0) process.exitCode = 1;

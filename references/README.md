@@ -1,45 +1,12 @@
 # Referências
 
-Material de consulta permanente para qualquer agente que construa, porte ou revise UI com este design system.
-Tudo aqui é cópia da origem, sem edição: muda só quando a origem é baixada de novo (veja "Atualizar").
-
-## Ordem de autoridade
-
-Quando duas referências discordam, vale a de cima:
-
-1. **Overrides do usuário** (`sources/` e o slot que cada um ocupa): definem a forma, o efeito, a animação e o layout do componente daquele slot.
-2. **Geist** (`vercel/geist/`): a base. Define o tema (cores, tipografia, materiais, grid) e a forma de todo componente que ainda não tem override.
-3. **Regras de qualidade**: [`GUIDELINES.md`](../GUIDELINES.md) e [`vercel/web-interface-guidelines/`](vercel/web-interface-guidelines/README.md). Valem para todo componente, da base ou de override.
-4. **Skills** (`skills/`): lentes de construção e revisão. Ajudam a executar e auditar, não mudam o tema nem a forma de um slot.
-
-## Qual consultar
-
-| Tarefa | Leia |
-| --- | --- |
-| Cor, tipografia, raio, sombra, grid | `vercel/geist/colors.md`, `typography.md`, `materials.md`, `grid.md`, `font.md` |
-| Componente da base | `vercel/geist/<componente>.md` (API, variantes, estados, exemplos) |
-| Peça de marketing, deck, relatório, social card | `vercel/design.md` |
-| Interação, foco, formulário, acessibilidade, performance | `vercel/web-interface-guidelines/README.md` |
-| Animação (criar, revisar, cortar) | `skills/emilkowalski/` (`animate`, `review-animations`, `improve-animations`, `animation-performance`), `skills/jakubkrehel/better-motion/`, `skills/craft/articles/motion/` |
-| Layout, espaçamento, raio aninhado, hit area | `skills/jakubkrehel/better-layout/`, `skills/craft/articles/layout/` |
-| Cor e contraste | `skills/jakubkrehel/better-colors/`, `skills/craft/articles/color/` |
-| Tipografia | `skills/jakubkrehel/better-typography/`, `skills/craft/articles/typography/` |
-| Acessibilidade | `skills/jakubkrehel/better-accessibility/` |
-| Texto de interface | `skills/jakubkrehel/better-writing/` |
-| Revisão geral de uma tela | `skills/jakubkrehel/interface-review/`, `skills/craft/craft-design-engineering/` |
-| Tirar cara de "feito por IA" | `skills/mengto/no-ai-design-slop/` (ao construir), `skills/mengto/audit-ai-design-slop/` (ao auditar) |
-| Testar o limite de um componente | `skills/emilkowalski/break-ui/`, `skills/jakubkrehel/break/` |
-| Layout shift | `skills/emilkowalski/fix-layout-shift/` |
-| UI de linha de comando | `skills/vercel-cli-ux/SKILL.md` |
-| UI de agente (status, aprovação, contexto, tokens) | `philpitus/components.md` (demos ao vivo) |
-| Detalhes de produto real (tabela, email, formulário, loading, cópia, contexto para agentes) | `x/INDEX.md`: posts de John Phamous e nonzeroexitcode. O texto é curto; a lição está na imagem em `x/<autor>/media/`, então abra a imagem |
-| Postura do design engineer | `vercel/design-engineer.md`, `vercel/teaching-agents-product-design.md` |
-
-Os skills foram escritos para serem carregados por agentes: leia o `SKILL.md` primeiro e os arquivos que ele aponta só quando a tarefa pedir.
+Os originais de onde as regras de [`guidelines/`](../guidelines/) saíram, e a origem de cada um.
+Para saber o que ler em uma tarefa, comece pelo [`AGENTS.md`](../AGENTS.md).
+O índice dos posts do X, com a regra que cada um gerou, é [`x/INDEX.md`](x/INDEX.md).
 
 ## Origem
 
-Baixado em 2026-12-04.
+Tudo foi enviado pelo usuário. Sem outra data na coluna "Versão", foi baixado em 2026-12-04.
 
 | Pasta | Origem | Versão | Licença |
 | --- | --- | --- | --- |
@@ -53,21 +20,27 @@ Baixado em 2026-12-04.
 | `vercel/design.md` | [vercel.com/design.md](https://vercel.com/design.md) | 2026-12-04 | Documentação da Vercel, só consulta |
 | `vercel/design-engineer.md` | [vercel.com/design/engineer](https://vercel.com/design/engineer), texto extraído do HTML | 2026-12-04 | Documentação da Vercel, só consulta |
 | `vercel/teaching-agents-product-design.md` | [Teaching agents product design at Vercel](https://vercel.com/blog/teaching-agents-product-design-at-vercel) | 2026-12-04 | Blog da Vercel, só consulta |
-| `x/` | Posts listados em `x/posts.txt`, baixados por `node references/x/fetch.mjs` pela API do [fxtwitter](https://github.com/FxEmbed/FxEmbed) (o X exige login) | 2026-12-04 | Dos autores, só consulta |
+| `x/` | Posts listados em `x/posts.txt`, baixados por `node references/x/fetch.mjs` pela API do [fxtwitter](https://github.com/FxEmbed/FxEmbed) (o X exige login) | 2026-12-04 e 2026-12-07 | Dos autores, só consulta |
+| `dashboards/*.{jpg,png}` | 8 dashboards enviados como imagem; autores não informados | 2026-12-03 | Dos autores, só consulta |
+| `dashboards/ingotui/` | Capturas dos 15 templates de [ingotui.com/templates](https://ingotui.com/templates) | 2026-12-03 | Do site, só consulta |
+| `components/mebius-charts/` | [mebius.design/freebies/charts](https://www.mebius.design/freebies/charts), 62 chart cards em React | 2026-10-30 | Uso em projetos próprios e de clientes; publicar os arquivos é proibido |
+| `components/loading-dev/` | [jakubkrehel/loading](https://github.com/jakubkrehel/loading), 36 spinners em React | `v0.3.8`, 2026-11-09 | MIT |
 | `philpitus/components.md` | [philpitus.com/components](https://philpitus.com/components), só o índice das demos | 2026-12-04 | Sem licença: só referência visual |
 
 Lacunas conhecidas:
 
 - `geist/icons` e `geist/terminal` não têm versão Markdown (o servidor responde "Not found" em `.md`). Consulte no site.
-- Os componentes do Geist são publicados como `@vercel/geistcn`, que não está no npm público (404 em 2026-12-04). As páginas trazem a API e exemplos de uso, não a implementação: a base deste repo é reconstruída a partir delas.
+- Os componentes do Geist são publicados como `@vercel/geistcn`, que não está no npm público (404 em 2026-12-04). As páginas trazem a API e exemplos de uso, não a implementação.
 - Do repo `gustavo-fior/craft` só vieram o skill e os artigos; o site Next.js com as demos ficou de fora.
 - Vídeos do X: cada um tem a miniatura, a URL do mp4 e uma folha com 9 quadros em ordem (`<id>-<n>-frames.jpg`, gerada por `fetch.mjs --frames` com ffmpeg), que é como um agente "assiste" o vídeo.
-- As lições dos posts já estão destiladas em [`GUIDELINES.md`](../GUIDELINES.md), com o link de cada post. Três não viraram regra por serem sobre ferramentas de agentes, não interface: `2049537964980728255`, `2049537981346885955` e `2056423342488596576`.
+- O post de Manan Tank (`2122007666835009733`) não está mais acessível (404 em 2026-12-07) e não tinha cópia; sobrou a regra em [`ai-interfaces`](../guidelines/ai-interfaces.md).
+- As preferências em [`user-preferences`](../guidelines/user-preferences.md) vêm das sessões de 2026-12-01 a 2026-12-04; o histórico de conversas do PC anterior não está nesta máquina.
 
 ## Pendente
 
 - **Dicas de Gabriel ([`gabriell_lab`](https://x.com/search?q=from%3Agabriell_lab%20tip)) e Michael Filipiuk ([`MichaelFilipiuk`](https://x.com/search?q=from%3AMichaelFilipiuk%20tip)):** os dois postam muitas dicas, mas a busca do X exige login.
-  O usuário vai mandar as URLs dos posts; quando chegarem, acrescente em `x/posts.txt`, rode `node references/x/fetch.mjs --frames` e destile as regras novas em `GUIDELINES.md`, pulando as que já estão lá (o arquivo já cita vários posts do Gabriel).
+  O usuário vai mandar as URLs dos posts; quando chegarem, siga "Registrar algo novo" no [`AGENTS.md`](../AGENTS.md).
+  19 posts do Gabriel já estão salvos em `x/gabriell_lab/`; do Michael, nenhum.
 
 ## Atualizar
 
@@ -80,6 +53,6 @@ A lista de páginas do Geist sai do sitemap:
 curl -sL https://vercel.com/sitemap.xml | grep -o 'https://vercel.com/geist/[^<]*' | grep -v /assets/
 ```
 
-Posts do X: acrescente a URL em `x/posts.txt` e rode `node references/x/fetch.mjs --frames` (precisa de ffmpeg no PATH ou em `FFMPEG`).
+Posts do X: `node references/x/fetch.mjs --frames` baixa só os que faltam; `--refresh` baixa todos de novo.
 
-Não edite os arquivos copiados à mão; uma regra nossa vai em [`GUIDELINES.md`](../GUIDELINES.md).
+Componentes: "Baixar de novo" no `SOURCE.md` de cada um.

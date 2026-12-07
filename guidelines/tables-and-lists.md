@@ -1,0 +1,46 @@
+# Tables and lists
+
+## Tables
+
+Sources: [John Phamous, numeric columns](https://x.com/JohnPhamous/status/2109694364024979820), [add-ons table](https://x.com/JohnPhamous/status/2120581084731806104), and the "Data and evidence" section of [vercel.com/design.md](https://vercel.com/design.md).
+
+- **Numbers right-aligned, header too:** numeric columns align right, and their header follows the same alignment; text columns align left.
+- **Tabular figures, one precision:** `font-variant-numeric: tabular-nums` and the same number of decimals down the whole column, with no fake precision.
+- **Rows align on the first text line:** body cells use `vertical-align: baseline`, even when one cell wraps; only multi-line headers align to the bottom.
+- **No repeated category column:** a category shared by a run of rows becomes a row group, not a column repeating one value.
+- **Row labels on one line:** the label column gets enough width that short labels never wrap while other columns have room to spare.
+- **Wide tables own the section:** five or more columns take the full width, with the introduction above, never squeezed beside prose.
+- **One value per column:** two measures never share a cell (`40K / 210`); each gets its own column, so each sorts and scans on its own, and round values keep the column's decimal (`203.0K`) ([John Phamous](https://x.com/JohnPhamous/status/2066570184148877409)).
+- **One unit per column:** every cell uses the same unit and the same parts (all tokens in K, every duration as `3h 39m 02s`), never `1.7M` next to `973.0K`; a column that can be derived from another one shown is dropped ([John Phamous](https://x.com/JohnPhamous/status/2104620912192659570)).
+- **Strip the repeated prefix:** when every value in a column starts with the same token (a bot mention, a namespace), drop it so the width goes to the part that differs ([John Phamous](https://x.com/JohnPhamous/status/2065120633873375428)).
+- **Recent times are relative, exact on hover:** a recency column shows "3 hours ago", a short date for older items ("on Mar 31"), and the full timestamp in the viewer's timezone on hover, so the header needs no timezone ([John Phamous](https://x.com/JohnPhamous/status/2094836442250014936)).
+- **Yes/no as marks:** a true-or-false property gets its own narrow column of ✓/✕ ([John Phamous](https://x.com/JohnPhamous/status/2102084206902022324)).
+- **Discount beside the old price:** the current price comes first, with the original struck through and muted below it ([John Phamous](https://x.com/JohnPhamous/status/2102084206902022324)).
+- **The search placeholder names its scope:** "Search models and providers…" when it matches more than one field; filters of different kinds sit in labeled groups, and a jargon option carries an info tooltip ([John Phamous](https://x.com/JohnPhamous/status/2102084206902022324)).
+
+Settings tables (the add-ons post) add:
+
+- **A title and one sentence before the table:** the section says what it is and what it is for ("Add features to your plan and manage the ones your team uses"), in place of a column header row that repeats the obvious.
+- **Groups as cards:** each category's label and icon sit outside a bordered card that holds its rows, instead of full-width group rows inside one table.
+- **Dense rows:** a shorter row height when each row is one short setting, so the whole list needs less scrolling.
+- **One format:** a value follows one pattern across the table (`$200/mo per project`, never `$200 / month per project` on one row and `$100/mo` on the next), and the add-on cost sits in a secondary tone (`Included` + a muted `$6.50/100k events`).
+- **Whole labels:** an action never truncates (`Manage projects`, not `Manage proj…`); if it does not fit, the column grows.
+
+## Filtered lists
+
+Source: the "Frame the reader's job" section of [vercel.com/design.md](https://vercel.com/design.md).
+
+- **A neutral default subset:** a long filterable table opens on the rows the reader's task needs (all failures, all exceptions), not on "All", and never on hand-picked favorable rows.
+- **Say what is shown:** the active filter and the current and total counts stay visible, with a one-step way to show every row.
+
+## Notification feed
+
+Source: [John Phamous](https://x.com/JohnPhamous/status/2069106900437012534).
+
+- **Timestamp on the first line:** each item's time sits right-aligned on its first line in short form ("7m", "4h", then "Jun 8"), not on a line of its own.
+- **Unread as a badge on the icon:** the unread dot overlaps the corner of the item's icon, giving its column back to the text.
+
+## Go deeper
+
+- Dense tables with inline bars and tabs with counts: [dashboards](../references/dashboards/README.md).
+- Geist pages (anatomy, variants, states): [table](../references/vercel/geist/table.md), [filter-params](../references/vercel/geist/filter-params.md), [relative-time-card](../references/vercel/geist/relative-time-card.md), [entity](../references/vercel/geist/entity.md), [empty-state](../references/vercel/geist/empty-state.md), [file-tree](../references/vercel/geist/file-tree.md).
