@@ -40,4 +40,3 @@ Source: [John Phamous, state-machine diagram](https://x.com/JohnPhamous/status/2
 ## Go deeper
 
 - Craft articles: [curve-smoothing](../references/skills/craft/articles/data/curve-smoothing.mdx), [living-charts](../references/skills/craft/articles/data/living-charts.mdx).
-- Geist pages (anatomy, variants, states): [gauge](../references/vercel/geist/gauge.md), [pie-gauge](../references/vercel/geist/pie-gauge.md).

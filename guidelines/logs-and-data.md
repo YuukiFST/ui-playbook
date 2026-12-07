@@ -11,7 +11,3 @@ Source: John Phamous, linked per rule.
 - **A failure summary for readers who don't debug:** a failed step gets a readable title ("Draft socials", not `draft_socials`) and one sentence on what it tried and why it stopped; the raw payload sits one level down ([post](https://x.com/JohnPhamous/status/2071643618461524361)).
 - **Payloads render as a tree:** an object in a log line shows as an indented, syntax-colored, collapsible tree after the message, using the tree pattern (`role="tree"`, arrow keys) ([post](https://x.com/JohnPhamous/status/2078166599836869025)).
 - **Toggles never select text:** clicking or double-clicking an expand chevron opens the node without highlighting anything, while keys and values keep native selection across lines and collapsed nodes ([post](https://x.com/JohnPhamous/status/2077441868594614386)).
-
-## Go deeper
-
-- Geist pages (anatomy, variants, states): [json-view](../references/vercel/geist/json-view.md), [code-block](../references/vercel/geist/code-block.md), [code](../references/vercel/geist/code.md), [snippet](../references/vercel/geist/snippet.md).

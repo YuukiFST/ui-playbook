@@ -7,7 +7,7 @@ Ele não é um design system: componentes, tokens e tema vêm do projeto em que 
 
 1. Leia [`guidelines/user-preferences.md`](guidelines/user-preferences.md): são as correções do dono do repositório e valem para toda tela.
 2. Na tabela abaixo, leia inteiro cada tópico que a sua tela toca (uma lista com filtros e modal de exclusão são três).
-3. Abra um item de "Go deeper" do tópico só quando precisar do valor exato, do código ou da anatomia de um componente.
+3. Abra um item de "Go deeper" do tópico só quando precisar do valor exato, do código ou de um passo a passo.
 4. Escreva a solução com os componentes e tokens do projeto.
 5. Confira a tela renderizada contra cada regra dos tópicos lidos e diga no relatório quais você aplicou.
 
@@ -65,7 +65,6 @@ Vale a de cima:
 3. Os outros arquivos de `guidelines/`.
 4. [Web Interface Guidelines](references/vercel/web-interface-guidelines/README.md).
 5. As skills e os artigos em `references/skills/`.
-6. O [Geist](references/vercel/geist/introduction.md), como exemplo de anatomia, variantes e estados. Tema e marca da Vercel ficam lá.
 
 ## Registrar algo novo
 

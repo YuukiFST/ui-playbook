@@ -5,7 +5,7 @@ Este repositório guarda tudo que eu junto sobre design, UI e UX, organizado par
 
 - [`AGENTS.md`](AGENTS.md): a entrada. Diz ao agente o que ler para cada tipo de tela.
 - [`guidelines/`](guidelines/): as regras, um arquivo por tópico. [`user-preferences.md`](guidelines/user-preferences.md) tem as minhas correções.
-- [`references/`](references/README.md): os originais (posts, skills, Geist, dashboards, código) e a origem de cada um.
+- [`references/`](references/README.md): os originais (posts, skills, textos da Vercel) e a origem de cada um.
 
 ## Usar em um projeto
 

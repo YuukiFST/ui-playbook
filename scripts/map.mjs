@@ -32,7 +32,6 @@ const material = [
   ...list('references/skills/**/SKILL.md'),
   ...list('references/skills/craft/articles/**/*.mdx'),
   ...list('references/vercel/*.md'),
-  ...list('references/vercel/geist/*.md'),
 ];
 for (const path of material) if (!routed.has(path)) problems.push(`${path}: nenhum tópico aponta para ele`);
 

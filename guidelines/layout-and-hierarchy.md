@@ -39,4 +39,3 @@ From John Phamous's polish posts, linked per rule:
 - Content that jumps: [fix-layout-shift](../references/skills/emilkowalski/fix-layout-shift/SKILL.md).
 - Composition of report and marketing pages: [design](../references/vercel/design.md).
 - Craft articles: [html-background](../references/skills/craft/articles/layout/html-background.mdx), [scroll-fades](../references/skills/craft/articles/layout/scroll-fades.mdx), [clip-path](../references/skills/craft/articles/layout/clip-path.mdx).
-- Geist pages (anatomy, variants, states): [grid](../references/vercel/geist/grid.md), [scroller](../references/vercel/geist/scroller.md), [separator](../references/vercel/geist/separator.md), [book](../references/vercel/geist/book.md), [browser](../references/vercel/geist/browser.md), [phone](../references/vercel/geist/phone.md), [collapse](../references/vercel/geist/collapse.md).

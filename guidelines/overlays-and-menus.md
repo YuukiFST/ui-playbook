@@ -38,4 +38,3 @@ Sources: John Phamous ([toolbar modals](https://x.com/JohnPhamous/status/2079253
 
 - Toasts with Sonner: [ask-sonner](../references/skills/emilkowalski/ask-sonner/SKILL.md).
 - Live demos of tooltips, toasts and hold-to-confirm: [philpitus](../references/philpitus/components.md).
-- Geist pages (anatomy, variants, states): [command-menu](../references/vercel/geist/command-menu.md), [tooltip](../references/vercel/geist/tooltip.md), [context-card](../references/vercel/geist/context-card.md), [modal](../references/vercel/geist/modal.md), [drawer](../references/vercel/geist/drawer.md), [sheet](../references/vercel/geist/sheet.md), [menu](../references/vercel/geist/menu.md), [context-menu](../references/vercel/geist/context-menu.md), [dots-menu](../references/vercel/geist/dots-menu.md), [toast](../references/vercel/geist/toast.md), [feedback](../references/vercel/geist/feedback.md).

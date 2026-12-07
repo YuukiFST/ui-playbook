@@ -27,4 +27,3 @@ Source: [John Phamous, error message copywriting](https://x.com/JohnPhamous/stat
 ## Go deeper
 
 - Error, empty-state and confirmation templates: [better-writing](../references/skills/jakubkrehel/better-writing/SKILL.md).
-- Geist pages (anatomy, variants, states): [error](../references/vercel/geist/error.md), [error-card](../references/vercel/geist/error-card.md), [destructive-action-modal](../references/vercel/geist/destructive-action-modal.md), [destructive-confirmation-input](../references/vercel/geist/destructive-confirmation-input.md).

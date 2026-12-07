@@ -16,7 +16,6 @@ Tudo foi enviado pelo usuário. Sem outra data na coluna "Versão", foi baixado 
 | `skills/craft/` | [gustavo-fior/craft](https://github.com/gustavo-fior/craft), `skills/craft-design-engineering/` e `content/` (em `articles/`) | `586e23b` | Sem licença: todos os direitos reservados, só consulta |
 | `skills/vercel-cli-ux/` | [vercel/vercel `packages/cli/.agents/skills/cli-ux/SKILL.md`](https://github.com/vercel/vercel/blob/main/packages/cli/.agents/skills/cli-ux/SKILL.md) | `155eacf` | Apache-2.0 (repo vercel/vercel) |
 | `vercel/web-interface-guidelines/` | [vercel-labs/web-interface-guidelines](https://github.com/vercel-labs/web-interface-guidelines), o mesmo conteúdo de [vercel.com/design/guidelines](https://vercel.com/design/guidelines) | `434b7f9` | MIT |
-| `vercel/geist/` | [vercel.com/geist](https://vercel.com/geist/introduction), cada página em Markdown (`<url>.md`) | 2026-12-04 | Documentação da Vercel, só consulta |
 | `vercel/design.md` | [vercel.com/design.md](https://vercel.com/design.md) | 2026-12-04 | Documentação da Vercel, só consulta |
 | `vercel/design-engineer.md` | [vercel.com/design/engineer](https://vercel.com/design/engineer), texto extraído do HTML | 2026-12-04 | Documentação da Vercel, só consulta |
 | `vercel/teaching-agents-product-design.md` | [Teaching agents product design at Vercel](https://vercel.com/blog/teaching-agents-product-design-at-vercel) | 2026-12-04 | Blog da Vercel, só consulta |
@@ -25,8 +24,6 @@ Tudo foi enviado pelo usuário. Sem outra data na coluna "Versão", foi baixado 
 
 Lacunas conhecidas:
 
-- `geist/icons` e `geist/terminal` não têm versão Markdown (o servidor responde "Not found" em `.md`). Consulte no site.
-- Os componentes do Geist são publicados como `@vercel/geistcn`, que não está no npm público (404 em 2026-12-04). As páginas trazem a API e exemplos de uso, não a implementação.
 - Do repo `gustavo-fior/craft` só vieram o skill e os artigos; o site Next.js com as demos ficou de fora.
 - Vídeos do X: cada um tem a miniatura, a URL do mp4 e uma folha com 9 quadros em ordem (`<id>-<n>-frames.jpg`, gerada por `fetch.mjs --frames` com ffmpeg), que é como um agente "assiste" o vídeo.
 - O post de Manan Tank (`2122007666835009733`) não está mais acessível (404 em 2026-12-07) e não tinha cópia; sobrou a regra em [`ai-interfaces`](../guidelines/ai-interfaces.md).
@@ -43,10 +40,5 @@ Lacunas conhecidas:
 Repos do GitHub: clone com `--depth 1`, copie as mesmas pastas da tabela e atualize a coluna "Versão" com o SHA novo.
 
 Páginas da Vercel: todas aceitam `.md` no fim da URL ou o header `Accept: text/markdown`.
-A lista de páginas do Geist sai do sitemap:
-
-```sh
-curl -sL https://vercel.com/sitemap.xml | grep -o 'https://vercel.com/geist/[^<]*' | grep -v /assets/
-```
 
 Posts do X: `node references/x/fetch.mjs --frames` baixa só os que faltam; `--refresh` baixa todos de novo.

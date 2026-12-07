@@ -39,7 +39,3 @@ Source: [John Phamous](https://x.com/JohnPhamous/status/2069106900437012534).
 
 - **Timestamp on the first line:** each item's time sits right-aligned on its first line in short form ("7m", "4h", then "Jun 8"), not on a line of its own.
 - **Unread as a badge on the icon:** the unread dot overlaps the corner of the item's icon, giving its column back to the text.
-
-## Go deeper
-
-- Geist pages (anatomy, variants, states): [table](../references/vercel/geist/table.md), [filter-params](../references/vercel/geist/filter-params.md), [relative-time-card](../references/vercel/geist/relative-time-card.md), [entity](../references/vercel/geist/entity.md), [empty-state](../references/vercel/geist/empty-state.md), [file-tree](../references/vercel/geist/file-tree.md).

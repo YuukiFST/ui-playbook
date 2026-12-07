@@ -17,7 +17,3 @@ Sources: John Phamous ([tabs above the fold](https://x.com/JohnPhamous/status/20
 ## Accordions
 
 - **Collapsed content stays findable:** an accordion renders its closed panels with `hidden="until-found"` instead of not rendering them, so ⌘F and fragment links find the text and the browser opens the panel (`beforematch` fires first) ([Gabriel](https://x.com/gabriell_lab/status/2103491403493847195), [MDN](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Global_attributes/hidden)).
-
-## Go deeper
-
-- Geist pages (anatomy, variants, states): [tabs](../references/vercel/geist/tabs.md), [breadcrumbs](../references/vercel/geist/breadcrumbs.md), [pagination](../references/vercel/geist/pagination.md), [keyboard-input](../references/vercel/geist/keyboard-input.md).
