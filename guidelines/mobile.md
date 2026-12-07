@@ -13,7 +13,7 @@ Source: Emil Kowalski's [mobile-native](../references/skills/emilkowalski/mobile
 ## Touch
 
 - **Hover only where hover exists:** hover styles live inside `@media (hover: hover) and (pointer: fine)`, and everything they reveal is also reachable by touch.
-- **Respond on press:** `:active` feedback in 100 to 160ms, `touch-action: manipulation` on controls, and no gray tap highlight.
+- **Respond on press:** `:active` feedback in 100 to 160ms, with mouse and finger alike (`scale: 0.96` in 120ms on a button, [nexvyn](https://x.com/nexvyn/status/2116749848624189724); a color change under `prefers-reduced-motion: reduce`), `touch-action: manipulation` on controls, and no gray tap highlight.
 - **Controls are not selectable text, content is:** `user-select: none` on buttons, tabs and the labels of switches, so a double click toggles without highlighting a word; never on `body` ([Andreas](https://x.com/andreaskruszaki/status/2126262003090006393)).
 - **Gestures name their axis:** `touch-action: pan-y` on a horizontal carousel, so the page still scrolls.
 - **Scroll stays in its container:** `overscroll-behavior: contain` on sheets and inner lists.

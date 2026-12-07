@@ -5,7 +5,8 @@
 Sources: [John Phamous, numeric columns](https://x.com/JohnPhamous/status/2109694364024979820), [add-ons table](https://x.com/JohnPhamous/status/2120581084731806104), and the "Data and evidence" section of [vercel.com/design.md](https://vercel.com/design.md).
 
 - **Numbers right-aligned, header too:** numeric columns align right, and their header follows the same alignment; text columns align left.
-- **Tabular figures, one precision:** `font-variant-numeric: tabular-nums` and the same number of decimals down the whole column, with no fake precision.
+- **Tabular figures, one precision:** `font-variant-numeric: tabular-nums` and the same number of decimals down the whole column, with no fake precision ([Pratik](https://x.com/maybepratik/status/2117890135945822554)).
+  Any number that changes on screen (timer, counter, live metric) uses them too, or it shakes as the digits change ([nexvyn](https://x.com/nexvyn/status/2114952765193732418)).
 - **Rows align on the first text line:** body cells use `vertical-align: baseline`, even when one cell wraps; only multi-line headers align to the bottom.
 - **No repeated category column:** a category shared by a run of rows becomes a row group, not a column repeating one value.
 - **Row labels on one line:** the label column gets enough width that short labels never wrap while other columns have room to spare.
