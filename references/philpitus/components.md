@@ -1,9 +1,9 @@
 # Philip Nicolas Pitus — Components
 
-Fonte: https://philpitus.com/components ("Every component I've built, live. Click one to try it."), índice gerado em 2026-12-04.
+Source: https://philpitus.com/components ("Every component I've built, live. Click one to try it."), index generated on 2026-12-04.
 
-São demos interativas, sem código publicado e sem licença declarada.
-Use como referência de forma, efeito e animação: abra a demo no navegador e estude o comportamento. Não copie código nem assets daqui.
+Interactive demos, with no published code and no stated license.
+Use them as reference for shape, effect and animation: open the demo in a browser and study how it behaves, without copying code or assets.
 
 | Demo |
 | --- |

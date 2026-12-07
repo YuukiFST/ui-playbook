@@ -1,36 +1,36 @@
-# Design para agentes
+# Design for agents
 
-Agentes fazem interfaces genéricas quando ninguém diz o que é bom.
-Este repositório guarda tudo que eu junto sobre design, UI e UX, organizado para um agente pegar um app pronto e melhorar o visual dele.
+Agents build generic interfaces when nobody tells them what good looks like.
+This repository holds everything I collect about design, UI and UX, organized so an agent can take an existing app and improve how it looks.
 
-**Agente: comece pelo [`AGENTS.md`](AGENTS.md).** Para aprimorar um app inteiro, siga [`workflows/improve-app.md`](workflows/improve-app.md).
+**Agent: start at [`AGENTS.md`](AGENTS.md).** To improve a whole app, follow [`workflows/improve-app.md`](workflows/improve-app.md).
 
-## Usar no meu app
+## Use it on my app
 
-Abra um agente na pasta do app e cole:
+Open an agent in the app's folder and paste:
 
 ```text
-Aprimore o visual desta aplicação seguindo https://github.com/YuukiFST/design-system
-O repositório é privado: clone com `gh repo clone YuukiFST/design-system` numa pasta temporária, fora do app, e siga o workflows/improve-app.md do começo ao fim.
+Improve the look of this application following https://github.com/YuukiFST/design-system
+The repository is private: clone it with `gh repo clone YuukiFST/design-system` into a temp folder outside the app, and follow workflows/improve-app.md from start to finish.
 ```
 
-O roteiro cobre AI slop, layout, cores, tipografia, textos, estados, mobile, acessibilidade e transições, e termina com o antes e depois.
+The workflow covers AI slop, layout, color, surfaces and icons, typography, copy, states, mobile, accessibility and transitions, and ends with a before and after.
 
-## O que tem aqui
+## What is here
 
-- [`guidelines/`](guidelines/): as regras, um arquivo por tópico. [`user-preferences.md`](guidelines/user-preferences.md) tem as minhas correções.
-- [`references/`](references/README.md): os originais (posts, skills, textos da Vercel) e a origem de cada um.
+- [`guidelines/`](guidelines/): the rules, one file per topic. [`user-preferences.md`](guidelines/user-preferences.md) holds my own corrections.
+- [`references/`](references/README.md): the originals (posts, skills, Vercel texts) and where each came from.
 
-## Skills sempre atuais
+## Skills stay current
 
-Todo dia o GitHub compara as skills com os repositórios dos autores.
-Mudança de texto entra sozinha na `main`; código ou algo que quebre um link espera revisão numa branch.
-Nos dois casos chega uma issue para mim com o que mudou.
+Every day GitHub compares the skills with their authors' repositories.
+Text changes land on `main` by themselves; code, or anything that breaks a link, waits for review on a branch.
+Either way I get an issue saying what changed.
 
-## Adicionar algo
+## Add something
 
-Abra um agente aqui, mande o link, a imagem ou a correção e peça: "Registre isto".
+Open an agent here, send the link, image or correction, and ask: "Record this".
 
-`npm run check` confere os links e se todo post e texto salvo tem um caminho até ele. Não há dependências para instalar.
+`npm run check` verifies the links and that every saved post and text can be reached. There are no dependencies to install.
 
-O repositório precisa continuar privado: o histórico do git tem os charts do mebius, cuja licença proíbe publicar, e `references/` tem cópias de terceiros.
+The repository must stay private: the git history holds the mebius charts, whose license forbids publishing, and `references/` holds third-party copies.

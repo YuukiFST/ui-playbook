@@ -1,7 +1,7 @@
-// Traz para references/ a versão atual das skills listadas em references/upstreams.json.
-// npm run sync: atualiza só os arquivos locais, para revisar com git diff.
-// --publish (só no GitHub Actions): mudança só de texto que passa no check vai direto para a main;
-// código novo, licença alterada ou link quebrado vai para a branch skills/<id>. Nos dois casos abre uma issue para o dono.
+// Brings the current version of the skills listed in references/upstreams.json into references/.
+// npm run sync: updates only the local files, to review with git diff.
+// --publish (GitHub Actions only): a text-only change that passes the check goes straight to main;
+// code, a changed license or a broken link goes to the skills/<id> branch. Either way it opens an issue for the owner.
 import { execFileSync, spawnSync } from 'node:child_process';
 import { cpSync, lstatSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
@@ -10,7 +10,7 @@ import { basename, dirname, join, resolve } from 'node:path';
 const root = resolve(import.meta.dirname, '..');
 const manifestPath = join(root, 'references/upstreams.json');
 const publish = process.argv.includes('--publish');
-if (publish && !process.env.GITHUB_ACTIONS) throw new Error('--publish descarta mudanças locais e só roda no GitHub Actions');
+if (publish && !process.env.GITHUB_ACTIONS) throw new Error('--publish discards local changes and runs only on GitHub Actions');
 
 const textFile = /\.(md|mdx|ya?ml)$/;
 const run = (command, args, cwd = root) => execFileSync(command, args, { cwd, encoding: 'utf8', stdio: ['ignore', 'pipe', 'inherit'] }).trim();
@@ -60,35 +60,35 @@ function samePendingBranch(branch, dest) {
 }
 
 function issueBody({ upstream, sha, changes, newMaterial, pending }) {
-  const verb = { A: 'novo', M: 'mudou', D: 'removido' };
+  const verb = { A: 'added', M: 'changed', D: 'removed' };
   const lines = [
-    `O que mudou na origem: https://github.com/${upstream.repo}/compare/${upstream.sha}...${sha}`,
+    `What changed upstream: https://github.com/${upstream.repo}/compare/${upstream.sha}...${sha}`,
     '',
     ...changes.slice(0, 60).map(({ status, path }) => `- ${verb[status] ?? status}: \`${path}\``),
-    ...(changes.length > 60 ? [`- e mais ${changes.length - 60} arquivos`] : []),
+    ...(changes.length > 60 ? [`- and ${changes.length - 60} more files`] : []),
     '',
   ];
   if (pending) {
     lines.push(
-      `**Precisa de revisão, ainda não está na main.** Motivo: ${pending}.`,
+      `**Needs review, not on main yet.** Reason: ${pending}.`,
       '',
-      `Peça a um agente neste repositório: "revise e aplique a branch \`skills/${upstream.id}\`".`,
+      `Ask an agent in this repository: "review and apply the \`skills/${upstream.id}\` branch".`,
     );
   } else {
-    lines.push('Já está na main.');
+    lines.push('Already on main.');
   }
   if (newMaterial.length > 0) {
     lines.push(
       '',
-      `**Skill ou artigo novo, ainda sem tópico:** ${newMaterial.map((path) => `\`${path}\``).join(', ')}.`,
-      'Peça a um agente neste repositório para ligar a um tópico, ou para excluir em `references/upstreams.json` se não for de design.',
+      `**New skill or article, no topic yet:** ${newMaterial.map((path) => `\`${path}\``).join(', ')}.`,
+      'Ask an agent in this repository to link it to a topic, or to exclude it in `references/upstreams.json` if it is not about design.',
     );
   }
   return lines.join('\n');
 }
 
 function notify(result) {
-  const title = result.pending ? `Skills para revisar: ${result.upstream.id}` : `Skills atualizadas: ${result.upstream.id}`;
+  const title = result.pending ? `Skills to review: ${result.upstream.id}` : `Skills updated: ${result.upstream.id}`;
   const body = issueBody(result);
   const open = JSON.parse(run('gh', ['issue', 'list', '--state', 'open', '--limit', '200', '--json', 'number,title'])).find((issue) => issue.title === title);
   if (open) {
@@ -111,13 +111,13 @@ function syncUpstream(upstream, scratch) {
   const checked = succeeds('node', ['scripts/map.mjs', '--check']);
   const unsafe = changes.filter(({ path }) => !textFile.test(path)).map(({ path }) => path);
   const reasons = [];
-  if (!checked) reasons.push('o `npm run check` falhou (veja o log do workflow)');
-  if (unsafe.length > 0) reasons.push(`arquivo que não é texto simples: ${unsafe.map((path) => `\`${path}\``).join(', ')}`);
+  if (!checked) reasons.push('`npm run check` failed (see the workflow log)');
+  if (unsafe.length > 0) reasons.push(`not a plain text file: ${unsafe.map((path) => `\`${path}\``).join(', ')}`);
   const newMaterial = changes.filter(({ status, path }) => status === 'A' && /(\/SKILL\.md|\.mdx)$/.test(path)).map(({ path }) => path);
   return { upstream, sha, changes, newMaterial, pending: reasons.join('; ') };
 }
 
-// Deixa o commit na main local, ou na branch de revisão com a main de volta em `base`. Devolve false se a revisão já estava pendente.
+// Leaves the commit on local main, or on the review branch with main back at `base`. Returns false if that review was already pending.
 function commitResult({ upstream, sha, pending }, base) {
   const branch = `skills/${upstream.id}`;
   git('add', '-A');
@@ -136,7 +136,7 @@ try {
     const base = git('rev-parse', 'HEAD');
     try {
       const result = syncUpstream(upstream, scratch);
-      console.log(`${upstream.id}: ${result ? `${result.changes.length} arquivos, ${result.pending || 'ok'}` : 'sem mudança'}`);
+      console.log(`${upstream.id}: ${result ? `${result.changes.length} files, ${result.pending || 'ok'}` : 'no change'}`);
       if (result && publish && commitResult(result, base)) results.push(result);
     } catch (error) {
       failures.push(`${upstream.id}: ${error.message}`);

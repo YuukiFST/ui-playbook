@@ -1,4 +1,4 @@
-<!-- Fonte: https://vercel.com/design/engineer (texto extraído do HTML em 2026-12-04) -->
+<!-- Source: https://vercel.com/design/engineer (text extracted from the HTML on 2026-12-04) -->
 
 # Design Engineer Principles
 

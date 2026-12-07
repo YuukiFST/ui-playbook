@@ -1,10 +1,10 @@
-// Baixa os posts listados em posts.txt pela API pública do fxtwitter (o X exige login).
-// Uso: node references/x/fetch.mjs [--videos] [--frames] [--refresh]
-// Gera <autor>/<id>.md por post e as imagens em <autor>/media/; o índice INDEX.md sai de `npm run map`.
-// Post já salvo é mantido; --refresh baixa todos de novo.
-// Vídeos: por padrão só a miniatura e a URL do mp4; --videos baixa o mp4 também.
-// --frames gera <id>-<n>-frames.jpg, uma folha 3x3 com 9 quadros espaçados do vídeo, para quem não assiste vídeo
-// (precisa de ffmpeg no PATH, ou do caminho dele em FFMPEG).
+// Downloads the posts listed in posts.txt through the public fxtwitter API (X requires login).
+// Usage: node references/x/fetch.mjs [--videos] [--frames] [--refresh]
+// Writes <author>/<id>.md per post and its images in <author>/media/; INDEX.md comes from `npm run map`.
+// A saved post is kept; --refresh downloads all again.
+// Videos: only the thumbnail and the mp4 URL by default; --videos downloads the mp4 too.
+// --frames writes <id>-<n>-frames.jpg, a 3x3 sheet with 9 evenly spaced frames, for readers that cannot watch video
+// (needs ffmpeg on the PATH, or its path in FFMPEG).
 import { execFile } from 'node:child_process';
 import { existsSync } from 'node:fs';
 import { mkdir, mkdtemp, readFile, rm, writeFile } from 'node:fs/promises';
@@ -23,7 +23,7 @@ const statusUrl = /^https:\/\/x\.com\/([^/]+)\/status\/(\d+)/;
 
 async function download(url, path) {
   const res = await fetch(url);
-  if (!res.ok) throw new Error(`${res.status} ao baixar ${url}`);
+  if (!res.ok) throw new Error(`${res.status} downloading ${url}`);
   await writeFile(path, Buffer.from(await res.arrayBuffer()));
 }
 
@@ -46,7 +46,7 @@ function quoteBlock(text) {
 async function fetchPost(author, id) {
   const res = await fetch(`https://api.fxtwitter.com/${author}/status/${id}`);
   const body = await res.json();
-  if (body.code !== 200) throw new Error(`fxtwitter ${body.code} ${body.message} para ${author}/${id}`);
+  if (body.code !== 200) throw new Error(`fxtwitter ${body.code} ${body.message} for ${author}/${id}`);
   return body.tweet;
 }
 
@@ -60,29 +60,29 @@ async function savePost(author, id) {
     const base = `${id}-${index + 1}`;
     if (media.type === 'photo') {
       await download(media.url, join(dir, 'media', `${base}.jpg`));
-      mediaLines.push(`![imagem ${index + 1}](media/${base}.jpg)`);
+      mediaLines.push(`![image ${index + 1}](media/${base}.jpg)`);
       continue;
     }
     if (media.thumbnail_url) await download(media.thumbnail_url, join(dir, 'media', `${base}-thumb.jpg`));
     if (withVideos) await download(media.url, join(dir, 'media', `${base}.mp4`));
-    const local = withVideos ? ` · [mp4 local](media/${base}.mp4)` : '';
-    mediaLines.push(`![miniatura do vídeo ${index + 1}](media/${base}-thumb.jpg)`);
-    mediaLines.push(`Vídeo ${index + 1}: ${media.duration ?? '?'} s · [mp4](${media.url})${local}`);
+    const local = withVideos ? ` · [local mp4](media/${base}.mp4)` : '';
+    mediaLines.push(`![thumbnail of video ${index + 1}](media/${base}-thumb.jpg)`);
+    mediaLines.push(`Video ${index + 1}: ${media.duration ?? '?'} s · [mp4](${media.url})${local}`);
     if (withFrames) {
       await frameSheet(media.url, media.duration, join(dir, 'media', `${base}-frames.jpg`));
-      mediaLines.push(`![9 quadros do vídeo ${index + 1}, em ordem, da esquerda para a direita e de cima para baixo](media/${base}-frames.jpg)`);
+      mediaLines.push(`![9 frames of video ${index + 1}, in order, left to right and top to bottom](media/${base}-frames.jpg)`);
     }
   }
 
   const lines = [
     `# ${author} · ${id}`,
     '',
-    `Fonte: https://x.com/${author}/status/${id} · ${tweet.created_at}`,
+    `Source: https://x.com/${author}/status/${id} · ${tweet.created_at}`,
     '',
     quoteBlock(tweet.text),
   ];
   if (tweet.quote) {
-    lines.push('', `Citando [${tweet.quote.author.screen_name}](${tweet.quote.url}):`, '', quoteBlock(tweet.quote.text));
+    lines.push('', `Quoting [${tweet.quote.author.screen_name}](${tweet.quote.url}):`, '', quoteBlock(tweet.quote.text));
   }
   if (mediaLines.length > 0) lines.push('', ...mediaLines);
   await writeFile(join(dir, `${id}.md`), `${lines.join('\n')}\n`);
@@ -95,7 +95,7 @@ const failed = [];
 for (const url of urls) {
   const match = url.match(statusUrl);
   if (!match) {
-    failed.push(`${url}: não é uma URL de post`);
+    failed.push(`${url}: not a post URL`);
     continue;
   }
   const [, author, id] = match;
