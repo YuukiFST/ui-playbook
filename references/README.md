@@ -23,8 +23,6 @@ Tudo foi enviado pelo usuário. Sem outra data na coluna "Versão", foi baixado 
 | `x/` | Posts listados em `x/posts.txt`, baixados por `node references/x/fetch.mjs` pela API do [fxtwitter](https://github.com/FxEmbed/FxEmbed) (o X exige login) | 2026-12-04 e 2026-12-07 | Dos autores, só consulta |
 | `dashboards/*.{jpg,png}` | 8 dashboards enviados como imagem; autores não informados | 2026-12-03 | Dos autores, só consulta |
 | `dashboards/ingotui/` | Capturas dos 15 templates de [ingotui.com/templates](https://ingotui.com/templates) | 2026-12-03 | Do site, só consulta |
-| `components/mebius-charts/` | [mebius.design/freebies/charts](https://www.mebius.design/freebies/charts), 62 chart cards em React | 2026-10-30 | Uso em projetos próprios e de clientes; publicar os arquivos é proibido |
-| `components/loading-dev/` | [jakubkrehel/loading](https://github.com/jakubkrehel/loading), 36 spinners em React | `v0.3.8`, 2026-11-09 | MIT |
 | `philpitus/components.md` | [philpitus.com/components](https://philpitus.com/components), só o índice das demos | 2026-12-04 | Sem licença: só referência visual |
 
 Lacunas conhecidas:
@@ -54,5 +52,3 @@ curl -sL https://vercel.com/sitemap.xml | grep -o 'https://vercel.com/geist/[^<]
 ```
 
 Posts do X: `node references/x/fetch.mjs --frames` baixa só os que faltam; `--refresh` baixa todos de novo.
-
-Componentes: "Baixar de novo" no `SOURCE.md` de cada um.

@@ -18,7 +18,7 @@ function localLinks(doc) {
 
 const guidelines = list('guidelines/*.md');
 const dashboards = 'references/dashboards/README.md';
-const ownDocs = ['AGENTS.md', 'README.md', 'references/README.md', dashboards, ...list('references/components/*/SOURCE.md'), ...guidelines];
+const ownDocs = ['AGENTS.md', 'README.md', 'references/README.md', dashboards, ...guidelines];
 const linksByDoc = new Map(ownDocs.map((doc) => [doc, localLinks(doc)]));
 
 for (const [doc, links] of linksByDoc) {
@@ -34,7 +34,6 @@ const material = [
   ...list('references/skills/craft/articles/**/*.mdx'),
   ...list('references/vercel/*.md'),
   ...list('references/vercel/geist/*.md'),
-  ...list('references/components/*/SOURCE.md'),
 ];
 for (const path of material) if (!routed.has(path)) problems.push(`${path}: nenhum tópico aponta para ele`);
 for (const image of list('references/dashboards/**/*.{png,jpg}')) {

@@ -42,6 +42,5 @@ Source: [quote in the "be the one who cares" post](https://x.com/pontusab/status
 
 ## Go deeper
 
-- 36 spinners with code (MIT), colored by `currentColor` and still under reduced motion: [loading-dev](../references/components/loading-dev/SOURCE.md).
 - Performance cheatsheet: [performance-cheatsheet](../references/skills/emilkowalski/performance-cheatsheet.md); [performance-is-design](../references/skills/craft/articles/craft/performance-is-design.mdx).
 - Geist pages (anatomy, variants, states): [skeleton](../references/vercel/geist/skeleton.md), [spinner](../references/vercel/geist/spinner.md), [loading-dots](../references/vercel/geist/loading-dots.md), [progress](../references/vercel/geist/progress.md), [load-more-button](../references/vercel/geist/load-more-button.md), [video](../references/vercel/geist/video.md).

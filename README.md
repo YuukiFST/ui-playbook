@@ -18,5 +18,5 @@ O passo a passo está em "Registrar algo novo" no [AGENTS.md](AGENTS.md).
 
 `npm run check` confere se todo material salvo tem um caminho até ele. Não há dependências para instalar.
 
-O repositório precisa continuar privado: a licença dos charts do mebius proíbe publicar os arquivos.
+O repositório precisa continuar privado: o histórico do git tem os charts do mebius, cuja licença proíbe publicar, e `references/` tem cópias de terceiros.
 A galeria e o catálogo de componentes de antes da mudança estão no histórico do git, no commit `86e3518`.
