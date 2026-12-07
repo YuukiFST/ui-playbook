@@ -1,4 +1,4 @@
-# Design for agents
+# UI playbook
 
 Agents build generic interfaces when nobody tells them what good looks like.
 This repository holds everything I collect about design, UI and UX, organized so an agent can take an existing app and improve how it looks.
@@ -10,8 +10,8 @@ This repository holds everything I collect about design, UI and UX, organized so
 Open an agent in the app's folder and paste:
 
 ```text
-Improve the look of this application following https://github.com/YuukiFST/design-system
-The repository is private: clone it with `gh repo clone YuukiFST/design-system` into a temp folder outside the app, and follow workflows/improve-app.md from start to finish.
+Improve the look of this application following https://github.com/YuukiFST/ui-playbook
+The repository is private: clone it with `gh repo clone YuukiFST/ui-playbook` into a temp folder outside the app, and follow workflows/improve-app.md from start to finish.
 ```
 
 The workflow covers AI slop, layout, color, surfaces and icons, typography, copy, states, mobile, accessibility and transitions, and ends with a before and after.

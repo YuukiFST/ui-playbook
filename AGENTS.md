@@ -6,7 +6,7 @@ It is not a design system: components, tokens and theme come from the project yo
 **Asked to improve the look of a whole app?** Follow [`workflows/improve-app.md`](workflows/improve-app.md), which covers every dimension.
 **One screen, one component or a review?** Follow the section below.
 
-Got only the link? The repository is private, so clone it outside the app's folder and read the files there: `gh repo clone YuukiFST/design-system <temp folder> -- --depth 1`.
+Got only the link? The repository is private, so clone it outside the app's folder and read the files there: `gh repo clone YuukiFST/ui-playbook <temp folder> -- --depth 1`.
 
 ## Use on a screen
 
