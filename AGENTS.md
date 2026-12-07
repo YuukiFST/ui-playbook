@@ -51,6 +51,7 @@ The full list, with what each one does, is [`references/skills/INDEX.md`](refere
 
 | Task | Skill |
 | --- | --- |
+| Polish an app whose design stays as it is (once, or every week) | [polish](references/aiforui/polish.md): five skills in order, each one's fixes applied before the next |
 | Animation in React Native or Expo | [animate-expo](references/skills/emilkowalski/animate-expo/SKILL.md) |
 | Build from Figma or an image | [build-design](references/skills/jakubkrehel/build-design/SKILL.md) |
 | Find out how a site or effect was made | [explain-interface](references/skills/jakubkrehel/explain-interface/SKILL.md) |
