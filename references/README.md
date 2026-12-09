@@ -35,7 +35,7 @@ Known gaps:
 
 - **Tips by Gabriel ([`gabriell_lab`](https://x.com/search?q=from%3Agabriell_lab%20tip)) and Michael Filipiuk ([`MichaelFilipiuk`](https://x.com/search?q=from%3AMichaelFilipiuk%20tip)):** both post many tips, but X search requires login.
   The user will send the post URLs; when they arrive, follow "Record something new" in [`AGENTS.md`](../AGENTS.md).
-  20 of Gabriel's posts are already in `x/gabriell_lab/`, and 1 of Michael's in `x/MichaelFilipiuk/`.
+  21 of Gabriel's posts are already in `x/gabriell_lab/`, and 1 of Michael's in `x/MichaelFilipiuk/`.
 
 ## Update
 
