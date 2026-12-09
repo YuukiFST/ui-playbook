@@ -22,7 +22,7 @@ That file is Vercel's brand guide for report pages; only the rules that hold out
 
 From John Phamous's polish posts, linked per rule:
 
-- **One container per group:** remove wrapper layers (a section around cards, a box inside a card, a background behind a header) until each group has one surface, and delete a subtitle that only restates its heading ([feature flags](https://x.com/JohnPhamous/status/2082515253901045825), [marketplace](https://x.com/JohnPhamous/status/2084689582289981898)).
+- **One container per group:** remove wrapper layers (a section around cards, a box inside a card, a background behind a header) until each group has one surface, and delete a subtitle that only restates its heading; a tinted callout that carries its own message (a reading of the data, an alert) is content, not a wrapper, and stays ([feature flags](https://x.com/JohnPhamous/status/2082515253901045825), [marketplace](https://x.com/JohnPhamous/status/2084689582289981898)).
   A summary row does not repeat a value already visible below it, and a separator between blocks already apart goes ([env var types](https://x.com/JohnPhamous/status/2084327193753330146)).
 - **Lead with the action:** an instruction opens with what the user must do, then why ("Update the DNS records at your provider to match the records below") ([post](https://x.com/JohnPhamous/status/2079978538602840525)).
 - **Blocks share edges:** a panel's description, alerts, table and notes start on one left edge, and a page's header, media and body share its vertical grid lines ([DNS settings](https://x.com/JohnPhamous/status/2079978538602840525), [marketplace](https://x.com/JohnPhamous/status/2084689582289981898)).

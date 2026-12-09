@@ -27,6 +27,7 @@ Source: [John Phamous, "stroke to increase contrast & prevent fuzziness"](https:
 - **A cut sidebar title scrolls on hover:** long titles stay on one line with a faded end, and hovering or focusing the row slides the text to its end, instead of wrapping to two lines ([Nil](https://x.com/Nil_phy_dreamer/status/2103468801291391216)).
   Only titles that overflow move; under `prefers-reduced-motion: reduce` a tooltip shows the full title, and touch, with no hover, shows it on the opened page.
 - **Clipped text ends in an ellipsis:** a truncated preview ends in `…`, and expanding it uses the system's one "Show more" pattern instead of a custom button ([John Phamous](https://x.com/JohnPhamous/status/2054611399222178036)).
+  The `…` says there is more to open; a single line whose end you reach in place (a secret in a field, a sidebar title that slides on hover) fades instead, as the two rules above show.
 - **Elided content uses the ellipsis character:** any placeholder for hidden content (`{…}`, `[…]`) is the single `…`, never three periods, which a monospace font spreads into a heavy dotted run ([John Phamous](https://x.com/JohnPhamous/status/2079616150187712612)).
 
 ## Go deeper

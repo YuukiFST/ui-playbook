@@ -6,16 +6,19 @@ Source: 23 dashboards the owner picked on 2026-12-03 as the look to aim for, amo
 
 - **The header carries the state:** the title or its subtitle says where things stand ("9 members · 2 pending invites"), with the period picker and one dark primary button on the right.
 - **KPIs in one strip:** a single container split by hairlines; each number is 24 to 28px, regular or medium weight, in the text color.
+  The strip holds only the numbers this reader acts on, as many as the product has, not four by reflex (**Structure from the product** in [ai-slop](ai-slop.md)).
 - **Color goes to the delta and the mark, not the number:** the change sits in a small light-tinted badge ("+8.2%") beside "vs last week".
   Green and red here mean better and worse against a stated base, the state that **Color with meaning** in [layout-and-hierarchy](layout-and-hierarchy.md) asks for.
 - **Each KPI gets the small chart that fits it:** ticks for "22 of 24", a segmented bar for a breakdown, a sparkline for a trend; not the same mini bars four times.
 - **One accent per chart:** the rest is gray or a light tint of the accent, and the full color marks the peak, the exception or the bar under the pointer.
+  That is for one series with one point to make; when several series of equal weight are compared (providers in a scatter), each gets its own color and shape, as **Series differ by shape and color** says.
 - **Annotate the event on the chart:** a small dark flag names what caused the spike ("Holiday Gift Guide sent").
 - **Rankings as horizontal bars:** label on the left, thin bar, value on the right, secondary value muted; every bar starts at the same x.
 - **Light tables:** small muted header in sentence case, two-line cells (name, then detail), inline micro bars, `…` at the end of the row.
 - **Status as a tinted badge with a dot,** never a solid saturated fill, and never a tint on the whole row when most rows share it.
 - **Tabs with counts above the table** ("All 38 · Active 31 · Review 5"), on the same row as search and filters.
 - **One sentence that reads the data,** in a quiet box inside the card ("Month-1 retention is up from 84% to 91%…").
+  The tint sets the reading apart from the data; it is a callout, the one box **One container per group** in [layout-and-hierarchy](layout-and-hierarchy.md) keeps.
 - **Match the form to the question:** gauge for progress to a target, heatmap for two dimensions, donut with the total in the center only for a few parts of a whole.
 
 ## Charts
