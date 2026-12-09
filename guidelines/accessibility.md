@@ -5,6 +5,7 @@
 Source: [quote in the "be the one who cares" post](https://x.com/pontusab/status/2120808714919968812): "UI components should be lightweight, accessible, and optimized for performance."
 
 - **Accessible:** visible focus, full keyboard navigation, and `prefers-reduced-motion` respected in every animated component.
+- **A scroll box with nothing focusable takes focus itself:** `tabindex="0"`, `role="region"` and an accessible name, so the keyboard can scroll it; not every browser focuses a scroller on its own ([better-accessibility](../references/skills/jakubkrehel/better-accessibility/SKILL.md)).
 
 ## Hit targets
 

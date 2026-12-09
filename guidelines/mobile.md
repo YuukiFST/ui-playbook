@@ -4,7 +4,10 @@ Source: Emil Kowalski's [mobile-native](../references/skills/emilkowalski/mobile
 
 ## Layout
 
-- **Nothing scrolls sideways by accident:** at 360 and 390px wide the page has no horizontal overflow; only a table or carousel scrolls, inside its own container.
+- **Nothing scrolls sideways by accident:** from 320px up the page has no horizontal overflow; only a table or carousel scrolls, inside its own container ([viewport-audit](../references/skills/jakubkrehel/viewport-audit/SKILL.md)).
+- **Test both sides of every breakpoint:** a layout is most squeezed just above a breakpoint and most stretched just below the next, so check each project breakpoint and 1px less, plus 320, 390, 1920 and a phone in landscape (844 × 390), each loaded fresh ([viewport-audit](../references/skills/jakubkrehel/viewport-audit/SKILL.md)).
+- **Repair with a constraint, never hide:** let text wrap, cap a width, let a track shrink or move the breakpoint to where the content stops fitting; `overflow-x: hidden` on the page, `display: none` on what does not fit, smaller text, `zoom` and `user-scalable=no` hide the bug instead ([viewport-audit](../references/skills/jakubkrehel/viewport-audit/SKILL.md)).
+  A table that needs to become cards, or a band that needs a drawer, is a new design: report it, don't improvise it.
 - **Compact to the eye, large to the finger:** controls keep the dense look the owner prefers, and their hit area grows to at least 44px without overlapping a neighbor; a 20px icon gets there with `::after { position: absolute; inset: -12px }` on its `position: relative` button ([Andreas](https://x.com/andreaskruszaki/status/2128549835380842863), [n___vc](https://x.com/n___vc/status/2079219564043493682)).
   Slider thumbs and color-picker handles need it too, with a mouse as well as a finger.
 - **App shell `100dvh`, hero `100svh`:** `100vh` hides bottom-pinned buttons behind the browser bar ([Andreas](https://x.com/andreaskruszaki/status/2124068298182816181)).
@@ -29,6 +32,7 @@ Source: Emil Kowalski's [mobile-native](../references/skills/emilkowalski/mobile
 
 ## Go deeper
 
+- Sweep every route at every width, with before and after screenshots: [viewport-audit](../references/skills/jakubkrehel/viewport-audit/SKILL.md).
 - Responsive structure and reflow: [better-layout](../references/skills/jakubkrehel/better-layout/SKILL.md).
 - Drawers, swipes and sheets: [gestures](../references/skills/emilkowalski/gestures/SKILL.md).
 - React Native and Expo: [animate-expo](../references/skills/emilkowalski/animate-expo/SKILL.md).

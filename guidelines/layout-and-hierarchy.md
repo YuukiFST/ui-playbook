@@ -36,6 +36,8 @@ From John Phamous's polish posts, linked per rule:
 
 ## Stable layout
 
+- **Say which children shrink:** in a flex row, icons, avatars, checkboxes and icon buttons get `flex-shrink: 0` so a circle never squashes into a capsule, and the child holding text gets `min-width: 0` (`minmax(0, 1fr)` on a grid track) so a long word or URL cannot push the row past the viewport; ellipsis does nothing until it has it ([better-layout](../references/skills/jakubkrehel/better-layout/SKILL.md)).
+
 - **A scrollbar that appears moves nothing:** any panel whose content may overflow reserves the scrollbar's space (`scrollbar-gutter: stable`), so the content stays put when the scrollbar shows or hides ([John Phamous](https://x.com/JohnPhamous/status/2053886627404275789)).
 
 ## Go deeper

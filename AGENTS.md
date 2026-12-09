@@ -52,6 +52,8 @@ The full list, with what each one does, is [`references/skills/INDEX.md`](refere
 | Task | Skill |
 | --- | --- |
 | Polish an app whose design stays as it is (once, or every week) | [polish](references/aiforui/polish.md): five skills in order, each one's fixes applied before the next |
+| Check every width from phone to desktop and fix what breaks | [viewport-audit](references/skills/jakubkrehel/viewport-audit/SKILL.md) |
+| Make every animation interruptible | [interrupt-ui](references/skills/emilkowalski/interrupt-ui/SKILL.md) |
 | Animation in React Native or Expo | [animate-expo](references/skills/emilkowalski/animate-expo/SKILL.md) |
 | Build from Figma or an image | [build-design](references/skills/jakubkrehel/build-design/SKILL.md) |
 | Find out how a site or effect was made | [explain-interface](references/skills/jakubkrehel/explain-interface/SKILL.md) |
