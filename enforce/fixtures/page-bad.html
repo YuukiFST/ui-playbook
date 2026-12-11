@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>Every page check fails here once</title>
+<style>
+  body { margin: 0; background: #0b0b0c; color: #eee; font: 14px/1.5 sans-serif; }
+  .wide { width: 700px; height: 1px; }
+  h2 { width: 150px; font-size: 20px; }
+  .scroll { max-height: 80px; overflow-y: auto; width: 300px; }
+  td:nth-child(2) { text-align: left; }
+  .cut { width: 80px; overflow: hidden; white-space: nowrap; }
+  .row { display: flex; width: 90px; white-space: nowrap; }
+  input { font-size: 13px; }
+  [role=menu] { width: 120px; transition: transform 200ms; }
+</style>
+<div class="wide"></div>
+<h2>The new accountability</h2>
+<div class="scroll">
+  <table>
+    <thead><tr><th>Name</th><th>Total</th></tr></thead>
+    <tbody><tr><td>Ana</td><td>1,200.00</td></tr><tr><td>Bia</td><td>90.00</td></tr><tr><td>Caio</td><td>—</td></tr></tbody>
+  </table>
+</div>
+<div class="cut">A label much longer than its box</div>
+<div class="row"><svg viewBox="0 0 24 24" width="24" height="24"><circle cx="12" cy="12" r="10"/></svg><span>A label that does not shrink</span></div>
+<input placeholder="Search">
+<div role="menu"><div role="menuitem">Rename</div></div>
+<script src="../page-check.js"></script>
+<script>document.body.append(Object.assign(document.createElement('pre'), { id: 'result', textContent: JSON.stringify(uiPlaybookCheck()) }));</script>
+</html>

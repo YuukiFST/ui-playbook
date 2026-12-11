@@ -1,7 +1,9 @@
 // npm run map: writes references/x/INDEX.md (posts) and references/skills/INDEX.md (skills and articles), with the topics that use each one.
-// npm run check: fails on a stale index, a broken local link, material no agent can reach, or a rule the ledger cannot track.
+// npm run check: fails on a stale index, a broken local link, material no agent can reach, a rule the ledger cannot track, or a check in enforce/ that names a rule that does not exist.
 import { existsSync, globSync, readFileSync, writeFileSync } from 'node:fs';
 import { basename, dirname, join, relative, resolve, sep } from 'node:path';
+import { checks } from '../enforce/eslint-plugin.mjs';
+import '../enforce/page-check.js';
 import { root, readTopics } from './rules.mjs';
 
 const slashes = (path) => path.split(sep).join('/');
@@ -9,6 +11,10 @@ const read = (path) => readFileSync(join(root, path), 'utf8');
 const list = (pattern) => globSync(pattern, { cwd: root }).map(slashes).sort();
 const topics = readTopics();
 const problems = topics.flatMap((topic) => topic.problems);
+
+const ruleNames = new Set(topics.flatMap((topic) => topic.rules.map((rule) => `${topic.name} › ${rule}`)));
+const enforced = [...Object.entries(checks).map(([name, { rule }]) => [name, rule]), ...Object.entries(globalThis.uiPlaybookCheck.rules)];
+for (const [name, rule] of enforced) if (!ruleNames.has(rule)) problems.push(`enforce/ ${name}: no rule named "${rule}" in guidelines/`);
 
 function localLinks(doc) {
   return [...read(doc).matchAll(/\]\(([^)\s]+)\)/g)]

@@ -6,6 +6,7 @@ Source: Gabriel's design engineering tips, linked per rule.
 
 - **Keyboard actions do not animate:** what a key opens or moves (command palette, shortcuts, arrow-key selection) changes at once, and the more often a component is used, the less it moves, or it starts to feel slow ([Nil](https://x.com/Nil_phy_dreamer/status/2059938286995427493)).
   This turns off the menu-item blink below for keyboard selection; hints shown while a key is held may still fade.
+- **Transition only what changes:** name the properties (`transition: opacity 200ms, transform 200ms`, or Tailwind's `transition-[opacity,transform]` and `transition-colors`), never `all`, which also animates whatever changes next, including layout ([Web Interface Guidelines](../references/vercel/web-interface-guidelines/README.md), [animation-performance](../references/skills/emilkowalski/animation-performance/SKILL.md)).
 - **Nothing grows from zero:** an entrance starts at `scale: 0.9` or more, never 0 ([Nil](https://x.com/Nil_phy_dreamer/status/2029143114909139122)).
   The post also starts opacity at 0.85; use that for content replaced in place, and fade from 0 what was not on screen, or it pops in.
   A small icon swapping with another in the same spot is the exception: at that size 0.9 barely reads, so it scales from about 75% and cross-fades from 0, as **Icon swaps scale from about 75%, not 0** says.

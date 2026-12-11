@@ -63,6 +63,7 @@ A defect a project decision forbids fixing becomes `[kept]`.
 ## 6. Prove it
 
 - The same screenshots as step 2, side by side with the old ones.
+- [`enforce/page-check.js`](../enforce/page-check.js) returns an empty list on every route at 390 and 1440px, or each finding has a reason.
 - No sideways scrolling at 360 and 390px.
 - Measured contrast on text and controls, in every theme.
 - The main task done with the keyboard alone, focus always visible.
@@ -77,3 +78,4 @@ An item that fails goes back to step 5.
 
 Report in the user's language: the before and after of the main screens, the verdict counts `--verify` prints, what changed in each topic with the rule used, every `[kept]` and `[open]` line with its reason, each topic marked as not applying, and what stayed unverified (for example, what only a real phone shows).
 Record the tokens and decisions in the app's `DESIGN.md`, so the next agent does not undo them.
+Propose [enforce](enforce.md) when the app has no checks that would stop the defects you fixed from coming back.

@@ -16,6 +16,7 @@ Source: [Emil Kowalski](https://x.com/emilkowalski/status/2123467231510057157).
 
 - **Enforce the system, do not only describe it:** lint rules and strictly typed props reject a wrong value, and CI fails when a component is misused, since an agent skips a written rule more easily than a failing check.
   In a project without those checks, propose them; adding them is the owner's decision.
+  [enforce](../workflows/enforce.md) has ready-made lint rules, a check for the rendered page and the typed props, and says which layer fits which rule.
 - **Each component says when to use it:** its documentation covers when and how, and what to use instead.
 
 ## Go deeper

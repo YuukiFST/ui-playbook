@@ -4,6 +4,7 @@ This repository teaches agents good UI and UX: distilled rules in `guidelines/`,
 It is not a design system: components, tokens and theme come from the project you are working on.
 
 **Asked to improve the look of a whole app?** Follow [`workflows/improve-app.md`](workflows/improve-app.md): its ledger gives every rule and every reference text here a verdict, so none is skipped.
+**Asked to make an app enforce these rules (lint, typed props, CI)?** Follow [`workflows/enforce.md`](workflows/enforce.md).
 **One screen, one component or a review?** Follow the section below.
 
 Got only the link? The repository is private, so clone it outside the app's folder and read the files there: `gh repo clone YuukiFST/ui-playbook <temp folder> -- --depth 1`.
@@ -14,7 +15,8 @@ Got only the link? The repository is private, so clone it outside the app's fold
 2. In the table below, read in full each topic your screen touches (a list with filters and a delete dialog is three).
 3. Open a "Go deeper" item only when you need an exact value, code or a step-by-step.
 4. Write the solution with the project's components and tokens.
-5. Check the rendered screen against every rule in the topics you read, and say in the report which ones you applied.
+5. Run the page check in [`enforce/page-check.js`](enforce/page-check.js) on the rendered screen and fix what it lists; it covers 10 rules.
+6. Check the rendered screen against every rule in the topics you read, and say in the report which ones you applied.
 
 A rule cites its source post as `x.com/<author>/status/<id>`; the local copy is `references/x/<author>/<id>.md`.
 The lesson is usually in the post's image, so open the image in `media/`.
@@ -98,7 +100,8 @@ Everything the user sends about design (link, post, image, correction of a scree
    A correction from the user goes to `user-preferences.md`, with the quote translated to English and the date.
    A post that yields no rule goes in `references/x/not-distilled.txt` with the reason.
 4. **Point the way:** reference material gets a link in the topic's "Go deeper", which also puts it in the whole-app ledger; a new topic gets a row in the table above. `npm run check` warns about skills that still have no topic.
-5. Run `npm run map`, then `npm run check`, which fails on a broken link, on material no agent can reach, or on a rule written without its bold name (the ledger tracks rules by that name).
+5. When code can prove the rule broken, add a check, as the last section of [`workflows/enforce.md`](workflows/enforce.md) says.
+6. Run `npm run map`, then `npm run check`, which fails on a broken link, on material no agent can reach, on a rule written without its bold name (the ledger tracks rules by that name), or on a check whose rule was renamed or removed.
 
 ## Skill updates
 

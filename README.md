@@ -19,6 +19,7 @@ The workflow gives every rule in `guidelines/` and every reference text behind i
 ## What is here
 
 - [`guidelines/`](guidelines/): the rules, one file per topic. [`user-preferences.md`](guidelines/user-preferences.md) holds my own corrections.
+- [`enforce/`](workflows/enforce.md): the rules code can prove, as an ESLint plugin and a check that runs in the rendered page.
 - [`references/`](references/README.md): the originals (posts, skills, Vercel texts) and where each came from.
 
 ## Skills stay current
@@ -32,5 +33,6 @@ Either way I get an issue saying what changed.
 Open an agent here, send the link, image or correction, and ask: "Record this".
 
 `npm run check` verifies the links, that every saved post and text can be reached, and that every rule can be tracked by the ledger. There are no dependencies to install.
+`npm run check:enforce` tests the checks in `enforce/`; it needs ESLint and Chrome, as the header of `scripts/check-enforce.mjs` says.
 
 The repository must stay private: the git history holds the mebius charts, whose license forbids publishing, and `references/` holds third-party copies.

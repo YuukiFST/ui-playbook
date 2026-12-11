@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>The same page with every check fixed</title>
+<style>
+  html { color-scheme: dark; }
+  body { margin: 0; background: #0b0b0c; color: #eee; font: 14px/1.5 sans-serif; }
+  .wide { width: 100%; height: 1px; }
+  h2 { width: 150px; font-size: 20px; text-wrap: balance; }
+  .scroll { max-height: 80px; overflow-y: auto; scrollbar-gutter: stable; width: 300px; }
+  :is(th, td):nth-child(2) { text-align: right; font-variant-numeric: tabular-nums; }
+  .cut { width: 80px; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+  .row { display: flex; width: 90px; white-space: nowrap; text-overflow: ellipsis; }
+  svg { flex-shrink: 0; }
+  input { font-size: 16px; }
+  [role=menu] { width: 120px; transition: transform 200ms; transform-origin: top left; }
+</style>
+<div class="wide"></div>
+<h2>The new accountability</h2>
+<div class="scroll">
+  <table>
+    <thead><tr><th>Name</th><th>Total</th></tr></thead>
+    <tbody><tr><td>Ana</td><td>1,200.00</td></tr><tr><td>Bia</td><td>90.00</td></tr><tr><td>Caio</td><td>—</td></tr></tbody>
+  </table>
+</div>
+<div class="cut">A label much longer than its box</div>
+<div class="row"><svg viewBox="0 0 24 24" width="24" height="24"><circle cx="12" cy="12" r="10"/></svg><span>A label that does not shrink</span></div>
+<input placeholder="Search">
+<div role="menu"><div role="menuitem">Rename</div></div>
+<script src="../page-check.js"></script>
+<script>document.body.append(Object.assign(document.createElement('pre'), { id: 'result', textContent: JSON.stringify(uiPlaybookCheck()) }));</script>
+</html>
