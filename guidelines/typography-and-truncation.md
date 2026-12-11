@@ -6,6 +6,14 @@ Source: [John Phamous, "stroke to increase contrast & prevent fuzziness"](https:
 
 - **A 1px stroke in the page background color** around foreground text that sits on a busy or textured background (for example `-webkit-text-stroke`, checked for inner lines on fonts with overlapping contours) separates it from the texture and keeps its edges crisp.
 
+## Choosing a font
+
+Source: [volkan](https://x.com/volkanakielle/status/2127445069208637463), ten free fonts, all under the OFL 1.1 license.
+
+- **No brand font yet, start from a free one that fits the job:** Geist, Inter or Manrope for the interface and body; JetBrains Mono for code and IBM Plex Mono for data; Space Grotesk, Bricolage Grotesque, Fraunces or Instrument Serif for headlines; Newsreader for long reading.
+  A product needs one for the interface and at most one more with a job of its own; the project's existing font always wins.
+- **Check the weights before choosing:** Instrument Serif has only 400, so a bold heading in it is faked by the browser; Space Grotesk goes from 300 to 700.
+
 ## Wrapping and rhythm
 
 - **No heading leaves one word alone:** `text-wrap: balance` on every heading evens its lines at any width, so "week" never drops to a line by itself ([Andreas](https://x.com/andreaskruszaki/status/2118545042600268226)).

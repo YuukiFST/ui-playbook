@@ -10,8 +10,17 @@ Source: [John Phamous, request outcomes](https://x.com/JohnPhamous/status/209085
 - **A harness that drives the real component:** model the flow as a state machine and build a test page that mounts the production component and jumps straight to any state, so a tester reaches step 4 without clicking through steps 1 to 3 ([John Phamous](https://x.com/JohnPhamous/status/2059322499570290812)).
   It has one switch per failure point ("fail the next verification request", "cancel the next passkey prompt"), so every error path is reachable by hand or by a test, and an event log shows each transition.
 
+## A design system agents follow
+
+Source: [Emil Kowalski](https://x.com/emilkowalski/status/2123467231510057157).
+
+- **Enforce the system, do not only describe it:** lint rules and strictly typed props reject a wrong value, and CI fails when a component is misused, since an agent skips a written rule more easily than a failing check.
+  In a project without those checks, propose them; adding them is the owner's decision.
+- **Each component says when to use it:** its documentation covers when and how, and what to use instead.
+
 ## Go deeper
 
 - Review a screen: [better-interface](../references/skills/jakubkrehel/better-interface/SKILL.md). Review a diff or PR: [interface-review](../references/skills/jakubkrehel/interface-review/SKILL.md). Overall craft bar: [emil-design-eng](../references/skills/emilkowalski/emil-design-eng/SKILL.md), [craft-design-engineering](../references/skills/craft/craft-design-engineering/SKILL.md), [ui-cheatsheet](../references/skills/emilkowalski/ui-cheatsheet.md).
+- How Vercel turns design rules into lint rules: [teaching-agents-product-design](../references/vercel/teaching-agents-product-design.md).
 - Generic AI look: [ai-slop](ai-slop.md).
 - Worst-case data: [break-ui](../references/skills/emilkowalski/break-ui/SKILL.md), [break](../references/skills/jakubkrehel/break/SKILL.md). Every state on one page: [state-machine](../references/skills/jakubkrehel/state-machine/SKILL.md).

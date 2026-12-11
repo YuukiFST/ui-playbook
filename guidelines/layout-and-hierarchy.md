@@ -35,14 +35,27 @@ From John Phamous's polish posts, linked per rule:
   In a flex or grid card, put it on the first and last text elements, since the trim does not reach into flex or grid items.
 - **Failures outweigh successes:** in a list of mostly successes, the error icon is a filled high-contrast shape and success a light glyph, so the rare failure stands out by shape and weight, not hue alone ([post](https://x.com/JohnPhamous/status/2081790478375346239)).
 
+## Alignment pass
+
+Source: [Pritam Paul](https://x.com/pritamux/status/2124157134212673722) and the [gridlines](../references/skills/gridlines/SKILL.md) skill, which measures the rendered page and lists every item off its line.
+
+- **Draw the lines, then move the items:** on a screen that looks off, draw vertical guides through each container's icons, text and trailing items and correct what sits 2px or more away; by eye, each panel drifts by 2 to 4px and nobody can say which edge was meant.
+- **The outlier moves, not the majority:** the line is where most rows already are, unless the project documents another.
+- **Fix the container, not the item:** change the padding or a shared inset variable that header and rows both read; a one-off margin on a label misses again on the next row.
+- **Section headers start on the icon edge:** in a sidebar or list with icons, the group's header lines up with the icons and not with the labels, which shows that it owns the group.
+- **A toolbar has one center line:** every item is centered on it whatever its height, and the first and last items sit on the lines of the panel below.
+- **A button in a panel's corner nests so its label meets the text:** button edge = text line minus the button's own padding (text at 16px and 8px of padding put the button at 8px), as **Align the text, not the tint** does for chips.
+
 ## Stable layout
 
 - **Say which children shrink:** in a flex row, icons, avatars, checkboxes and icon buttons get `flex-shrink: 0` so a circle never squashes into a capsule, and the child holding text gets `min-width: 0` (`minmax(0, 1fr)` on a grid track) so a long word or URL cannot push the row past the viewport; ellipsis does nothing until it has it ([better-layout](../references/skills/jakubkrehel/better-layout/SKILL.md)).
 
 - **A scrollbar that appears moves nothing:** any panel whose content may overflow reserves the scrollbar's space (`scrollbar-gutter: stable`), so the content stays put when the scrollbar shows or hides ([John Phamous](https://x.com/JohnPhamous/status/2053886627404275789)).
+  It matters most in a list with right-aligned numbers, which jump 12px sideways when the list outgrows its box; a header outside the scrolling area reserves the same space, or it stops lining up with its column ([Jay](https://x.com/uiwithjay/status/2127642891355042162)).
 
 ## Go deeper
 
+- Alignment pass with guides drawn on the page: [gridlines](../references/skills/gridlines/SKILL.md).
 - Grouping, alignment, responsive structure: [better-layout](../references/skills/jakubkrehel/better-layout/SKILL.md).
 - Content that jumps: [fix-layout-shift](../references/skills/emilkowalski/fix-layout-shift/SKILL.md).
 - Composition of report and marketing pages: [design](../references/vercel/design.md).

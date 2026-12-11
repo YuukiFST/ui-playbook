@@ -27,7 +27,7 @@ The lesson is usually in the post's image, so open the image in `media/`.
 | Generic look, "made by AI" feel, too much decoration | [ai-slop](guidelines/ai-slop.md) |
 | Phone, touch, small screen | [mobile](guidelines/mobile.md) |
 | Color, contrast, radius, shadow, icon, logo, button | [surfaces-color-icons](guidelines/surfaces-color-icons.md) |
-| Font, long text, truncation, interface copy | [typography-and-truncation](guidelines/typography-and-truncation.md) |
+| Choosing a font, long text, truncation, interface copy | [typography-and-truncation](guidelines/typography-and-truncation.md) |
 | Animation, transition, gesture, sound | [motion](guidelines/motion.md) |
 | Loading, skeleton, spinner, preload, slow network | [loading-and-speed](guidelines/loading-and-speed.md) |
 | Modal, tooltip, menu, command palette, toast, drawer | [overlays-and-menus](guidelines/overlays-and-menus.md) |
@@ -42,7 +42,7 @@ The lesson is usually in the post's image, so open the image in `media/`.
 | Transactional email | [email](guidelines/email.md) |
 | Log, JSON, trace, copying data | [logs-and-data](guidelines/logs-and-data.md) |
 | CLI, output read by an agent, 404 page | [cli-and-agents](guidelines/cli-and-agents.md) |
-| Reviewing a screen or PR, covering every state, extreme data | [states-and-review](guidelines/states-and-review.md) |
+| Reviewing a screen or PR, covering every state, extreme data, making agents follow a design system | [states-and-review](guidelines/states-and-review.md) |
 
 ### Ready-made flows
 
@@ -53,6 +53,7 @@ The full list, with what each one does, is [`references/skills/INDEX.md`](refere
 | --- | --- |
 | Polish an app whose design stays as it is (once, or every week) | [polish](references/aiforui/polish.md): five skills in order, each one's fixes applied before the next |
 | Check every width from phone to desktop and fix what breaks | [viewport-audit](references/skills/jakubkrehel/viewport-audit/SKILL.md) |
+| Find and fix what is off its alignment line | [gridlines](references/skills/gridlines/SKILL.md) |
 | Make every animation interruptible | [interrupt-ui](references/skills/emilkowalski/interrupt-ui/SKILL.md) |
 | Animation in React Native or Expo | [animate-expo](references/skills/emilkowalski/animate-expo/SKILL.md) |
 | Build from Figma or an image | [build-design](references/skills/jakubkrehel/build-design/SKILL.md) |
@@ -87,7 +88,7 @@ The higher one wins:
 Everything the user sends about design (link, post, image, correction of a screen) is recorded here.
 
 1. **Save the original** in `references/`:
-   - X post: add the URL to `references/x/posts.txt` and run `node references/x/fetch.mjs --frames` (needs ffmpeg on the PATH or in `FFMPEG`);
+   - X post: add the URL to `references/x/posts.txt` and run `node references/x/fetch.mjs --frames` (needs ffmpeg on the PATH or in `FFMPEG`); when the lesson is spoken, add `--transcripts` (the header of the script says what it needs);
    - loose image: not kept; record only the rule it teaches (the saved images are the ones that come with posts);
    - skill from a GitHub repo: an entry in [`references/upstreams.json`](references/upstreams.json), then `npm run sync`, which downloads it now and watches the source from then on;
    - article or site: its own folder.

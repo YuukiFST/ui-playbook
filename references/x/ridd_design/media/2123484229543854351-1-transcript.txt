@@ -1,0 +1,38 @@
+It's just so amazing what you can do with an easing curve and its duration.
+You know, we all say that we want to keep movement and transitions
+around 200 milliseconds, 250 milliseconds.
+But there's amazing things you can do with adding detail to easing curves
+and a much longer duration, but still making it feel like it's part of
+that 200, 250 milliseconds.
+A easing curve that I have been utilizing in kind of all of my UI.
+over the past year or so is this cubic bezier of 0.2, 0.801
+with a 400 millisecond movement.
+And then you hear like, oh, 400 milliseconds,
+like let's slow.
+So your default browser ease
+that you just run on a transition, it's robotic.
+It just moved.
+This is 200 milliseconds between here and it just does that.
+And then we have an ease out that again, just robotic,
+but it takes a little bit longer to finish here.
+So my ease out that I use for everything by default
+Is that again?
+and 0.2, 0.801 is the array of values there
+with 400 milliseconds.
+So if I turn this one on here,
+you'll see what I mean that it still operates
+at visually 200 milliseconds.
+But if you watch the end of it,
+it just has this what my team calls soft close drawer.
+Like, you know, it feels so good to close a drawer
+and it comes through and it just cushions right at the end.
+You can have it and it still moves quick.
+Visually it's 200 milliseconds,
+but it reserves 200 milliseconds
+for that last ending.
+bit of delight that just makes it so gentle and much more natural movement.
+When in doubt, ease out super simple.
+It's something you just do with CSS.
+You're not using like a JavaScript function to calculate this.
+It's again, it's 0.2 0.8 0 1 are your values with a 400 milliseconds
+and you just use it everywhere.

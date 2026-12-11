@@ -19,6 +19,7 @@ Source: [John Phamous](https://x.com/JohnPhamous/status/2120943475160158533).
   After the first tooltip opens, its peers appear with no delay and no enter animation.
   The shared box belongs to one group, such as a toolbar's formatting buttons; a control outside the group (the delete button beside it) opens its own ([n___vc](https://x.com/n___vc/status/2086827876616204443)).
 - **The first waits 400 ms, the next ones open at once:** the delay keeps tooltips from flashing under a pointer just passing by, while the button itself reacts right away; a neighbor reached within 300 ms of the last one closing also skips the wait ([Kevin Dukkon](../references/kevdu/tooltip-delay.md), also for the next two rules).
+  Skipping means both the delay and the fade: `[data-instant] { transition-delay: 0ms; transition-duration: 0ms }`, or the tooltip still trails the pointer ([Andreas](https://x.com/andreaskruszaki/status/2131340466368983234)).
   Keyboard focus never waits, and neither do places where pointing is the task: chart points, a slider's value, a video scrubber.
 - **Closes fast, but can be reached:** it closes about 100 ms after the pointer leaves, stays open while the pointer is on it, and closes on Escape or a click.
 - **One short line that adds to the label:** the name with its shortcut beside it, 8px from the trigger; a heading or a link makes it a popover, and nothing important lives only in a tooltip, since touch has no hover.

@@ -19,6 +19,8 @@ Source: [John Phamous, "make loading the page feel faster"](https://x.com/JohnPh
 
 - **One skeleton, shaped like the result:** the skeleton matches the final layout (rows, columns, the search bar above the list) and stays the same skeleton until content arrives; a second, different skeleton in between reads as a layout jump.
 - **Skeleton, not spinner, for content that has a shape:** a spinner says "an operation is running", a skeleton says "this content is coming"; mixing them on one screen implies two kinds of waiting.
+- **A loading button keeps its width:** swapping the label for a spinner shrinks the button and everything beside it jumps (93px in the post); keep the label in place with `visibility: hidden` and lay the spinner on top ([Jay](https://x.com/uiwithjay/status/2131271906049614155)).
+  A hidden label also disappears for screen readers, so the button keeps its name in `aria-label` and gets `aria-busy="true"`.
 - **Swap once, when everything is ready:** wait until the content's images (favicons, avatars) have loaded before replacing the skeleton, so they do not pop in one by one as visual noise.
 - **No skeleton when the content is known:** a state the client can render immediately (logged out, empty account) renders its final content directly.
 - **Then make it faster:** polish hides the wait, it does not remove it; the post paired the skeleton fix with a 66% faster API p50.
