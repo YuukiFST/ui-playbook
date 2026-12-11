@@ -31,7 +31,8 @@ An app that already has a check for the same mistake keeps its own, and that rul
    Fix the ones in shared components first, since one fix there settles many screens.
    A rule that is mostly wrong for this app is turned off, with the reason in the config.
 4. Accept what is left as a baseline with `npx eslint . --suppress-all`, and commit `eslint-suppressions.json` (ESLint 9.24 or later).
-   Old violations stop blocking work and a new one still fails; after fixing some, `npx eslint . --prune-suppressions` lowers the count for good.
+   Old violations stop blocking work and a new one still fails.
+   After fixing some, lint fails until `npx eslint . --prune-suppressions` lowers the count, so the fix cannot be undone.
    The command records the violations of every rule in the config; `--suppress-rule ui-playbook/<rule>` limits it to one.
 
 Each message names the guideline it comes from, so the agent that broke it can open the reason.

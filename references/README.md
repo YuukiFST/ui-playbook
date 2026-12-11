@@ -23,6 +23,7 @@ Everything was sent by the user.
 | `vercel/teaching-agents-product-design.md` | [Teaching agents product design at Vercel](https://vercel.com/blog/teaching-agents-product-design-at-vercel) | 2026-12-04 | Vercel blog, consultation only |
 | `x/` | Posts listed in `x/posts.txt`, downloaded by `node references/x/fetch.mjs` through the [fxtwitter](https://github.com/FxEmbed/FxEmbed) API (X requires login) | 2026-12-04 to 2026-12-11 | The authors', consultation only |
 | `kevdu/` | Kevin Dukkon's [tooltip-delay](https://www.kevdu.co/reads/tooltip-delay), [sizing-dropdown-menus](https://www.kevdu.co/reads/sizing-dropdown-menus) and [empty-states](https://www.kevdu.co/reads/empty-states), text extracted from the HTML | 2026-12-07 | No license: consultation only |
+| `dive-club/derek-briggs-scaling-craft.md` | Dive Club episode 189, [Derek Briggs: Scaling craft at Shopify](https://rss.com/podcasts/diveclub/3290589), transcribed by machine from the podcast audio | 2026-11-03 | The authors', consultation only |
 | `aiforui/polish.md` | Emil Kowalski's [Polish Your Product](https://aiforui.dev/polish), text extracted from the HTML | 2026-12-07 | No license: consultation only |
 | `philpitus/components.md` | [philpitus.com/components](https://philpitus.com/components), only the index of demos | 2026-12-04 | No license: visual reference only |
 
@@ -31,7 +32,7 @@ Known gaps:
 - From `gustavo-fior/craft` only the skill and the articles came; the Next.js site with the demos stayed out.
 - X videos: each has its thumbnail, the mp4 URL and a sheet with 9 frames in order (`<id>-<n>-frames.jpg`, made by `fetch.mjs --frames` with ffmpeg), which is how an agent "watches" the video.
   Speech is transcribed only where the lesson is spoken (`<id>-<n>-transcript.txt`, made by `fetch.mjs --transcripts`).
-- The interview with Derek Briggs is here only as the 108-second clip of the post; the full episode was not transcribed.
+- The Derek Briggs episode has only its speech; the screens he shows are not here, except for the easing demo in the [clip](x/ridd_design/2123484229543854351.md) and in [his post](x/PixelJanitor/2123512999810089444.md).
 - Manan Tank's post (`2122007666835009733`) is no longer available (404 on 2026-12-07) and had no copy; the rule survives in [`ai-interfaces`](../guidelines/ai-interfaces.md).
 - The preferences in [`user-preferences`](../guidelines/user-preferences.md) come from the sessions of 2026-12-01 to 2026-12-04; the chat history of the previous PC is not on this machine.
 
