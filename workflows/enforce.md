@@ -52,11 +52,11 @@ import parser from '@typescript-eslint/parser';
 import outtrue from 'outtrue';
 
 const conventions = [
-  'classname-passthrough', 'closed-variants', 'complete-composition', 'index-in-sync', 'layout-only-classname', 'no-boolean-variants',
-  'no-deprecated', 'no-duplicate-primitives', 'no-important', 'no-raw-values', 'no-reach-in-selectors', 'no-rebuilt-primitives',
+  'classname-passthrough', 'closed-variants', 'complete-composition', 'index-in-sync', 'layout-only-classname', 'logical-properties',
+  'no-boolean-variants', 'no-deprecated', 'no-duplicate-primitives', 'no-important', 'no-raw-values', 'no-reach-in-selectors', 'no-rebuilt-primitives',
   'no-template-classname', 'one-way-imports', 'prefer-shorthand', 'primitive-naming', 'wrapped-libraries',
 ];
-const duplicates = ['descriptive-link-text', 'no-transition-all'];
+const duplicates = ['descriptive-link-text', 'no-transition-all', 'smart-punctuation', 'text-wrap'];
 
 export default [
   // ...the app's own config and the ui-playbook entry above
@@ -78,7 +78,9 @@ To adopt it without a baseline, start with one area: fix its findings, list its 
 Turn off the rules the app already enforces its own way, such as `icon-button-label`.
 A live region must be on the page before its text: keep the `role="status"` element mounted, with `sr-only` while it is empty (`hidden` takes it away from the screen reader).
 Turn a convention on when the app has made that decision: `no-raw-values` with a token scale, `layout-only-classname` where `className` is only for placement.
-Leave `opinionated` off: `no-comments` and `logical-properties` are its author's house style, not rules of this playbook.
+`logical-properties` matters only to an app with a right-to-left language.
+`text-wrap` is off because two lines of global CSS do what it asks on every element: `text-wrap: balance` on headings and `pretty` on paragraphs.
+Leave the `opinionated` preset off: `no-comments` is its author's house style, not a rule of this playbook.
 What each rule reports is in its [README](https://github.com/jakubkrehel/outtrue#general-rules), and its options in [OPTIONS.md](https://github.com/jakubkrehel/outtrue/blob/main/OPTIONS.md).
 
 ## 2. Page check
