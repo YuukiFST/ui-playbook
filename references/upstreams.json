@@ -73,15 +73,5 @@
       { "from": "LICENSE", "to": "LICENSE" },
       { "from": "skills/gridlines", "to": "." }
     ]
-  },
-  {
-    "id": "corner-smoothing",
-    "repo": "gabrielobholz/corner-smoothing-skill",
-    "sha": "2d61145",
-    "dest": "references/skills/corner-smoothing",
-    "copy": [
-      { "from": "LICENSE", "to": "LICENSE" },
-      { "from": "skills/gabrielobholz-corner-smoothing", "to": "." }
-    ]
   }
 ]
