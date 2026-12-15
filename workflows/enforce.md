@@ -74,6 +74,9 @@ export default [
 ```
 
 On two real apps (2026-12-15, version 1.0.0), the conventions gave 829 findings and the rest of `strict` gave 37, among them an icon button with no name, low contrast in the dark theme, icons that shrink beside long text and menus that scroll the page behind them.
+To adopt it without a baseline, start with one area: fix its findings, list its folders in `files`, and add the next area when that one is clean.
+Turn off the rules the app already enforces its own way, such as `icon-button-label`.
+A live region must be on the page before its text: keep the `role="status"` element mounted, with `sr-only` while it is empty (`hidden` takes it away from the screen reader).
 Turn a convention on when the app has made that decision: `no-raw-values` with a token scale, `layout-only-classname` where `className` is only for placement.
 Leave `opinionated` off: `no-comments` and `logical-properties` are its author's house style, not rules of this playbook.
 What each rule reports is in its [README](https://github.com/jakubkrehel/outtrue#general-rules), and its options in [OPTIONS.md](https://github.com/jakubkrehel/outtrue/blob/main/OPTIONS.md).

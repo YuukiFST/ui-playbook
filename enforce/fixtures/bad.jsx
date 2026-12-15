@@ -9,4 +9,5 @@ export const Save = ({ saving }) => <Button>{saving ? <Spinner /> : 'Save'}</But
 export const Send = ({ sending }) => <Button>{sending && <Loader2 />}Send</Button>;
 export const Confirm = () => <AlertDialogTitle>Are you sure?</AlertDialogTitle>;
 export const Empty = () => <p>Nenhum registro encontrado</p>;
+export const EmptyList = ({ rows }) => <p>{rows.length === 0 ? 'No data' : rows.length}</p>;
 export const Help = () => <a href="/dns">Learn more</a>;

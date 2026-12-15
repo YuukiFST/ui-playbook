@@ -10,5 +10,6 @@ export const Icon = ({ saving }) => <Button>{saving ? <Spinner /> : <SaveIcon />
 export const Over = ({ saving }) => <Button>{saving && <Spinner className="absolute inset-0 m-auto" />}<span>Save</span></Button>;
 export const Confirm = () => <AlertDialogTitle>Delete the key “Production”?</AlertDialogTitle>;
 export const Empty = () => <p>No invoices yet</p>;
+export const Bar = ({ value, unit }) => <span>{value === null ? 'no data' : value} {unit}</span>;
 export const Help = () => <a href="/dns">Troubleshoot domain verification</a>;
 export const merge = (a, b) => [...a, ...b, 'raw ... log'];

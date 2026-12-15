@@ -37,6 +37,14 @@ function isUiText(node) {
   return false;
 }
 
+// False for one piece of a longer text, such as the value in `<span>{value ?? 'no data'} {unit}</span>`.
+function isWholeText(node) {
+  let child = node;
+  while (child.parent && child.parent.type !== 'JSXElement' && child.parent.type !== 'JSXFragment') child = child.parent;
+  const siblings = child.parent?.children ?? [];
+  return siblings.every((sibling) => sibling === child || (sibling.type === 'JSXText' && sibling.value.trim() === ''));
+}
+
 const onStrings = (find) => (report) => {
   const visit = (node) => {
     const found = find(stringOf(node), node);
@@ -117,7 +125,10 @@ export const checks = {
   },
   'no-generic-empty-state': {
     rule: 'tables-and-lists › Empty states › Say why it is empty and what fills it',
-    find: onText(/^\s*(nenhum (dado|registro)( encontrado)?|sem dados|no data( found)?|no records( found)?)\s*\.?\s*$/i, 'Say what is missing ("Nenhuma fatura ainda") and what makes it appear.'),
+    find: onStrings((text, node) => {
+      const generic = /^\s*(nenhum (dado|registro)( encontrado)?|sem dados|no data( found)?|no records( found)?)\s*\.?\s*$/i.test(text);
+      return generic && isUiText(node) && isWholeText(node) ? { message: 'Say what is missing ("Nenhuma fatura ainda") and what makes it appear.' } : undefined;
+    }),
   },
   'no-vague-link': {
     rule: 'navigation › Navigation and scrolling › Links look like links and name their destination',
