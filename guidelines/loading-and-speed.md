@@ -22,6 +22,8 @@ Source: [John Phamous, "make loading the page feel faster"](https://x.com/JohnPh
 - **A loading button keeps its width:** swapping the label for a spinner shrinks the button and everything beside it jumps (93px in the post); keep the label in place with `visibility: hidden` and lay the spinner on top ([Jay](https://x.com/uiwithjay/status/2131271906049614155)).
   A hidden label also disappears for screen readers, so the button keeps its name in `aria-label` and gets `aria-busy="true"`.
 - **Swap once, when everything is ready:** wait until the content's images (favicons, avatars) have loaded before replacing the skeleton, so they do not pop in one by one as visual noise.
+- **A refresh keeps the old results until the new ones arrive:** switching a filter or tab over content already on screen dims the current results and shows a small "Loading…" in the corner, then swaps in the new set at once, instead of clearing the area to a spinner; same wait, no empty flash ([Adheeb](https://x.com/AdheebHameed/status/2132479257024860458)).
+  The skeleton is for the first load, when there is nothing to keep; the dimmed results are not clickable while they wait.
 - **No skeleton when the content is known:** a state the client can render immediately (logged out, empty account) renders its final content directly.
 - **Then make it faster:** polish hides the wait, it does not remove it; the post paired the skeleton fix with a 66% faster API p50.
 - **Static chrome is real while loading:** the title, description and footer links render as final content right away; only the parts that wait for data are skeletons ([John Phamous](https://x.com/JohnPhamous/status/2092299728205889687)).

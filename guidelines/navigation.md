@@ -26,6 +26,7 @@ Source: Nil's sidebar series ([flat](https://x.com/Nil_phy_dreamer/status/212780
 - **Rows touch, space separates groups:** rows have one height and no gap between them, and the sidebar header and the page's top bar share one center line.
 - **A child starts where its parent's text does:** each level indents by `icon / 2 + gap`, so a child's icon is centered on the x where its parent's text starts, a text-only child lines up with its siblings' text, and the tree line runs down the center of the parent's icon.
   A group opens in 200 ms and closes in 150 ms.
+- **A collapsed sidebar keeps what the labels said:** each label becomes the tooltip of its icon, and a count becomes a dot on the icon, so collapsing hides text, never information ([craftUI, collapsible sidebar](https://www.craftui.space/docs/blocks/collapsible-sidebar)).
 - **An icon rail is as wide as the collapsed sidebar:** `row + 2 × padding` (48), with its buttons centered; the panel beside it repeats the same lines measured from its own edge.
 
 ## Accordions

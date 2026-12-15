@@ -17,14 +17,15 @@ Source: Emil Kowalski's [mobile-native](../references/skills/emilkowalski/mobile
 ## Touch
 
 - **Hover only where hover exists:** hover styles live inside `@media (hover: hover) and (pointer: fine)`, and everything they reveal is also reachable by touch.
-- **Respond on press:** `:active` feedback in 100 to 160ms, with mouse and finger alike (`scale: 0.96` in 120ms on a button, [nexvyn](https://x.com/nexvyn/status/2116749848624189724); a color change under `prefers-reduced-motion: reduce`), `touch-action: manipulation` on controls, and no gray tap highlight.
+- **Respond on press:** `:active` feedback in 100 to 160ms, with mouse and finger alike (`scale: 0.96` in 120ms on a button, [nexvyn](https://x.com/nexvyn/status/2116749848624189724), [Adheeb](https://x.com/AdheebHameed/status/2122327849692692726), since a button that does not react gets tapped again; a color change under `prefers-reduced-motion: reduce`), `touch-action: manipulation` on controls, and no gray tap highlight.
 - **Controls are not selectable text, content is:** `user-select: none` on buttons, tabs and the labels of switches, so a double click toggles without highlighting a word; never on `body` ([Andreas](https://x.com/andreaskruszaki/status/2126262003090006393)).
+  A stepper's `+` clicked fast is a double click, which highlights the label and number beside it ([Adheeb](https://x.com/AdheebHameed/status/2128131339291668713)).
 - **Gestures name their axis:** `touch-action: pan-y` on a horizontal carousel, so the page still scrolls.
 - **Scroll stays in its container:** `overscroll-behavior: contain` on sheets and inner lists.
 
 ## Input
 
-- **Fields at 16px or more on touch:** smaller text makes iOS zoom the page; zoom itself is never disabled.
+- **Fields at 16px or more on touch:** smaller text makes iOS zoom the page; zoom itself is never disabled ([Adheeb](https://x.com/AdheebHameed/status/2120153542094962869)).
 - **The right keyboard:** `inputmode`, `type`, `autocapitalize` and `enterkeyhint` match what is typed.
 
 ## Proof

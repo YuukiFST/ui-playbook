@@ -16,7 +16,8 @@ Source: 23 dashboards the owner picked on 2026-12-03 as the look to aim for, amo
 - **Rankings as horizontal bars:** label on the left, thin bar, value on the right, secondary value muted; every bar starts at the same x.
 - **Light tables:** small muted header in sentence case, two-line cells (name, then detail), inline micro bars, `…` at the end of the row.
 - **Status as a tinted badge with a dot,** never a solid saturated fill, and never a tint on the whole row when most rows share it.
-- **Tabs with counts above the table** ("All 38 · Active 31 · Review 5"), on the same row as search and filters.
+  A single status that changes while someone watches it (a payment going from Processing to Completed) gives each state its own icon instead of the dot (check, cross, clock, a spinner while it runs) and cross-fades between them, so the change is noticed and reads without color ([Dorian](https://x.com/doriannvdv/status/2130648657896911129)).
+- **Tabs with counts above the table** ("All 38 · Active 31 · Review 5"), on the same row as search and filters; the count in a lighter tone beside each label, so nobody has to open a tab to learn whether it holds anything ([Dorian](https://x.com/doriannvdv/status/2131011061499523194)).
 - **One sentence that reads the data,** in a quiet box inside the card ("Month-1 retention is up from 84% to 91%…").
   The tint sets the reading apart from the data; it is a callout, the one box **One container per group** in [layout-and-hierarchy](layout-and-hierarchy.md) keeps.
 - **Match the form to the question:** gauge for progress to a target, heatmap for two dimensions, donut with the total in the center only for a few parts of a whole.
@@ -31,6 +32,8 @@ Source: the "Data and evidence" section of [vercel.com/design.md](https://vercel
 - **A caption that says what to notice,** plus a table or text alternative for the data.
 - **A chart only when it is faster:** tables for exact lookup, one sentence for one conclusion, a chart for a relationship the eye reads faster than text.
 - **Missing is not zero:** where nothing was measured, draw no line and show no number, and leave a gap instead of joining the points; the axes stay ([Kevin Dukkon](../references/kevdu/empty-states.md)).
+- **The headline follows the pointer:** hovering a point on a chart swaps the card's big number and its change badge for that point's values, with the date in a small flag at the point and the line after it faded; leaving brings back the latest value, as **Highlight only under the pointer** in [user-preferences](user-preferences.md) asks ([Dorian, price chart](https://x.com/doriannvdv/status/2129199107273265455)).
+  The same works for a summary over small bars: hovering a month's bar replaces "Received" with that month's figure ([Dorian, profile card](https://x.com/doriannvdv/status/2128141747146621294)).
 - **Series differ by shape and color:** each series in a scatter plot gets its own marker shape as well as its color, in the plot and the legend ([John Phamous](https://x.com/JohnPhamous/status/2104620912192659570)).
 
 ## Diagrams

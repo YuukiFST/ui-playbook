@@ -10,6 +10,9 @@ Source: [Pontus Abrahamsson, Glass practices](https://x.com/pontusab/status/2121
 - **Slight background blur:** the overlay blurs the content behind it a little (for example Tailwind `backdrop-blur-sm`), and the page stays recognizable.
   Without `backdrop-filter` support, the overlay falls back to a solid translucent color (`supports-backdrop-filter:`).
 - **Code ready before the shortcut:** the first ⌘K never waits for the palette's chunk; it is preloaded on intent (hover or focus on the search button) or when the browser goes idle.
+- **Hierarchy from size and space, not lines:** the list runs to the palette's edges with no outer padding, the input and the rows grow (32 to 40px in the post), groups are separated by a 6px gap instead of a divider, and the input and the row highlight share one radius ([buninux](https://x.com/buninux/status/2130261104907460890)).
+  Color does the rest in three steps: one tint for the highlight and the input, a light gray for icons, a dark gray for labels (`#FCF9F9`, `#AEB6B6`, `#515151` in the post); the border gives way to a soft shadow with a faint inner glow, as **A card with a shadow takes a ring, not a border** in [surfaces-color-icons](surfaces-color-icons.md) explains.
+  The values are the post's; a project's own tokens and radii win.
 
 ## Tooltips
 
@@ -55,6 +58,10 @@ Sources: John Phamous ([toolbar modals](https://x.com/JohnPhamous/status/2079253
 
 - **A repeated action reuses its toast:** saving three times shows one "Draft saved" that bounces slightly each time, not a stack of three; different messages still get their own ([n___vc](https://x.com/n___vc/status/2080314219388346587)).
   To replay the bounce, alternate between two identical keyframes, since setting the same animation name again does not restart it; each repeat also restarts the toast's timer, and under `prefers-reduced-motion: reduce` it does not bounce.
+- **A toast waits while it is read:** the pointer over a toast, or focus inside it, pauses its timer (`.toast:is(:hover, :focus-within) { animation-play-state: paused }` on the timer's animation), and it closes only after its full time away from the pointer ([Andreas](https://x.com/andreaskruszaki/status/2132781462546268513)).
+- **Several toasts stack, then fan out:** new toasts collapse into a stack that shows the newest with the edges of the older ones behind it; hovering the stack spreads it into a list where each keeps its own close button, and leaving collapses it again ([Dorian](https://x.com/doriannvdv/status/2128836725090771125), [buninux](https://x.com/buninux/status/2131364671446024498)).
+- **The action fills its side, the close sits on the corner:** a toast's one action (Undo) takes the toast's full height as its own area beside a hairline, instead of a small button inside; the close button moves out to the top-right corner as a small circle (a 24px icon in a 28px hit area) and draws the remaining time as a ring around it ([buninux](https://x.com/buninux/status/2131364671446024498)).
+  The same post lightens the title (weight 500 to 380 on a variable font), tightens the title-to-detail gap from 4 to 2px and trades the border for a soft shadow.
 
 ## Go deeper
 

@@ -7,6 +7,9 @@ Sources: [John Phamous, numeric columns](https://x.com/JohnPhamous/status/210969
 - **Numbers right-aligned, header too:** numeric columns align right, and their header follows the same alignment; text columns align left.
 - **Tabular figures, one precision:** `font-variant-numeric: tabular-nums` and the same number of decimals down the whole column, with no fake precision ([Pratik](https://x.com/maybepratik/status/2117890135945822554)).
   Any number that changes on screen (timer, counter, live metric) uses them too, or it shakes as the digits change ([nexvyn](https://x.com/nexvyn/status/2114952765193732418)).
+- **The cents step back:** an amount's decimals are smaller and lighter than the whole part on the same baseline (`€5,800` then a muted `.00`), so the eye reads the amount first and the cents stay there for whoever needs them ([Dorian](https://x.com/doriannvdv/status/2125939303045824529)).
+- **Money out is not an error:** incoming amounts are green with a `+`, outgoing ones are in the text color with a `−`, and red is kept for what went wrong (a failed transfer, "12d overdue") ([Dorian](https://x.com/doriannvdv/status/2130316294683541661)).
+  The green marks a direction backed by the sign, a state as **Color with meaning** in [layout-and-hierarchy](layout-and-hierarchy.md) asks, not a reward for a good number.
 - **Rows align on the first text line:** body cells use `vertical-align: baseline`, even when one cell wraps; only multi-line headers align to the bottom.
 - **No repeated category column:** a category shared by a run of rows becomes a row group, not a column repeating one value.
 - **Row labels on one line:** the label column gets enough width that short labels never wrap while other columns have room to spare.
@@ -39,6 +42,15 @@ Source: the "Frame the reader's job" section of [vercel.com/design.md](https://v
 
 - **A neutral default subset:** a long filterable table opens on the rows the reader's task needs (all failures, all exceptions), not on "All", and never on hand-picked favorable rows.
 - **Say what is shown:** the active filter and the current and total counts stay visible, with a one-step way to show every row.
+
+- **Sections in order of what needs doing:** a list of open items groups them under "Needs attention", "In progress" and "Awaiting", in that order, and each row says its state where the amount is ("12d overdue" in red, "Confirming" in blue), so the reader starts with what is late ([Dorian](https://x.com/doriannvdv/status/2131011061499523194)).
+
+## Timelines and step lists
+
+Source: Dorian's payment screens, linked per rule.
+
+- **A timeline shows every step, done or not:** the steps of a process (Sent, Viewed, Due, Overdue, Paid) sit on one line, each with its date; steps not reached yet are gray with "—" for the date, and a late step turns red with how late it is ("12 days overdue") and the action that helps right there (send a reminder, which turns into "Sent ✓") ([Dorian](https://x.com/doriannvdv/status/2132098211850432558)).
+- **A step list opens into its evidence:** a process with checks (created, signed, confirmed, screened, settled) lists each step with an icon for its outcome (done, warning, in progress) and its time or count on the right ("24 s · 12/12 confirmations", "11 s (1 retry)"); a step expands into what happened inside it (the rejected attempt and the retry, the lists screened and their hits, the sub-steps still waiting), and a summary strip above says time, fees, risk and checks passed ([Dorian](https://x.com/doriannvdv/status/2128474341360980389)).
 
 ## Empty states
 
