@@ -10,6 +10,7 @@
     "check": "node scripts/map.mjs --check",
     "check:enforce": "node scripts/check-enforce.mjs",
     "ledger": "node scripts/ledger.mjs",
-    "sync": "node scripts/sync-upstreams.mjs"
+    "sync": "node scripts/sync-upstreams.mjs",
+    "watch": "node scripts/watch-packages.mjs"
   }
 }

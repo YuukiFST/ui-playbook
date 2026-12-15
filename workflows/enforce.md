@@ -6,7 +6,7 @@ An agent skips a written rule more easily than a failing check, so each rule goe
 | The mistake | Caught by |
 | --- | --- |
 | Can be made impossible to write | Typed props on the shared component |
-| Visible in one file of source code | The ESLint plugin, [`enforce/eslint-plugin.mjs`](../enforce/eslint-plugin.mjs) |
+| Visible in one file of source code | The ESLint plugin, [`enforce/eslint-plugin.mjs`](../enforce/eslint-plugin.mjs), and [outtrue](#outtrue-more-rules-for-react-and-tailwind) in a Tailwind app |
 | Visible only after layout | The page check, [`enforce/page-check.js`](../enforce/page-check.js) |
 | Depends on the content or the person's task | The guideline, read by the agent and checked in review |
 
@@ -36,6 +36,47 @@ An app that already has a check for the same mistake keeps its own, and that rul
    The command records the violations of every rule in the config; `--suppress-rule ui-playbook/<rule>` limits it to one.
 
 Each message names the guideline it comes from, so the agent that broke it can open the reason.
+
+### outtrue: more rules for React and Tailwind
+
+[outtrue](https://github.com/jakubkrehel/outtrue) is Jakub Krehel's lint plugin (npm, MIT, ESLint or Oxlint), with 81 rules on accessibility, truncation, contrast, motion and design-system conventions.
+Use it beside our plugin, which still covers what it lacks: loading buttons, "Are you sure?", empty states, `scale: 0`, `mode="wait"`, disabled zoom and Portuguese copy.
+It is a dependency, so ask the app's owner first.
+
+Install the version this section was reviewed against, the `reviewed` field in [`references/packages.json`](../references/packages.json), with `npm i -D -E outtrue@<version> @typescript-eslint/parser`.
+Releases are frequent and rename or remove rules; the `watch-packages` workflow opens an issue here for each one, and this section changes with it.
+Start from `strict` without the design-system conventions and without the rules our plugin already has:
+
+```js
+import parser from '@typescript-eslint/parser';
+import outtrue from 'outtrue';
+
+const conventions = [
+  'classname-passthrough', 'closed-variants', 'complete-composition', 'index-in-sync', 'layout-only-classname', 'no-boolean-variants',
+  'no-deprecated', 'no-duplicate-primitives', 'no-important', 'no-raw-values', 'no-reach-in-selectors', 'no-rebuilt-primitives',
+  'no-template-classname', 'one-way-imports', 'prefer-shorthand', 'primitive-naming', 'wrapped-libraries',
+];
+const duplicates = ['descriptive-link-text', 'no-transition-all'];
+
+export default [
+  // ...the app's own config and the ui-playbook entry above
+  {
+    files: ['src/**/*.{jsx,tsx}'],
+    languageOptions: { parser, parserOptions: { ecmaFeatures: { jsx: true } } },
+    plugins: { outtrue },
+    settings: { outtrue: { primitives: 'src/components/ui' } }, // the app's folder of shared components
+    rules: {
+      ...outtrue.configs.strict.rules,
+      ...Object.fromEntries([...conventions, ...duplicates].map((rule) => [`outtrue/${rule}`, 'off'])),
+    },
+  },
+];
+```
+
+On two real apps (2026-12-15, version 1.0.0), the conventions gave 829 findings and the rest of `strict` gave 37, among them an icon button with no name, low contrast in the dark theme, icons that shrink beside long text and menus that scroll the page behind them.
+Turn a convention on when the app has made that decision: `no-raw-values` with a token scale, `layout-only-classname` where `className` is only for placement.
+Leave `opinionated` off: `no-comments` and `logical-properties` are its author's house style, not rules of this playbook.
+What each rule reports is in its [README](https://github.com/jakubkrehel/outtrue#general-rules), and its options in [OPTIONS.md](https://github.com/jakubkrehel/outtrue/blob/main/OPTIONS.md).
 
 ## 2. Page check
 

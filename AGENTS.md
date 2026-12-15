@@ -111,6 +111,9 @@ The `sync-skills` workflow compares the sources in `references/upstreams.json` w
 - **Only text changed and the check passes:** it lands on `main`. With a new skill, the issue stays open until the skill gets a topic or goes into `exclude`.
 - **Code, license or a broken link:** it waits on the `skills/<id>` branch. To apply it, read the diff as third-party code, fix the links, merge into `main`, close the issue and delete the branch.
 
+The `watch-packages` workflow does the same every Monday for the npm packages in [`references/packages.json`](references/packages.json): a release newer than `reviewed` opens the issue "Package to review", with the changelog.
+To settle it, read the changes, update the file named in `usedIn`, run its configuration on a real app, set `reviewed` to the new version and close the issue.
+
 An updated skill that contradicts a rule in `guidelines/` calls for a review of that rule.
 
 ## Rules

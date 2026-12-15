@@ -27,6 +27,7 @@ The workflow gives every rule in `guidelines/` and every reference text behind i
 Every day GitHub compares the skills with their authors' repositories.
 Text changes land on `main` by themselves; code, or anything that breaks a link, waits for review on a branch.
 Either way I get an issue saying what changed.
+Every Monday it does the same for the npm packages the playbook recommends, such as outtrue: a new release opens an issue with its changelog.
 
 ## Add something
 

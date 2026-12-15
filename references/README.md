@@ -37,6 +37,9 @@ Known gaps:
 - craftUI's navigation blocks ([explore](https://www.craftui.space/explore?library=blocks&category=navigation)) are paid: their pages carry props but no rules, and their source answers 401 without a token; only the collapsed-sidebar rule came from them, into [`navigation`](../guidelines/navigation.md).
 - [interfaces.dev/magazine/skills](https://interfaces.dev/magazine/skills) is the catalog of the jakubkrehel skills already in `skills/jakubkrehel/`; what it adds is how to use them (the agent picks one by the task, or the user calls `/name`, and some run only by name), now in [`AGENTS.md`](../AGENTS.md).
   Its `better-design-system` and `setup-design-system` are given only to magazine readers and are not in the public repo (checked 2026-12-15).
+- [jakubkrehel/outtrue](https://github.com/jakubkrehel/outtrue) (MIT, read at `e93c556`, version 1.0.0, 2026-12-15) is a lint package, not a text: it is installed from npm, so it has no copy here and is not in `upstreams.json`.
+  [`packages.json`](packages.json) keeps the version reviewed, and the `watch-packages` workflow opens an issue when a newer one is out.
+  When to use it and with which rules is in [`enforce`](../workflows/enforce.md).
 - `gabrielobholz/corner-smoothing-skill` was deleted upstream (404 on 2026-12-15), so `skills/corner-smoothing/` is frozen at `2d61145` and left `upstreams.json`; the author's new [`gabrielobholz/skills`](https://github.com/gabrielobholz/skills) has no skills and no license yet, and when the skill appears there it goes back into `upstreams.json` with its new path.
 - Manan Tank's post (`2122007666835009733`) is no longer available (404 on 2026-12-07) and had no copy; the rule survives in [`ai-interfaces`](../guidelines/ai-interfaces.md).
 - The preferences in [`user-preferences`](../guidelines/user-preferences.md) come from the sessions of 2026-12-01 to 2026-12-04; the chat history of the previous PC is not on this machine.
@@ -50,6 +53,8 @@ Known gaps:
 ## Update
 
 GitHub repos: the `sync-skills` workflow updates them every day from [`upstreams.json`](upstreams.json), which keeps the commit of each copy. By hand: `npm run sync`.
+
+npm packages the playbook recommends: the `watch-packages` workflow compares them every Monday with [`packages.json`](packages.json). By hand: `npm run watch`.
 
 Vercel pages, updated only by hand: all accept `.md` at the end of the URL or the `Accept: text/markdown` header.
 
