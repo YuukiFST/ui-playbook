@@ -24,7 +24,7 @@
   {
     "id": "emilkowalski",
     "repo": "emilkowalski/skills",
-    "sha": "2f93ed7",
+    "sha": "82d613b",
     "dest": "references/skills/emilkowalski",
     "copy": [
       { "from": "LICENSE", "to": "LICENSE" },
