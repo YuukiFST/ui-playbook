@@ -16,7 +16,7 @@ Source: [volkan](https://x.com/volkanakielle/status/2127445069208637463), ten fr
 
 ## Wrapping and rhythm
 
-- **No heading leaves one word alone:** `text-wrap: balance` on every heading evens its lines at any width, so "week" never drops to a line by itself ([Andreas](https://x.com/andreaskruszaki/status/2118545042600268226)).
+- **No heading leaves one word alone:** `text-wrap: balance` on every heading evens its lines at any width, so "week" never drops to a line by itself ([Andreas](https://x.com/andreaskruszaki/status/2118545042600268226), [Aleks](https://x.com/aleksksaa/status/2132513308867781106)).
   Body text uses `text-wrap: pretty` instead.
 - **A long word wraps inside its box:** names, emails and other user text get `overflow-wrap: anywhere`, so a long surname breaks instead of running out of the card ([Andreas](https://x.com/andreaskruszaki/status/2124808676787556406)).
   In a table or flex row, give that column a minimum width, since `anywhere` also lets it shrink to a few letters.
