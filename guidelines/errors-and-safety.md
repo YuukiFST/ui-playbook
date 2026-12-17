@@ -2,7 +2,7 @@
 
 ## Preventing mistakes
 
-Source: [John Phamous](https://x.com/JohnPhamous/status/2116217344515268796).
+Source: John Phamous ([post](https://x.com/JohnPhamous/status/2116217344515268796), [post](https://x.com/JohnPhamous/status/2132902266785177658)).
 
 - **Steer away from the likely error:** never prefill the previous recipient when reusing it would send to the wrong person.
 - **Warn before leaving the team:** sending to an address outside the organization shows a warning beside the field before sending, without blocking someone who meant it.

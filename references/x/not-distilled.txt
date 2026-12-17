@@ -1,3 +1,4 @@
 2049537964980728255 about agent tooling, not interface
 2049537981346885955 about agent tooling, not interface
 2056423342488596576 about agent tooling, not interface
+2133219066382827598 decoration (animated gradient and dots behind a deploy step list); the step list itself is covered in tables-and-lists and ai-interfaces

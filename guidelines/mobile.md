@@ -12,7 +12,7 @@ Source: Emil Kowalski's [mobile-native](../references/skills/emilkowalski/mobile
 - **Compact to the eye, large to the finger:** controls keep the dense look the owner prefers, and their hit area grows to at least 44px without overlapping a neighbor; a 20px icon gets there with `::after { position: absolute; inset: -12px }` on its `position: relative` button ([Andreas](https://x.com/andreaskruszaki/status/2128549835380842863), [n___vc](https://x.com/n___vc/status/2079219564043493682)).
   Slider thumbs and color-picker handles need it too, with a mouse as well as a finger.
 - **App shell `100dvh`, hero `100svh`:** `100vh` hides bottom-pinned buttons behind the browser bar ([Andreas](https://x.com/andreaskruszaki/status/2124068298182816181)).
-- **Paint to the edge, pad the content:** `viewport-fit=cover` with `env(safe-area-inset-*)` on fixed headers, bottom bars, sheets and toasts.
+- **Paint to the edge, pad the content:** `viewport-fit=cover` with `env(safe-area-inset-*)` on fixed headers, bottom bars, sheets and toasts; without `viewport-fit=cover` in the viewport meta every inset reads 0, so a fixed tab bar sits under the iPhone home indicator ([Jay](https://x.com/uiwithjay/status/2133075277098160542)).
 
 ## Touch
 

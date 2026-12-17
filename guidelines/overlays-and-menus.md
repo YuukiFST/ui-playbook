@@ -13,6 +13,8 @@ Source: [Pontus Abrahamsson, Glass practices](https://x.com/pontusab/status/2121
 - **Hierarchy from size and space, not lines:** the list runs to the palette's edges with no outer padding, the input and the rows grow (32 to 40px in the post), groups are separated by a 6px gap instead of a divider, and the input and the row highlight share one radius ([buninux](https://x.com/buninux/status/2130261104907460890)).
   Color does the rest in three steps: one tint for the highlight and the input, a light gray for icons, a dark gray for labels (`#FCF9F9`, `#AEB6B6`, `#515151` in the post); the border gives way to a soft shadow with a faint inner glow, as **A card with a shadow takes a ring, not a border** in [surfaces-color-icons](surfaces-color-icons.md) explains.
   The values are the post's; a project's own tokens and radii win.
+- **The highlight moves, not the list:** arrow keys scroll the active row with `scrollIntoView({ block: 'nearest' })`, which scrolls only when the row reaches an edge; the default `block: 'start'` pins every row to the top, so the list slides under a still highlight and the eye has nothing to follow ([Gabriel](https://x.com/gabriell_lab/status/2133562172168962364)).
+- **Tabs narrow the palette, one key away:** a wide palette gets tabs for its kinds (All, Chats, Agents, Jobs, Library), switched with Tab; each tab's content is prefetched so switching never waits, the placeholder names the tab ("Search jobs…", as **The search placeholder names its scope** in [tables-and-lists](tables-and-lists.md) says), and the open tab lives in the URL so other screens can deep-link into it ([Pontus](https://x.com/pontusab/status/2132833918978314262)).
 
 ## Tooltips
 
@@ -25,6 +27,7 @@ Source: [John Phamous](https://x.com/JohnPhamous/status/2120943475160158533).
   Skipping means both the delay and the fade: `[data-instant] { transition-delay: 0ms; transition-duration: 0ms }`, or the tooltip still trails the pointer ([Andreas](https://x.com/andreaskruszaki/status/2131340466368983234)).
   Keyboard focus never waits, and neither do places where pointing is the task: chart points, a slider's value, a video scrubber.
 - **Closes fast, but can be reached:** it closes about 100 ms after the pointer leaves, stays open while the pointer is on it, and closes on Escape or a click.
+  A hover card with a button inside bridges the gap to its trigger with an invisible strip (`::before { content: ''; position: absolute; top: -8px; left: 0; right: 0; height: 8px }` for an 8px gap), so the pointer crossing the gap never counts as leaving ([Andreas](https://x.com/andreaskruszaki/status/2133513789811098029)).
 - **One short line that adds to the label:** the name with its shortcut beside it, 8px from the trigger; a heading or a link makes it a popover, and nothing important lives only in a tooltip, since touch has no hover.
 - **Flip instead of getting cut off:** a tooltip with no room on its side opens on the other; in CSS, anchor it (`anchor-name`, `position-anchor`, `position-area`) and add `position-try-fallbacks: flip-block, flip-inline`, with no JavaScript measuring ([nexvyn](https://x.com/nexvyn/status/2114590348001374686), [Pratik](https://x.com/maybepratik/status/2124777974235033684)).
   Base UI and Radix already flip; check browser support before dropping them for it.
