@@ -22,3 +22,4 @@ Source: MengTo's [no-ai-design-slop](../references/skills/mengto/no-ai-design-sl
 
 - Catalog of patterns, by section: [ARTICLE](../references/skills/mengto/no-ai-design-slop/ARTICLE.md).
 - Formal audit without editing: [audit-ai-design-slop](../references/skills/mengto/audit-ai-design-slop/SKILL.md).
+- How the best products solve the pattern you are about to redesign, measured into exact values instead of guessed: [ui-research](../references/skills/emilkowalski/ui-research/SKILL.md); it opens other sites, so run it only when the user allows the network.

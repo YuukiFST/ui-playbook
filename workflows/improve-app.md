@@ -37,6 +37,7 @@ Create it from the playbook's folder: `node scripts/ledger.mjs <scratch>/ledger.
    `[no]` needs the reason the app has no such surface (it sends no email, it has no chart); when unsure, `[yes]`.
 2. For each topic that applies, in the ledger's order:
    - read the topic file in full, then every file under its `Sources`; from a skill's other files, read the ones its `SKILL.md` points to for what you found;
+     a source marked **On request.** in [the skills index](../references/skills/INDEX.md) is read and applied like the others, since the user asked for the whole app; only its own report format and flow stay out;
    - check every screenshot and the code behind it against each rule, opening the rule's cited post and its image in `references/x/` when the text alone leaves the fix unclear;
    - write each verdict in the ledger before the next topic: the screen, what is visible there and, for a defect, the smallest fix.
      A problem a source teaches that no rule names goes under the topic as an extra `- [open]` line.
