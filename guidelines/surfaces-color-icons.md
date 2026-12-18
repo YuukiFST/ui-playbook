@@ -12,6 +12,7 @@ Source: [Isaac](https://x.com/isaacdsign/status/2130374365435060500), "Color for
 - **The clickable color means clickable:** headings and icons that do nothing do not use it.
   Charts are the exception, since their accent marks data (**One accent per chart** in [charts-and-dashboards](charts-and-dashboards.md)).
 - **Every control has all its states:** default, hover, pressed, focused and disabled, usually one step of the scale apart.
+  Each one answers its moment: a press sinks and springs back, the focus ring grows out of the edge instead of being removed, a loading button keeps its width and ends in a check, Copy says Copied, a disabled control says why, and an invalid field shakes once with the message right under it ([Batu](https://x.com/batukrskl/status/2133298492638691463)).
 - **Dark mode is its own palette:** raised surfaces get slightly lighter and bright colors less saturated, instead of the light colors inverted.
   The article prefers dark gray to pure black; the owner's own tools stay near-black, as **Dark means dark** in [user-preferences](user-preferences.md) asks.
 - **Body text at 4.5:1 or more,** measured with a tool against the background it really sits on.

@@ -16,7 +16,7 @@ Source: Emil Kowalski's [mobile-native](../references/skills/emilkowalski/mobile
 
 ## Touch
 
-- **Hover only where hover exists:** hover styles live inside `@media (hover: hover) and (pointer: fine)`, and everything they reveal is also reachable by touch.
+- **Hover only where hover exists:** hover styles live inside `@media (hover: hover) and (pointer: fine)`, and everything they reveal is also reachable by touch ([Batu](https://x.com/batukrskl/status/2133690195702620246)).
 - **Respond on press:** `:active` feedback in 100 to 160ms, with mouse and finger alike (`scale: 0.96` in 120ms on a button, [nexvyn](https://x.com/nexvyn/status/2116749848624189724), [Adheeb](https://x.com/AdheebHameed/status/2122327849692692726), since a button that does not react gets tapped again; a color change under `prefers-reduced-motion: reduce`), `touch-action: manipulation` on controls, and no gray tap highlight.
 - **Controls are not selectable text, content is:** `user-select: none` on buttons, tabs and the labels of switches, so a double click toggles without highlighting a word; never on `body` ([Andreas](https://x.com/andreaskruszaki/status/2126262003090006393)).
   A stepper's `+` clicked fast is a double click, which highlights the label and number beside it ([Adheeb](https://x.com/AdheebHameed/status/2128131339291668713)).

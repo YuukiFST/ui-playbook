@@ -6,7 +6,7 @@ Sources: [John Phamous, numeric columns](https://x.com/JohnPhamous/status/210969
 
 - **Numbers right-aligned, header too:** numeric columns align right, and their header follows the same alignment; text columns align left.
 - **Tabular figures, one precision:** `font-variant-numeric: tabular-nums` and the same number of decimals down the whole column, with no fake precision ([Pratik](https://x.com/maybepratik/status/2117890135945822554)).
-  Any number that changes on screen (timer, counter, live metric) uses them too, or it shakes as the digits change ([nexvyn](https://x.com/nexvyn/status/2114952765193732418)).
+  Any number that changes on screen (timer, counter, live metric) uses them too, or it shakes as the digits change ([nexvyn](https://x.com/nexvyn/status/2114952765193732418), [Adheeb](https://x.com/AdheebHameed/status/2133570818382925888)).
 - **The cents step back:** an amount's decimals are smaller and lighter than the whole part on the same baseline (`€5,800` then a muted `.00`), so the eye reads the amount first and the cents stay there for whoever needs them ([Dorian](https://x.com/doriannvdv/status/2125939303045824529)).
 - **Money out is not an error:** incoming amounts are green with a `+`, outgoing ones are in the text color with a `−`, and red is kept for what went wrong (a failed transfer, "12d overdue") ([Dorian](https://x.com/doriannvdv/status/2130316294683541661)).
   The green marks a direction backed by the sign, a state as **Color with meaning** in [layout-and-hierarchy](layout-and-hierarchy.md) asks, not a reward for a good number.

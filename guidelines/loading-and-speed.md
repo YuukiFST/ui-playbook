@@ -12,13 +12,17 @@ Sources: [preload on hover](https://x.com/pontusab/status/2121185036519231765) a
 - **Pointer trajectory:** predicting the click from mouse velocity (`js.foresight`) starts the preload even earlier; it pays off only where hover alone arrives late, such as a dense navbar.
 - **Preview where the predicted choice leads:** once the pointer's velocity points at one of two buttons, the illustration around them already shows what that choice means (red and unlocked for "Remind me later", blue and locked for "Set up"), before the click ([John Phamous](https://x.com/JohnPhamous/status/2121305863449366854)).
 - **Fast mutations:** a `POST`, `PATCH` or `DELETE` answers in under 500 ms, or the UI updates optimistically and rolls back or offers Undo on failure ([Vercel Web Interface Guidelines](https://github.com/vercel-labs/web-interface-guidelines), Feedback and Performance).
+  A like fills and pops the moment it is tapped; if the request fails it deflates gently back, instead of waiting for the server before the heart fills ([Batu](https://x.com/batukrskl/status/2133229931903484378), also for the rules below that cite him).
 
 ## Loading states
 
 Source: [John Phamous, "make loading the page feel faster"](https://x.com/JohnPhamous/status/2087588688545132921).
 
 - **One skeleton, shaped like the result:** the skeleton matches the final layout (rows, columns, the search bar above the list) and stays the same skeleton until content arrives; a second, different skeleton in between reads as a layout jump.
+  The skeleton hands off to its content line by line, each bar fading into the text that takes its exact place, so nothing on the page moves ([Batu](https://x.com/batukrskl/status/2133229931903484378)).
 - **Skeleton, not spinner, for content that has a shape:** a spinner says "an operation is running", a skeleton says "this content is coming"; mixing them on one screen implies two kinds of waiting.
+- **A spinner never flashes:** a wait that ends quickly shows no spinner at all, and a spinner that does appear stays long enough to be seen, instead of blinking on and off for a split second ([Batu](https://x.com/batukrskl/status/2133229931903484378)).
+- **Progress only moves forward:** a progress bar springs ahead on each update and never slides back, even when the estimate gets worse ([Batu](https://x.com/batukrskl/status/2133229931903484378)).
 - **A loading button keeps its width:** swapping the label for a spinner shrinks the button and everything beside it jumps (93px in the post); keep the label in place with `visibility: hidden` and lay the spinner on top ([Jay](https://x.com/uiwithjay/status/2131271906049614155)).
   A hidden label also disappears for screen readers, so the button keeps its name in `aria-label` and gets `aria-busy="true"`.
   A button whose label changes ("Save changes", "Saving…", "Saved") renders every label in one grid cell (`display: grid` on the button, `grid-area: 1 / 1` on each label) and shows only the current one with `visibility`, so the widest label sets the width and Cancel beside it moves 0px instead of 52px ([Aleks](https://x.com/aleksksaa/status/2133609902031720747)).
