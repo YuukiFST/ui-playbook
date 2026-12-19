@@ -13,7 +13,7 @@
   {
     "id": "jakubkrehel",
     "repo": "jakubkrehel/skills",
-    "sha": "f8457b0",
+    "sha": "2c72762",
     "dest": "references/skills/jakubkrehel",
     "copy": [
       { "from": "LICENSE", "to": "LICENSE" },
