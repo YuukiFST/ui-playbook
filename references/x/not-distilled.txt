@@ -2,3 +2,4 @@
 2049537981346885955 about agent tooling, not interface
 2056423342488596576 about agent tooling, not interface
 2133219066382827598 decoration (animated gradient and dots behind a deploy step list); the step list itself is covered in tables-and-lists and ai-interfaces
+2120933642084012214 decoration (spokes radiating from a card's bullet to its border to draw the eye); no rule beyond the removal test in ai-slop

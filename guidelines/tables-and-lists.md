@@ -69,4 +69,10 @@ Source: [Kevin Dukkon](../references/kevdu/empty-states.md), which has ready cop
 Source: [John Phamous](https://x.com/JohnPhamous/status/2069106900437012534).
 
 - **Timestamp on the first line:** each item's time sits right-aligned on its first line in short form ("7m", "4h", then "Jun 8"), not on a line of its own.
+- **An audit entry is one sentence, details on expand:** the line says who did what to what in plain words ("You created an access token for Vercel Toolbar"), a muted second line carries the context (location · IP · client), and the rest (scopes, grant type, lifetimes, fingerprints) opens as a label and value list in the same row ([John Phamous](https://x.com/JohnPhamous/status/2133627047763484766)).
+  The details turn raw values into readable ones ("28800 seconds" becomes "8 hours", `otp` becomes "One-Time Password" with the code under it), and a column of truncated IDs goes.
 - **Unread as a badge on the icon:** the unread dot overlaps the corner of the item's icon, giving its column back to the text.
+
+## Go deeper
+
+- Batu's skills: table behavior (sticky header, sort, resize, selection, keyboard grid, refetch) in [table-behaviors](../references/skills/batuhankarasakal/table-behaviors/SKILL.md); numbers, currencies and units for people in [data-formatting](../references/skills/batuhankarasakal/data-formatting/SKILL.md); drag-to-select in [marquee-select](../references/skills/batuhankarasakal/marquee-select/SKILL.md).

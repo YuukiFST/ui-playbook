@@ -60,3 +60,4 @@ Source: [Pritam Paul](https://x.com/pritamux/status/2124157134212673722) and the
 - Content that jumps: [fix-layout-shift](../references/skills/emilkowalski/fix-layout-shift/SKILL.md).
 - Composition of report and marketing pages: [design](../references/vercel/design.md).
 - Craft articles: [html-background](../references/skills/craft/articles/layout/html-background.mdx), [scroll-fades](../references/skills/craft/articles/layout/scroll-fades.mdx), [clip-path](../references/skills/craft/articles/layout/clip-path.mdx).
+- Split panes and resizable sidebars: [resizable-panels](../references/skills/batuhankarasakal/resizable-panels/SKILL.md). Snapping and smart guides on a canvas: [smart-guides](../references/skills/batuhankarasakal/smart-guides/SKILL.md).

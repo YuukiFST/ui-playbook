@@ -47,3 +47,4 @@ Source: [John Phamous, state-machine diagram](https://x.com/JohnPhamous/status/2
 ## Go deeper
 
 - Craft articles: [curve-smoothing](../references/skills/craft/articles/data/curve-smoothing.mdx), [living-charts](../references/skills/craft/articles/data/living-charts.mdx).
+- Charts that move with the data on a range switch or update: [chart-motion](../references/skills/batuhankarasakal/chart-motion/SKILL.md).

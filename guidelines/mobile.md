@@ -21,7 +21,7 @@ Source: Emil Kowalski's [mobile-native](../references/skills/emilkowalski/mobile
 - **Controls are not selectable text, content is:** `user-select: none` on buttons, tabs and the labels of switches, so a double click toggles without highlighting a word; never on `body` ([Andreas](https://x.com/andreaskruszaki/status/2126262003090006393)).
   A stepper's `+` clicked fast is a double click, which highlights the label and number beside it ([Adheeb](https://x.com/AdheebHameed/status/2128131339291668713)).
 - **Gestures name their axis:** `touch-action: pan-y` on a horizontal carousel, so the page still scrolls.
-- **Scroll stays in its container:** `overscroll-behavior: contain` on sheets and inner lists.
+- **Scroll stays in its container:** `overscroll-behavior: contain` on sheets, dialogs and inner lists, so scrolling past the end of a dialog's list never moves the page behind it ([Andreas](https://x.com/andreaskruszaki/status/2134234791503614328)).
 
 ## Input
 
@@ -38,3 +38,4 @@ Source: Emil Kowalski's [mobile-native](../references/skills/emilkowalski/mobile
 - Responsive structure and reflow: [better-layout](../references/skills/jakubkrehel/better-layout/SKILL.md).
 - Drawers, swipes and sheets: [gestures](../references/skills/emilkowalski/gestures/SKILL.md).
 - React Native and Expo: [animate-expo](../references/skills/emilkowalski/animate-expo/SKILL.md).
+- Sheets, swipes and pull to refresh with momentum: [drag-physics](../references/skills/batuhankarasakal/drag-physics/SKILL.md).

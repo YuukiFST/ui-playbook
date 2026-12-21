@@ -23,3 +23,4 @@ Source: [John Phamous, "hit targets should match visual regions"](https://x.com/
 - WCAG 2.2 review and fixes: [better-accessibility](../references/skills/jakubkrehel/better-accessibility/SKILL.md).
 - Interaction, focus, forms, performance checklist: [Web Interface Guidelines](../references/vercel/web-interface-guidelines/README.md).
 - Craft articles: [hit-areas](../references/skills/craft/articles/layout/hit-areas.mdx).
+- A key for every action and focus that always lands somewhere sensible: [focus-flow](../references/skills/batuhankarasakal/focus-flow/SKILL.md).

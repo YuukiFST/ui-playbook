@@ -46,6 +46,8 @@ Sources: John Phamous ([toolbar modals](https://x.com/JohnPhamous/status/2079253
 
 ## Modals and menus
 
+- **Modal, side panel or full page, by how much context the task needs:** a modal for one focused task or decision, a side panel for details that need the list beside them, a full page for a complex task that needs the room ([Dorian](https://x.com/doriannvdv/status/2134272550192447959)).
+  A side panel keeps the overview visible, lets people switch items with one click, and edits the item in place ([Dorian](https://x.com/doriannvdv/status/2133910161861251460)).
 - **Opening a modal moves nothing behind it:** the scroll lock's `overflow: hidden` removes the scrollbar and shifts the page about 15px; reserve its space with `html { scrollbar-gutter: stable }`, or use a library whose scroll lock does it (Base UI's `useScrollLock` sets `scrollbar-gutter: stable` while locked) ([Gabriel](https://x.com/gabriell_lab/status/2087520044196507963), [nexvyn](https://x.com/nexvyn/status/2127648003834187987), [MDN](https://developer.mozilla.org/en-US/docs/Web/CSS/scrollbar-gutter)).
 - **A drag that ends on the backdrop does not close the dialog:** close only when the press and the release both land on the backdrop, or selecting text and letting go past the edge closes it and loses the selection ([nexvyn](https://x.com/nexvyn/status/2128726260348235891)).
 - **A submenu stays open while the pointer heads for it:** people cut the corner and brush the next row; while the pointer is inside the triangle between its last point and the submenu's near edge, the other rows do not open theirs ([nexvyn](https://x.com/nexvyn/status/2116039977603862608)).
@@ -76,3 +78,4 @@ Sources: John Phamous ([toolbar modals](https://x.com/JohnPhamous/status/2079253
 - Timing table and code for tooltips: [tooltip-delay](../references/kevdu/tooltip-delay.md). Menu CSS and keyboard table: [sizing-dropdown-menus](../references/kevdu/sizing-dropdown-menus.md).
 - Toasts with Sonner: [ask-sonner](../references/skills/emilkowalski/ask-sonner/SKILL.md).
 - Live demos of tooltips, toasts and hold-to-confirm: [philpitus](../references/philpitus/components.md).
+- Batu's skills: menus, tooltips and hover cards on intent in [hover-intent](../references/skills/batuhankarasakal/hover-intent/SKILL.md); a toast stack in [toast-stack](../references/skills/batuhankarasakal/toast-stack/SKILL.md).

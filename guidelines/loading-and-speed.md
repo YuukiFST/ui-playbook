@@ -52,3 +52,4 @@ Source: [quote in the "be the one who cares" post](https://x.com/pontusab/status
 ## Go deeper
 
 - Performance cheatsheet: [performance-cheatsheet](../references/skills/emilkowalski/performance-cheatsheet.md); [performance-is-design](../references/skills/craft/articles/craft/performance-is-design.mdx).
+- Skeletons, delayed spinners, optimistic updates and forward-only progress: [perceived-speed](../references/skills/batuhankarasakal/perceived-speed/SKILL.md).

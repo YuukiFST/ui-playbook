@@ -32,3 +32,7 @@ Source: Nil's sidebar series ([flat](https://x.com/Nil_phy_dreamer/status/212780
 ## Accordions
 
 - **Collapsed content stays findable:** an accordion renders its closed panels with `hidden="until-found"` instead of not rendering them, so ⌘F and fragment links find the text and the browser opens the panel (`beforematch` fires first) ([Gabriel](https://x.com/gabriell_lab/status/2103491403493847195), [MDN](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Global_attributes/hidden)).
+
+## Go deeper
+
+- Infinite canvas that pans and zooms like a native app: [canvas-navigation](../references/skills/batuhankarasakal/canvas-navigation/SKILL.md). Route changes with the View Transitions API: [page-transitions](../references/skills/batuhankarasakal/page-transitions/SKILL.md).

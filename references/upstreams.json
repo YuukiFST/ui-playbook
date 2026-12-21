@@ -73,5 +73,16 @@
       { "from": "LICENSE", "to": "LICENSE" },
       { "from": "skills/gridlines", "to": "." }
     ]
+  },
+  {
+    "id": "batuhankarasakal",
+    "repo": "batuhankarasakal/Skills",
+    "sha": "13b8cc0",
+    "dest": "references/skills/batuhankarasakal",
+    "copy": [
+      { "from": "LICENSE", "to": "LICENSE" },
+      { "from": "README.md", "to": "README.md" },
+      { "from": "skills", "to": "." }
+    ]
   }
 ]

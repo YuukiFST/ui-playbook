@@ -11,6 +11,7 @@ Sources: John Phamous ([address](https://x.com/JohnPhamous/status/21125934481090
 - **Say where to find what you ask for:** a field asking for something the user may not remember names where it lives (the exact email subject to search for), and when that place is known, one link opens it with the search prefilled ([John Phamous](https://x.com/JohnPhamous/status/2074542720643940610)).
 - **Shift-click selects a range:** in a checkbox list, Shift+click checks every item between the last one clicked and this one, and while Shift is held, hovering previews the range; the collapsed trigger reads "12 selected" ([John Phamous](https://x.com/JohnPhamous/status/2092662120932663409)).
   The preview looks different from a real selection: lighter checks on the rows the click would add, with either a track running along the checkboxes or a "⇧ +4" note on the row under the pointer ([Kevin Dukkon](https://x.com/keviduk/status/2130691170711773692)).
+- **An error waits until the field is left:** style invalid fields with `:user-invalid`, not `:invalid`, so typing "maria.lopez" on the way to an address is not called wrong after the first letter; the error shows once the user leaves the field or submits, and goes away as soon as the value is fixed ([Andreas](https://x.com/andreaskruszaki/status/2134959564516913285)).
 - **Do the math for people:** a field whose value implies a number the reader would otherwise work out shows it, muted, at the right end of the label row: a due date reads "14 days" beside "Due date" ([Dorian](https://x.com/doriannvdv/status/2131735831974949149)).
 - **A field's parts share its lines** ([buninux](https://x.com/buninux/status/2127691969023611068), every value from the post):
   - icons inside the field are as tall as the text's line height (22 to 18px), and sit centered in the rounded end: side padding = (field height − icon) / 2, so 9px in a 36px field;
@@ -48,3 +49,4 @@ Source: Dorian's payment screens, linked per rule.
 ## Go deeper
 
 - Labels, errors and announcements: [better-accessibility/forms](../references/skills/jakubkrehel/better-accessibility/forms.md).
+- Dates people type in words ("next fri", "dec 21 - jan 8"): [date-craft](../references/skills/batuhankarasakal/date-craft/SKILL.md). A rich-text editor with a slash menu: [editor-craft](../references/skills/batuhankarasakal/editor-craft/SKILL.md).
