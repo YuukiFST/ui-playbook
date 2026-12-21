@@ -14,7 +14,7 @@ Everything was sent by the user.
 | `skills/jakubkrehel/` | [jakubkrehel/skills](https://github.com/jakubkrehel/skills), the `skills/` folder without `upskill` (excluded on request) | `upstreams.json` | MIT |
 | `skills/emilkowalski/` | [emilkowalski/skills](https://github.com/emilkowalski/skills), the `skills/` folder without `write-swift` (excluded on request), and the two cheatsheets | `upstreams.json` | MIT |
 | `skills/craft/` | [gustavo-fior/craft](https://github.com/gustavo-fior/craft), `skills/craft-design-engineering/` and `content/` (as `articles/`) | `upstreams.json` | No license: all rights reserved, consultation only |
-| `skills/vercel-cli-ux/` | [vercel/vercel `packages/cli/.agents/skills/cli-ux/SKILL.md`](https://github.com/vercel/vercel/blob/main/packages/cli/.agents/skills/cli-ux/SKILL.md) | `upstreams.json` | Apache-2.0 (vercel/vercel repo) |
+| `skills/vercel-cli-ux/` | [vercel/vercel `internals/cli-core/.agents/skills/cli-ux`](https://github.com/vercel/vercel/tree/main/internals/cli-core/.agents/skills/cli-ux) | `upstreams.json` | Apache-2.0 (vercel/vercel repo) |
 | `skills/gridlines/` | [pritamux/gridlines](https://github.com/pritamux/gridlines), the `skills/gridlines/` folder | `upstreams.json` | MIT |
 | `skills/batuhankarasakal/` | [batuhankarasakal/Skills](https://github.com/batuhankarasakal/Skills) (Batu, `batukrskl` on X), the `skills/` folder; each skill carries a runtime and a checker script | `upstreams.json` | MIT |
 | `skills/corner-smoothing/` | [gabrielobholz/corner-smoothing-skill](https://github.com/gabrielobholz/corner-smoothing-skill), the `skills/gabrielobholz-corner-smoothing/` folder | `2d61145`, frozen | MIT |

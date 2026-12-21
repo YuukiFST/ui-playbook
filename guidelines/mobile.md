@@ -36,6 +36,7 @@ Source: Emil Kowalski's [mobile-native](../references/skills/emilkowalski/mobile
 
 - Sweep every route at every width, with before and after screenshots: [viewport-audit](../references/skills/jakubkrehel/viewport-audit/SKILL.md).
 - Responsive structure and reflow: [better-layout](../references/skills/jakubkrehel/better-layout/SKILL.md).
+- Breakpoints from the content, container queries, fluid type, safe areas and the on-screen keyboard: [responsive-strategy](../references/skills/batuhankarasakal/responsive-strategy/SKILL.md).
 - Drawers, swipes and sheets: [gestures](../references/skills/emilkowalski/gestures/SKILL.md).
 - React Native and Expo: [animate-expo](../references/skills/emilkowalski/animate-expo/SKILL.md).
 - Sheets, swipes and pull to refresh with momentum: [drag-physics](../references/skills/batuhankarasakal/drag-physics/SKILL.md).

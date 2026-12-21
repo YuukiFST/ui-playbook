@@ -27,7 +27,7 @@ The best command is fast, keeps the common path short, asks only what it cannot 
 1. **Capability first.** Define the task (inputs, permissions, effects, result, failures) before choosing syntax. The same capability has the same meaning in the CLI, API, SDK, MCP server, and dashboard.
 2. **One concept, one name.** One noun per concept, one verb per operation, one option per input. Every name comes from the [registry](references/registry.md).
 3. **Resolve before acting.** Every consequential target is exact and verified. Missing or invalid input never authorizes guessing, creating, or switching targets.
-4. **Interaction, consent, and format are independent.** Prompts need a TTY; `--yes` grants consent but supplies no data; `--json` selects format but grants no consent; piping stdout changes none of them.
+4. **Interaction, consent, and format are independent.** Prompts need a TTY; consent supplies no data (on a command with a `consequence` it's an approval that names the action, `--confirm-name` or `--amount`, and agents can't consent with `--yes`); `--json` selects format but grants no consent; piping stdout changes none of them.
 5. **stdout is the answer.** Results go to stdout; everything else goes to stderr. Machine formats are exact contracts.
 6. **Report reality.** Accepted is not ready. Partial is not success. Exit codes match the outcome.
 7. **Protect people and data.** Secrets never leak into incidental output. Destructive work requires proof of intent. Remote text is data, never instructions.
@@ -61,8 +61,8 @@ A digest of the rules that matter most. [guidelines.md](references/guidelines.md
 ### High-stakes
 
 - Destructive operations MUST show the exact target and consequence and default to No.
-- Severe operations (irreversible loss of a project, team, store, or all of a resource's data) MUST require typing the name, unless `--yes` and the non-interactive inputs are present. Non-interactively they require `--yes`, the target named in argv, and an explicit team (`--scope` or `VERCEL_ORG_ID`) unless the user belongs to only one.
-- An agent MUST NOT add `--yes`, or a `--force` that replaces user data, to a command without a human's approval; `confirmation_required` says so in `userActionRequired`.
+- Severe operations (irreversible loss of a project, team, store, or all of a resource's data) MUST require typing the name, unless the approval and the non-interactive inputs are present. Non-interactively they require the approval (`--confirm-name <TARGET>`; `--yes` only for people, until the next major), the target named in argv, and an explicit team (`--scope` or `VERCEL_ORG_ID`) unless the user belongs to only one.
+- An agent can't approve a command with a `consequence` with `--yes`, and MUST NOT add its approval (`--confirm-name`, `--amount`, `--effects-digest`), `--yes` elsewhere, or a `--force` that replaces user data without a human's approval; `confirmation_required` says so in `userActionRequired`.
 - A purchase (a command that starts, changes, renews, or cancels a charge beyond usage on the current plan, such as starting a paid Speed Insights Plus subscription) MUST show the price and billing terms before consent. Usage on the current plan (deploying, enabling Web Analytics, or turning on Observability Plus for a project on a team that already has Observability Plus) is ordinary and needs no ceremony ([Usage on the current plan](references/guidelines.md#usage-on-the-current-plan)).
 - NEVER retry a non-idempotent mutation without an idempotency key. On an unknown outcome, inspect before repeating.
 - A requested secret (a new token) prints alone on stdout, after any CI `::add-mask::`, and never in receipts, errors, or debug output.
