@@ -1,0 +1,32 @@
+[data-hpip-trigger],
+[data-hpip-reader],
+[data-hpip-close] {
+  box-sizing: border-box;
+}
+
+[data-hpip-reader] {
+  position: fixed;
+  z-index: var(--hpip-z-index, 10);
+  width: var(--hpip-width, 30rem);
+  min-width: 0;
+  margin: 0;
+  overflow: auto;
+  overscroll-behavior: contain;
+  transform-origin: top left;
+}
+
+[data-hpip-reader][hidden],
+[data-hpip-trigger][hidden],
+[data-hpip-close][hidden] {
+  display: none;
+}
+
+[data-hpip-reader][inert] {
+  pointer-events: none;
+}
+
+[data-hpip-trigger]:focus-visible,
+[data-hpip-close]:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+}

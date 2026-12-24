@@ -77,7 +77,7 @@
   {
     "id": "batuhankarasakal",
     "repo": "batuhankarasakal/Skills",
-    "sha": "a52552a",
+    "sha": "d8a6fce",
     "dest": "references/skills/batuhankarasakal",
     "copy": [
       { "from": "LICENSE", "to": "LICENSE" },
