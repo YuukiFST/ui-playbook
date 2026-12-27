@@ -1,0 +1,10 @@
+/* Live: the script places every word. The words stay real text, in order, inside their own links and emphasis. */
+.tw { position: relative; }
+.tw .tw-w { position: absolute; left: 0; top: 0; white-space: nowrap; will-change: transform; }
+.tw-shape { position: absolute; left: 0; top: 0; z-index: 1; cursor: grab; touch-action: none; user-select: none; -webkit-user-drag: none; }
+.tw-shape:active { cursor: grabbing; }
+.tw-shape:focus-visible { outline: 2px solid Highlight; outline-offset: 4px; }
+/* Still: one side only, no script. Set --shape to circle(), inset(0 round 24px), or url(cutout.png). */
+.tw-float { float: inline-start; shape-outside: var(--shape, circle()); shape-margin: var(--tw-gap, 24px); }
+@media print { .tw { height: auto !important; } .tw .tw-w { position: static; transform: none !important; opacity: 1 !important; } }
+.tw a:focus-visible { outline: none; } .tw a:focus-visible .tw-w { outline: 2px solid Highlight; outline-offset: 2px; border-radius: 3px; }

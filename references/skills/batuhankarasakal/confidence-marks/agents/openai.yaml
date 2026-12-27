@@ -1,0 +1,4 @@
+interface:
+  display_name: "Confidence marks"
+  short_description: "Shows which words the AI isn’t sure of"
+  default_prompt: "Use $confidence-marks to show the uncertain words in this transcript and let people fix them."

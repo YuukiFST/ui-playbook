@@ -1,0 +1,18 @@
+/* Two pages side by side. The leaf in the air is made of copies; the pages themselves never move. */
+.pt { position: relative; display: block; width: calc(var(--pt-w, 300px) * 2); height: var(--pt-h, 400px); border-radius: var(--pt-radius, 4px); touch-action: pan-y; }
+.pt > [data-page] { position: absolute; top: 0; width: 50%; height: 100%; margin: 0; overflow: hidden; background: var(--pt-paper, #fff); }
+.pt > [data-page][data-side="left"] { left: 0; } .pt > [data-page][data-side="right"] { left: 50%; }
+.pt > [data-page]:not([data-side]) { display: none; }
+.pt > [data-page][data-lifted] { visibility: hidden; }
+/* the valley where the pages meet */
+.pt > [data-page]::after, .pt-piece > [data-page]::after { content: ""; position: absolute; inset: 0; pointer-events: none; background: linear-gradient(to right, rgb(0 0 0 / .13), rgb(0 0 0 / .03) 5%, #0000 14%); }
+.pt > [data-page][data-side="left"]::after, .pt-piece > [data-page][data-side="left"]::after { background: linear-gradient(to left, rgb(0 0 0 / .13), rgb(0 0 0 / .03) 5%, #0000 14%); }
+.pt-leaf { position: absolute; top: 0; left: 50%; width: 0; height: 100%; z-index: 2; pointer-events: none; }
+.pt-under, .pt-piece { position: absolute; left: 0; top: 0; width: var(--pt-w, 300px); height: 100%; transform-origin: 0 0; }
+.pt-piece > [data-page] { position: absolute; inset: 0; display: block !important; margin: 0; overflow: hidden; background: var(--pt-paper, #fff); }
+.pt-piece > .pt-ghost { opacity: calc(var(--pt-see, .07) * var(--pt-air, 1)); transform: scaleX(-1); background: none; }
+.pt-back { position: absolute; left: 0; top: 0; width: 0; height: 100%; filter: drop-shadow(0 0 7px rgb(0 0 0 / .22)); }
+.pt-shade { position: absolute; inset: 0; }
+.pt-edge { position: absolute; top: 0; width: 6%; min-width: 32px; height: 100%; z-index: 3; padding: 0; border: 0; background: none; cursor: grab; touch-action: none; }
+.pt-edge:active { cursor: grabbing; } .pt-edge[data-to="right"] { right: 0; } .pt-edge[data-to="left"] { left: 0; }
+.pt-edge:focus-visible { outline: 2px solid Highlight; outline-offset: -4px; } .pt-edge[disabled] { display: none; }

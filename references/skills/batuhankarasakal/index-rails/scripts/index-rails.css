@@ -1,0 +1,9 @@
+/* put the scroller and the rail in one positioned box */
+.ir { --ir-push: 56px; position: absolute; inset-block: var(--ir-edge, 8px); inset-inline-end: 0; width: var(--ir-w, 28px); display: flex; flex-direction: column; font: 600 var(--ir-size, 11px)/1 system-ui, sans-serif; color: var(--ir-ink, #6a6a70); cursor: default; touch-action: none; user-select: none; -webkit-user-select: none; outline: none; }
+.ir span { flex: 1 1 0; min-height: 0; display: grid; place-items: center; pointer-events: none; }
+.ir span[data-on] { color: var(--ir-on, #0a7cff); }
+.ir[data-open] span[data-on] { z-index: 1; }
+/* too many letters for the height: every second one steps back, and still answers */
+.ir[data-tight]:not([data-open]) span:nth-child(even):not([data-on]) { color: transparent; }
+.ir:focus-visible { outline: 2px solid Highlight; outline-offset: -2px; border-radius: 8px; }
+@media (forced-colors: active) { .ir { color: CanvasText; } .ir span[data-on] { color: Highlight; } }

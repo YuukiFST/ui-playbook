@@ -1,0 +1,4 @@
+interface:
+  display_name: "Index rails"
+  short_description: "A to Z rail with letters that make way"
+  default_prompt: "Use $index-rails to add an alphabet rail to this contact list."

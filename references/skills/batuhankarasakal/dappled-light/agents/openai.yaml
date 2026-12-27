@@ -1,0 +1,4 @@
+interface:
+  display_name: "Dappled light"
+  short_description: "Sunlight and leaf shadows on a card"
+  default_prompt: "Use $dappled-light to let morning light fall across this greeting card."

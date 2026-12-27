@@ -1,0 +1,7 @@
+.ig { position: relative; overflow: hidden; touch-action: none; user-select: none; cursor: grab; contain: strict; }
+.ig[data-held] { cursor: grabbing; }
+.ig-list { position: absolute; left: 50%; top: 50%; width: 0; height: 0; margin: 0; padding: 0; list-style: none; }
+.ig-list > * { position: absolute; left: calc(var(--ig-w) / -2); top: calc(var(--ig-h) / -2); width: var(--ig-w); height: var(--ig-h); margin: 0; will-change: transform; }
+.ig-list img { display: block; width: 100%; height: 100%; object-fit: cover; border-radius: var(--ig-radius, 14px); pointer-events: none; -webkit-user-drag: none; }
+.ig-list :is(a, button) { display: block; width: 100%; height: 100%; padding: 0; border: 0; background: none; border-radius: var(--ig-radius, 14px); cursor: inherit; }
+.ig-list :focus-visible { outline: 3px solid Highlight; outline-offset: 3px; }

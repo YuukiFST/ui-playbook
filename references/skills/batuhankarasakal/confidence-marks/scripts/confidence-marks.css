@@ -1,0 +1,23 @@
+@property --cm-gap { syntax: "<length>"; inherits: false; initial-value: 6px; }
+@property --cm-ink { syntax: "<color>"; inherits: false; initial-value: transparent; }
+/* dots, not a wavy line: wavy already means a spelling mistake */
+[data-level], [data-settled] { --cm-dot: 1.25px; background: radial-gradient(circle at 50% 50%, var(--cm-ink) var(--cm-dot), transparent calc(var(--cm-dot) + .5px)) 0 100% / var(--cm-gap) calc(var(--cm-dot) * 2 + 1px) repeat-x; padding-bottom: .12em; -webkit-box-decoration-break: slice; box-decoration-break: slice; }
+[data-level] { cursor: pointer; border-radius: 3px; transition: --cm-ink 140ms; }
+[data-level="unsure"] { --cm-gap: 4.5px; --cm-dot: 1.4px; --cm-ink: var(--cm-color, #c96f00); }
+[data-level="likely"] { --cm-gap: 7px; --cm-ink: color-mix(in oklab, var(--cm-color, #c96f00) 62%, transparent); }
+[data-level]:is(:hover, [aria-expanded="true"]) { --cm-ink: var(--cm-color, #c96f00); background-color: color-mix(in oklab, var(--cm-color, #c96f00) 10%, transparent); }
+[data-level]:focus-visible { outline: 2px solid Highlight; outline-offset: 2px; }
+/* settled: the dots close into a line, and the line goes away */
+[data-settled] { animation: cm-settle 640ms ease-in-out both; }
+@keyframes cm-settle { 0% { --cm-gap: 5px; --cm-ink: var(--cm-color, #c96f00); } 45% { --cm-gap: 1.6px; --cm-ink: var(--cm-color, #c96f00); } 100% { --cm-gap: 1.6px; --cm-ink: transparent; } }
+.cm-card { position: fixed; inset: auto; margin: 0; min-width: 140px; max-width: min(300px, calc(100vw - 16px)); padding: 5px; border: 0; border-radius: 16px; background: Canvas; color: CanvasText; font: 400 15px/1.35 system-ui, sans-serif; box-shadow: 0 0 0 .5px rgb(0 0 0 / .1), 0 14px 36px -8px rgb(0 0 0 / .26); transition: opacity 140ms, scale 220ms cubic-bezier(.2,.9,.3,1.2); transform-origin: 50% 0; }
+.cm-card[data-side="above"] { transform-origin: 50% 100%; }
+@starting-style { .cm-card:popover-open { opacity: 0; scale: .95; } }
+.cm-card button { display: flex; align-items: center; justify-content: space-between; gap: 16px; width: 100%; min-height: 40px; padding: 0 12px; border: 0; border-radius: 11px; background: none; color: inherit; font: inherit; font-weight: 500; text-align: start; }
+.cm-card button:is(:hover, :focus-visible) { background: rgb(0 0 0 / .06); outline: none; } .cm-card button:focus-visible { box-shadow: inset 0 0 0 2px Highlight; }
+.cm-card button[data-now]::after { content: ""; width: 9px; height: 5px; margin-top: -3px; border: solid currentColor; border-width: 0 0 1.75px 1.75px; rotate: -45deg; }
+.cm-card p { margin: 0; padding: 6px 12px 7px; font-size: 13px; color: color-mix(in oklab, currentColor 62%, transparent); }
+.cm-live { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+@media (prefers-reduced-motion: reduce) { .cm-card, [data-level] { transition: none; } [data-settled] { animation: none; background: none; } }
+@media (forced-colors: active) { [data-level] { background: none; text-decoration: underline dotted 2px; } .cm-card { border: 1px solid CanvasText; } }
+@media print { [data-level] { background: none; } }

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Semantic zoom"
+  short_description: "Zoom that shows more, not only bigger"
+  default_prompt: "Use $semantic-zoom to let people pinch from the year into a month and into a week."

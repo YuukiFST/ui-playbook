@@ -1,0 +1,4 @@
+interface:
+  display_name: "Thumbnail scrubs"
+  short_description: "Flick through an album from its cover"
+  default_prompt: "Use $thumbnail-scrubs so people can look through these albums before opening them."

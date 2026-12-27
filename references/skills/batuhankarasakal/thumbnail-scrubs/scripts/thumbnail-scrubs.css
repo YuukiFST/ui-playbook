@@ -1,0 +1,14 @@
+/* pan-y: the page still scrolls when a finger moves up or down over a thumbnail */
+.ts { position: relative; display: block; overflow: hidden; touch-action: pan-y; -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; }
+.ts > img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.ts-frames, .ts-frames img { position: absolute; inset: 0; width: 100%; height: 100%; }
+/* frames change in one step while moving; a fade would show two pictures at once */
+.ts-frames img { object-fit: cover; opacity: 0; } .ts-frames img[data-on] { opacity: 1; }
+.ts-frames { opacity: 0; transition: opacity 180ms ease; } .ts[data-scrubbing] .ts-frames { opacity: 1; transition: none; }
+.ts-bar { position: absolute; inset-inline: var(--ts-inset, 12px); bottom: var(--ts-inset, 12px); display: flex; gap: 3px; height: 2px; opacity: 0; transition: opacity 180ms; }
+.ts-bar i { flex: 1; border-radius: 2px; background: rgb(255 255 255 / .42); box-shadow: 0 0 3px rgb(0 0 0 / .22); } .ts-bar i[data-on] { background: #fff; }
+.ts[data-scrubbing] .ts-bar { opacity: 1; }
+.ts:focus-visible { outline: 2px solid Highlight; outline-offset: 3px; }
+.ts-live { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+@media (prefers-reduced-motion: reduce) { .ts-frames, .ts-bar { transition: none; } }
+@media (forced-colors: active) { .ts-bar i { background: Canvas; } .ts-bar i[data-on] { background: Highlight; } .ts-bar { forced-color-adjust: none; } }

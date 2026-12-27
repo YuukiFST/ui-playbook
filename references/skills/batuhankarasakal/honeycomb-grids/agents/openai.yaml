@@ -1,0 +1,4 @@
+interface:
+  display_name: "Honeycomb grids"
+  short_description: "Round items with a fisheye"
+  default_prompt: "Use $honeycomb-grids to show these people as a honeycomb people can drag."

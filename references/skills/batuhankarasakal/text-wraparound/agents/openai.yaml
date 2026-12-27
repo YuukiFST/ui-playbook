@@ -1,0 +1,4 @@
+interface:
+  display_name: "Text wraparound"
+  short_description: "Text that parts around a dragged photo"
+  default_prompt: "Use $text-wraparound to let this paragraph flow around the photo on both sides."

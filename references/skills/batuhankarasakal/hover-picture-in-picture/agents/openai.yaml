@@ -1,0 +1,4 @@
+interface:
+  display_name: "Hover picture-in-picture"
+  short_description: "Open a larger floating reader from a compact cover"
+  default_prompt: "Use $hover-picture-in-picture to add an intentional hover preview with keyboard and touch equivalents and viewport-safe placement."

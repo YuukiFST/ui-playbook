@@ -1,0 +1,4 @@
+interface:
+  display_name: "Page turns"
+  short_description: "Pages that curl as you drag them"
+  default_prompt: "Use $page-turns to turn this lookbook into a magazine people can leaf through."

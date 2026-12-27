@@ -1,0 +1,11 @@
+/* pan-x pan-y: one finger scrolls the page, two belong to the zoom */
+.sz { position: relative; overflow: hidden; touch-action: pan-x pan-y; }
+.sz-layer { position: absolute; inset: 0; will-change: transform; }
+.sz-layer[hidden] { display: none; }
+/* the thing being opened stays; what stands around it leaves early and arrives late */
+.sz-layer :is([data-key], [data-rest]):not([data-self]) { opacity: var(--sz-rest, 1); translate: 0 calc(var(--sz-side, 0) * var(--sz-apart, 0px)); }
+.sz-layer [data-self] { opacity: var(--sz-self, 1); }
+.sz-layer[data-whole] { opacity: var(--sz-self, 1); }
+.sz [data-key] { cursor: zoom-in; } .sz [data-key]:focus-visible { outline: 2px solid Highlight; outline-offset: 2px; border-radius: 8px; }
+.sz-live { position: absolute; width: 1px; height: 1px; margin: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+@media (prefers-reduced-motion: reduce) { .sz-layer { will-change: auto; } }

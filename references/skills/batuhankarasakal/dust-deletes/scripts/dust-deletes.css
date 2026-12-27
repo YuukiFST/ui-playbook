@@ -1,0 +1,3 @@
+/* the dust lies over the page, in page coordinates, so it scrolls away with the list */
+.dd-dust { position: absolute; z-index: 1000; pointer-events: none; }
+@media print { .dd-dust { display: none; } }

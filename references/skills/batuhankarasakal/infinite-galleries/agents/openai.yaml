@@ -1,0 +1,4 @@
+interface:
+  display_name: "Infinite galleries"
+  short_description: "A picture wall with no edge"
+  default_prompt: "Use $infinite-galleries to show these photos as a wall people can throw around."

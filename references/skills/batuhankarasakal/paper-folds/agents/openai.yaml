@@ -1,0 +1,4 @@
+interface:
+  display_name: "Paper folds"
+  short_description: "Panels that unfold like a map"
+  default_prompt: "Use $paper-folds to make this trip card unfold into its itinerary."

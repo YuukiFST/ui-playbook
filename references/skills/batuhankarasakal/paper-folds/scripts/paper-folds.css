@@ -1,0 +1,12 @@
+/* The first panel is the cover. The others hang from it, each hinged to the one before. */
+.pf { position: relative; perspective: var(--pf-depth, 1100px); perspective-origin: 50% 0; }
+.pf > [data-panel] { position: relative; background: var(--pf-paper, #fff); transform-origin: 50% 0; backface-visibility: hidden; -webkit-backface-visibility: hidden; }
+.pf > [data-panel]:first-of-type { z-index: 1; border-radius: var(--pf-radius, 16px) var(--pf-radius, 16px) var(--pf-lip, 0px) var(--pf-lip, 0px); }
+.pf > [data-panel]:last-of-type { border-radius: 0 0 var(--pf-radius, 16px) var(--pf-radius, 16px); }
+/* while it moves the panels leave the flow, and the box follows the height they still cover */
+.pf[data-moving] { overflow: visible; } .pf[data-moving] > [data-panel] { position: absolute; left: 0; top: 0; width: 100%; will-change: transform; }
+.pf[data-closed] > [data-panel]:not(:first-of-type) { display: none; }
+.pf > [data-panel]::after { content: ""; position: absolute; inset: 0; border-radius: inherit; pointer-events: none; background: var(--pf-shade, none); }
+/* a flat map still shows where it was folded */
+.pf > [data-panel] + [data-panel]::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 9px; pointer-events: none; z-index: 1; background: linear-gradient(rgb(0 0 0 / .055), #0000); }
+@media (forced-colors: active) { .pf > [data-panel] { border: 1px solid CanvasText; } .pf > [data-panel]::after { display: none; } }

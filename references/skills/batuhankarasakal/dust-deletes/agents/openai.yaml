@@ -1,0 +1,4 @@
+interface:
+  display_name: "Dust deletes"
+  short_description: "Deleted rows blow away, undo brings them back"
+  default_prompt: "Use $dust-deletes so a deleted photo turns to dust and Undo puts it back together."
